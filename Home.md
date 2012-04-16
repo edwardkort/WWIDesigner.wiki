@@ -5,3 +5,5 @@ WWIDesigner (Wood Wind Instrument Designer) is a Java application intended to fa
 See [User Stories](https://github.com/edwardkort/WWIDesigner/wiki/User-Stories) for the evolving list of features we are implementing.
 
 See [Acceptance Tests](https://github.com/edwardkort/WWIDesigner/wiki/Acceptance-Tests) for the evolving list of black box acceptance tests.
+
+See [Iteration Plan](https://github.com/edwardkort/WWIDesigner/wiki/Iteration-Plan) for a description of the intended iterations.
