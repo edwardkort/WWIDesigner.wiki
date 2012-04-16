@@ -1,0 +1,1 @@
+This is a list of black box tests defining the acceptable functionality of WWIDesigner.
