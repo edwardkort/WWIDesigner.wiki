@@ -8,4 +8,4 @@ See [Acceptance Tests](https://github.com/edwardkort/WWIDesigner/wiki/Acceptance
 
 See [Iteration Plan](https://github.com/edwardkort/WWIDesigner/wiki/Iteration-Plan) for a description of the intended iterations.
 
-See [Instrument Design Considerations](https://github.com/edwardkort/WWIDesigner/wiki/Instrument-Design-Considerations)
+See [Instrument Design Considerations](https://github.com/edwardkort/WWIDesigner/wiki/Instrument-Design-Considerations) for discussion of instrument design.
