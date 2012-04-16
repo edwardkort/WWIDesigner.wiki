@@ -1,5 +1,6 @@
 This page contains the evolving list of user stories for WWIDesigner.
 
-[Tuning Winds](https://github.com/edwardkort/WWIDesigner/wiki/Tuning-Winds) introduces the challenge of designing wind instruments that play in tune.
-
-[Design Optimization](https://github.com/edwardkort/WWIDesigner/wiki/Design-Optimization) suggests a preliminary approach to design optimization that may simplify the task.
+1. The user shall be able to define a scale as a collection of string/frequency pairs.
+1. The string symbolizing a note in a scale shall be within the UTF-8 character set.
+1. Note symbols normally associated with the same note (e.g. A#/Bb) need not have the same frequency; i.e., may represent different notes.
+1. 
