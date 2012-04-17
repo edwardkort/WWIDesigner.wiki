@@ -9,3 +9,5 @@ See [Acceptance Tests](https://github.com/edwardkort/WWIDesigner/wiki/Acceptance
 See [Iteration Plan](https://github.com/edwardkort/WWIDesigner/wiki/Iteration-Plan) for a description of the intended iterations.
 
 See [Instrument Design Considerations](https://github.com/edwardkort/WWIDesigner/wiki/Instrument-Design-Considerations) for discussion of instrument design.
+
+See [NAF Design](https://github.com/edwardkort/WWIDesigner/wiki/Native-American-Flute-Design-and-Construction) for a description that Edward Kort (Wood Wind) uses to design Native American Style Flutes (NAF). UNDER CONSTRUCTION
