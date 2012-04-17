@@ -14,3 +14,6 @@ In brief:
 
 ### Initial Specification ###
 
+* Key: the NAF, because it has such a limited tonal range (typically an octave plus a third), is made in keys from A2 to A5. The design "sweet spot" is F4 to Bb4. Outside of that range, because the NAF is a keyless instrument, hole spacing raises issues.
+
+* Sound mechanism: this includes flue/channel shape and flue-end type. 
