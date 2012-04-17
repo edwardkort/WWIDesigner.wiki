@@ -11,3 +11,6 @@ In brief:
 1. Recalculate hole layout.
 
 1. Tune the flute.
+
+## Initial Specification ###
+
