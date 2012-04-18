@@ -41,4 +41,10 @@ Finger hole constraints include:
 Because bore taper has an adverse effect on the playing characteristics and tone quality of the NAF, the taper should be as small as possible. To meet the above hole constraints, I have found that a taper that encompasses only the bottom 3 holes works best.
 
 At this stage, I require a calculated tuning deviation from expected of no more than 5 cents. When I tune the flutes, I can reduce this deviation by shaping (by hand) each hole.
+
+### Craft the flute blank (no finger holes) ###
+
+In this stage, the flute is made according to the design determined in the previous stage. I make flutes in two, full-length halves. After crafting and smoothing the bore profile, it is accurately measured (hand-made flutes do not exactly match the design specs). Then the two halves are glued together, the outside of the flute is shaped, and the wall thickness profile is measured.
+
+
 MORE TO COME
