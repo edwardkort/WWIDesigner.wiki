@@ -26,5 +26,9 @@ In brief:
 
 ### Pre-construction Design Calculations ###
 
+In this stage, the bore profile is varied until the finger hole layout and sizes meet playability constraints while maintaining the desired tuning accuracy. It would be very nice to estimate tone characteristics at this point, but I have no software that achieves these calculations.
 
+Finger hole constraints include:
+
+* Hole spacing between the holes played with each hand: the NAF is usually made as a 6-hole flute, 3 holes covered by each hand. Depending on the intended player's hand size, the maximum hole spacing within each triplet of holes will be between 1.1" and 1.4"; the minimum hole spacing is 0.8".
 MORE TO COME
