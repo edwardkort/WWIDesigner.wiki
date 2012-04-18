@@ -26,9 +26,19 @@ In brief:
 
 ### Pre-construction Design Calculations ###
 
-In this stage, the bore profile is varied until the finger hole layout and sizes meet playability constraints while maintaining the desired tuning accuracy. It would be very nice to estimate tone characteristics at this point, but I have no software that achieves these calculations.
+In this stage, the bore profile is varied until the finger hole layout and sizes meet playability constraints while maintaining the desired tuning accuracy. Historical data for the fipple geometry is use at the point. It would be very nice to estimate tone characteristics at this point, but I have no software that achieves these calculations.
 
 Finger hole constraints include:
 
 * Hole spacing between the holes played with each hand: the NAF is usually made as a 6-hole flute, 3 holes covered by each hand. Depending on the intended player's hand size, the maximum hole spacing within each triplet of holes will be between 1.1" and 1.4"; the minimum hole spacing is 0.8".
+
+* Hole spacing uniformity: there is a standard aesthetic in NAF construction that requires the holes in each triplet to be uniformly spaced. There is no requirement that the spacing of the two triplets are equal, however.
+
+* Hole size: because holes in the NAF are covered by fingers, holes typically should not have a diameter greater that 0.45". Minimum hole size must be sufficient to cleanly play the notes; software support would help here.
+
+* Hole size uniformity: there is a less formal aesthetic that requires hole sizes to vary smoothly as you go up the flute - not monotonic changes, but smooth ones.
+
+Because bore taper has an adverse effect on the playing characteristics and tone quality of the NAF, the taper should be as small as possible. To meet the above hole constraints, I have found that a taper that encompasses only the bottom 3 holes works best.
+
+At this stage, I require a calculated tuning deviation from expected of no more than 5 cents. When I tune the flutes, I can reduce this deviation by shaping (by hand) each hole.
 MORE TO COME
