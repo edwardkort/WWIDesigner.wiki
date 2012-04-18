@@ -42,9 +42,17 @@ Because bore taper has an adverse effect on the playing characteristics and tone
 
 At this stage, I require a calculated tuning deviation from expected of no more than 5 cents. When I tune the flutes, I can reduce this deviation by shaping (by hand) each hole.
 
-### Craft the flute blank (no finger holes) ###
+### Craft the Flute Blank (no finger holes) ###
 
 In this stage, the flute is made according to the design determined in the previous stage. I make flutes in two, full-length halves. After crafting and smoothing the bore profile, it is accurately measured (hand-made flutes do not exactly match the design specs). Then the two halves are glued together, the outside of the flute is shaped, and the wall thickness profile is measured.
 
+The flute is voiced in this stage. Then, based on the frequency of the tone played and the measured bore profile, fipple parameters (modeled as an embouchure) are calculated. These parameters replace the historical parameters used in the Pre-construction Design stage.
 
-MORE TO COME
+### As-Built Calculations ###
+
+Using the as-built measurements and parameters, the hole layout calculations are redone using the same design constraints.
+
+### Flute Tuning ###
+
+Using the results of the as-built calculations, the flute is cut to length and the finger holes are drilled undersized. Based on the deviations from perfect tuning, the finger holes are shaped to bring all the notes into tune. The pattern of deviations calculated above guides this shaping. Tuning is an art, balancing constant breath pressure with the expected volume increase of the higher notes during expressive play.
+
