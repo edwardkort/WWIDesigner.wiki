@@ -1,14 +1,14 @@
-I thought it would be informative if I laid out the design steps I use in creating a NAF. It is my hope that WWIDesigner makes many of those steps much less painful and more accurate.
+I thought it would be informative if I laid out the design steps I use in creating a NAF. It is my hope that WWIDesigner makes many of those steps much less painful and more accurate. Text in **bold **represents activities to be performed with the aid of WWIDesigner.
 
 In brief:
 
 1. Specify the key, sound mechanism, head space, fingering pattern, and bore diameter at the foot of the flute.
 
-1. Using playability constraints, iteratively perform layout calculations for bore taper (position and slope) and finger hole position/size.
+1. Using playability constraints, **iteratively perform layout calculations for bore taper (position and slope) and finger hole position/size**.
 
-1. Craft the flute without finger holes. Measure the as-built bore profile and wall thickness. Voice the flute and measure sound mechanism parameters.
+1. Craft the flute without finger holes. Measure the as-built bore profile and wall thickness. Voice the flute and **measure sound mechanism parameters**.
 
-1. Recalculate hole layout.
+1. **Recalculate hole layout**.
 
 1. Tune the flute.
 
@@ -26,7 +26,7 @@ In brief:
 
 ### Pre-construction Design Calculations ###
 
-In this stage, the bore profile is varied until the finger hole layout and sizes meet playability constraints while maintaining the desired tuning accuracy. Historical data for the fipple geometry is use at the point. It would be very nice to estimate tone characteristics at this point, but I have no software that achieves these calculations.
+In this stage, **the bore profile is varied until the finger hole layout and sizes meet playability constraints while maintaining the desired tuning accuracy**. Historical data for the fipple geometry is use at the point. It would be very nice to **estimate tone characteristics** at this point, but I have no software that achieves these calculations.
 
 Finger hole constraints include:
 
@@ -46,13 +46,13 @@ At this stage, I require a calculated tuning deviation from expected of no more 
 
 In this stage, the flute is made according to the design determined in the previous stage. I make flutes in two, full-length halves. After crafting and smoothing the bore profile, it is accurately measured (hand-made flutes do not exactly match the design specs). Then the two halves are glued together, the outside of the flute is shaped, and the wall thickness profile is measured.
 
-The flute is voiced in this stage. Then, based on the frequency of the tone played and the measured bore profile, fipple parameters (modeled as an embouchure) are calculated. These parameters replace the historical parameters used in the Pre-construction Design stage.
+The flute is voiced in this stage. Then, based on the frequency of the tone played and the measured bore profile, **fipple parameters (modeled as an embouchure) are calculated**. These parameters replace the historical parameters used in the Pre-construction Design stage.
 
 ### As-Built Calculations ###
 
-Using the as-built measurements and parameters, the hole layout calculations are redone using the same design constraints.
+Using the as-built measurements and parameters, the **hole layout calculations are redone using the same design constraints**.
 
 ### Flute Tuning ###
 
-Using the results of the as-built calculations, the flute is cut to length and the finger holes are drilled undersized. Based on the deviations from perfect tuning, the finger holes are shaped to bring all the notes into tune. The pattern of deviations calculated above guides this shaping. Tuning is an art, balancing constant breath pressure with the expected volume increase of the higher notes during expressive play.
+Using the results of the as-built calculations, the flute is cut to length and the finger holes are drilled undersized. Based on the deviations from perfect tuning, the finger holes are shaped to bring all the notes into tune. **The pattern of deviations calculated above guides this shaping**. Tuning is an art, balancing constant breath pressure with the expected volume increase of the higher notes during expressive play.
 
