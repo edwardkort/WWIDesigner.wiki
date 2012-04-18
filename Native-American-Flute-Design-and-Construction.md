@@ -24,4 +24,7 @@ In brief:
 
 * Bore diameter at the foot: this value, independent of bore taper, determines the tone quality and timbre of the lowest few notes. Various makers use very different values for the bore diameter. I'm in the "large bore" school.
 
+### Pre-construction Design Calculations ###
+
+
 MORE TO COME
