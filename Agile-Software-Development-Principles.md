@@ -1,3 +1,5 @@
+This page will grow as a resource to Agile design links.
+
 ### Code Smells ###
 
 Code smells are design problems that will benefit from refactoring. First listed by Fowler and Beck, they are: [Code Smells](http://toolsforagile.com/blog/archives/718)
