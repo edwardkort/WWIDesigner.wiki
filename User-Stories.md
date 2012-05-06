@@ -8,7 +8,9 @@ This page contains the evolving list of user stories for WWIDesigner.
 1. The user shall be able to define to set of fingering patterns for an instrument.
 1. The user shall be able to select a note, from a scale, to be associated with each fingering in a set.
 1. From a user's perspective, an instrument design consists of:
-    * An instrument model, which determines the acoustic components that make up the instrument. 
+    * An instrument model, which determines the acoustic components that make up the instrument.
+The instrument model determines the possible repertoire of fingering patterns.
+    * A mapping of fingering patterns to target notes in a specific scale.
     * Design dimensions, specific values for the dimensions of those components. 
     * Dependent attributes of the design that the software calculates from the instrument model and dimensions.
     * Constraints on the design dimensions and dependent attributes.
