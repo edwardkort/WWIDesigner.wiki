@@ -24,7 +24,7 @@ The length of each iteration is uncertain at this time.
 
 ### Geometry ###
 
-**Develop the initial data content that describes the geometry of a wood wind. Incorporate a mechanism for identifying those dimensions in the geometry that may or may not be under the control of the optimization engine.**
+**Develop the initial data content that describes the geometry of a woodwind. Incorporate a mechanism for identifying those dimensions in the geometry that may or may not be under the control of the optimization engine.**
 
 1. Define XSD for a general woodwind geometry. Developer Edward Kort
 
