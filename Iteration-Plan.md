@@ -19,3 +19,19 @@ The length of each iteration is uncertain at this time.
 5. Tuning (a fingering pattern with associated notes (name and frequency): define XSD, XML samples, binding framework. Validate marshal/unmarshal behavior. Developer Edward Kort **Completed, 5/8/12**
 
 6. Flatten package hierarchy, removing redundant "impedance" package. Developer Edward Kort **Completed, 5/8/12**
+
+## Iteration 2 ##
+
+### Geometry ###
+
+**Develop the initial data content that describes the geometry of a wood wind. Incorporate a mechanism for identifying those dimensions in the geometry that may or may not be under the control of the optimization engine.**
+
+1. Define XSD for a general woodwind geometry. Developer Edward Kort
+
+2. Create a few representative instrument XML instance documents. Developer Edward Kort
+
+3. Generate the binding framework for the instrument schema. Developer Edward Kort
+
+4. Incorporated in the instrument schema, and/or as a separate structure, define identifiers associated with geometry elements to facilitate optimization control. Developer Edward Kort
+
+5. Write unit tests to validate the marshal/unmarshal behavior of the instrument instance documents. Developer Edward Kort
