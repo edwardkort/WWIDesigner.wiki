@@ -26,12 +26,12 @@ The length of each iteration is uncertain at this time.
 
 **Develop the initial data content that describes the geometry of a woodwind. Incorporate a mechanism for identifying those dimensions in the geometry that may or may not be under the control of the optimization engine.**
 
-1. Define XSD for a general woodwind geometry. Developer Edward Kort
+1. Define XSD for a general woodwind geometry. Developer Edward Kort **Completed, 6/3/12**
 
-2. Create a few representative instrument XML instance documents. Developer Edward Kort
+2. Create a few representative instrument XML instance documents. Developer Edward Kort **Completed, 6/3/12**
 
-3. Generate the binding framework for the instrument schema. Developer Edward Kort
+3. Generate the binding framework for the instrument schema. Developer Edward Kort **Completed, 6/3/12**
 
-4. Incorporated in the instrument schema, and/or as a separate structure, define identifiers associated with geometry elements to facilitate optimization control. Developer Edward Kort
+4. Incorporated in the instrument schema, and/or as a separate structure, define identifiers associated with geometry elements to facilitate optimization control. Developer Edward Kort **Completed, 6/3/12**
 
 5. Write unit tests to validate the marshal/unmarshal behavior of the instrument instance documents. Developer Edward Kort
