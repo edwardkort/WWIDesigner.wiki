@@ -5,3 +5,7 @@ NafOptimizationRunner (under com.wwidesigner.gui) is a proof-of-concept of both 
 * Selecting various optimizers for creating optimized instruments
 * Using those optimized instruments to calculated expected tuning and saving them for future use
 
+### Prerequisites for Use ###
+1. Sync to the github master
+1. Install the JIDE and JDAF libraries as indicated in .classpath
+You may run NafOptimizationRunner either as a Java application within Eclipse or by creating an executable jar file (File/export in Eclipse).
