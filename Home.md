@@ -13,3 +13,5 @@ See [Instrument Design Considerations](https://github.com/edwardkort/WWIDesigner
 See [NAF Design](https://github.com/edwardkort/WWIDesigner/wiki/Native-American-Flute-Design-and-Construction) for a description of the process that Edward Kort (Wood Wind) uses to design Native American Style Flutes (NAF).
 
 See [Agile Design Principles](https://github.com/edwardkort/WWIDesigner/wiki/Agile-Software-Development-Principles) for links to the Agile principles we will attempt to embrace in our development.
+
+See [Development Libraries](https://github.com/edwardkort/WWIDesigner/wiki/Development-Libraries) for the list of libraries used on the development of WWIDesigner.
