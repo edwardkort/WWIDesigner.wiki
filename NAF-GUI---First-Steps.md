@@ -28,7 +28,13 @@ Other things you can do include:
 * Observe that unpredictably the optimizer will generate bogus solutions
 
 ### Next Steps ###
-* You will notice that the constraints (lower and upper bounds, and hole groupings) are hard wired. It is now time to define structures that all user interaction with such data
+* You will notice that the constraints (lower and upper bounds, and hole groupings) are hard wired. It is now time to define structures that allow user interaction with such data
 * Add progress bars to the application
 * Make editors/viewers so that the user does not have to interact with XML
 * Add utilities for creating starting instrument and tuning files based on criteria.
+* Add other instruments (optimizers and constraint sets)
+
+### Overall Impressions ###
+Ok, I'm pretty stoked! I intend to use the application, over the next several days, to design real instruments.
+
+The JDAF library has a fairly steep learning curve. But you will notice that there are very few lines of UI code that I had to write to create the application. I think that it is worth moving forward with JDAF until/if we seriously bump our heads.
