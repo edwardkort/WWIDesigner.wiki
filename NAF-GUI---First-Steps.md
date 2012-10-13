@@ -20,3 +20,15 @@ You may run NafOptimizationRunner either as a Java application within Eclipse or
 1. Select an optimizer and a constraint set in the Study view
 1. The "Tool/Optimize instrument" menu item will now be active. Clicking on the menu item will perform the specified optimization. A new instrument will be created in the main window and added to the Study view. The Console view will also reflect output from System.out and System.err.
 1. Select the new instrument (called Untitled?) in the Study view and click "Tool/Calculate tuning" to see how will we did.
+
+Other things you can do include:
+* Edit, in place, any of the instrument and tuning files in the main window. Those edits will be used in subsequent calculations (tuning and optimization) without having to do a save.
+* Play with toggling the visibility of the Study and Console views
+* Play with docking and undocking the Study and Console views
+* Observe that unpredictably the optimizer will generate bogus solutions
+
+### Next Steps ###
+* You will notice that the constraints (lower and upper bounds, and hole groupings) are hard wired. It is now time to define structures that all user interaction with such data
+* Add progress bars to the application
+* Make editors/viewers so that the user does not have to interact with XML
+* Add utilities for creating starting instrument and tuning files based on criteria.
