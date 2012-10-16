@@ -15,7 +15,7 @@ You may run NafOptimizationRunner either as a Java application within Eclipse or
 1. Files (instrument and tuning XML) must be opened for use
 1. After the first use, the program will "remember" both the most recent files used and the directory used to open files
 1. Open at least one instrument and one tuning file. The program will parse and validate those files, putting them in the appropriate branch of the Study tree
-1. In the Study tree, click on (select) one instrument and one tuning file (the UI will enforce singe selection of each)
+1. In the Study tree, click on (select) one instrument, one tuning file, and one Instrument calculator (the UI will enforce singe selection of each). 
 1. The "Tool/Calculate tuning" menu item will now be active. Clicking on the menu item will create an InstrumentTuningTable sited in the upper left corner of your display. Each click of the menu item will make a new frame, but you will need to move the top one to see the ones below
 1. Select an optimizer and a constraint set in the Study view
 1. The "Tool/Optimize instrument" menu item will now be active. Clicking on the menu item will perform the specified optimization. A new instrument will be created in the main window and added to the Study view. The Console view will also reflect output from System.out and System.err.
