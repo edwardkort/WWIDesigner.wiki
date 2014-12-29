@@ -31,4 +31,9 @@ number of tone holes => objective function name => study model name. As implemen
 The **Options** dialog offers a new preference, the base directory for all Constraints files. The UI uses this base directory to build a file path that reflects the categorical hierarchy described above.
 The UI offers 4 new menu items in the **File** menu specific to Constraints handling:
 * **Open constraints...** is only enabled when the base directory is set in the **Options** dialog, and an Instrument and Optimizer are selected in the Study View. When selected, this menu item invokes an **Open** dialog set to the appropriate constraints directory. Exiting the dialog resets the "lastDirectory" value of the UI to its prior value.
-* **Save-as constraints...** similarly opens a **Save** dialog in the appropriate directory. This menu item is ac
+* **Save-as constraints...** similarly opens a **Save** dialog in the appropriate directory. This menu item is enabled whenever Constraints are selected in the editor pane.
+* **Create default constraints** and **Create blank constraints** are enabled under the same conditions as the **Open constraints** menu item. **Create default constraints** builds a new Constraints file with bounds values defined in the NafStudyModel. If no appropriate default Constraints are defined, a blank Constraints is created. A blank Constraints has zero set for all the bounds.
+
+Because a Constraints file is just an XML file only distinguishable by its contents, the standard **Open...**, **Save**, and **Save as...** menu item also work, but without the directory-location support. Additionally, if a Constraints file is opened with the standard **Open...** menu item, the following **Study** behavior will be invoked:
+* The Constraints will be displayed in the editor pane, as expected
+* If an Instrument is selected in the **Study** which matches the number of holes in the Constraints, the Constraints will be displayed in the **Constraints** branch, and the associated **Optimizer** will be selected. If no Instrument is selected, the same behavior is invoked
