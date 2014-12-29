@@ -7,4 +7,11 @@ The optimizers in WWIDesigner use plugins, called objective functions, that defi
 * As above, but also specify that the spacing of defined groups of tone holes are uniform
 Each of these strategies may be applied to different instrument types, with various number of tone holes. The associated parameters and bounds similarly proliferate.
 
-The objective function only needs to serve two arrays of numbers to the optimizer, one each for the lower and upper bounds. The array size must match the number of parameters, and the order must be the same is the order the parameters are presented to the optimizer.
+The objective function only needs to serve two arrays of numbers to the optimizer, one each for the lower and upper bounds. The array size must match the number of parameters, and the order must be the same as the order the parameters are presented to the optimizer. This level of obfuscation is tolerable when the bounds were supplied programmatically but is impossible for the user to understand when that user is allowed to edit the bounds.
+
+Enter the concept of a **Constraint**. A Constraint is associated with a single optimization parameter and contains:
+* A description of the associated parameter
+* A unit of measure for the parameter and its bounds (meters, centimeters, inches, feet, dimensionless)
+* A lower bound, in the unit of measure specified
+* An upper bound, in the unit of measure specified
+Constraint are grouped into categories
