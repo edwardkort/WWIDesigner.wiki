@@ -37,4 +37,8 @@ The UI offers 4 new menu items in the **File** menu specific to Constraints hand
 Because a Constraints file is just an XML file only distinguishable by its contents, the standard **Open...**, **Save**, and **Save as...** menu item also work, but without the directory-location support. Additionally, if a Constraints file is opened with the standard **Open...** menu item, the following **Study** behavior will be invoked:
 * The Constraints will be displayed in the editor pane, as expected
 * If an Instrument is selected in the **Study** which matches the number of holes in the Constraints, the Constraints will be displayed in the **Constraints** branch, and the associated **Optimizer** will be selected. If no Instrument is selected, the same behavior is invoked.
+
 ### Multiple Constraints files open in the editor pane
+Multiple Constraints files may be open in the editor pane at any particular time, and these Constraints may not represent the same optimizer or number of tone holes. But the **Constraints** section of the **Study** is not hierarchical. Instead, the appropriate subset of open Constraints files are put in the **Constraints** section whenever the **Instrument** and **Optimizer** are selected (or changed) in the **Study**. 
+
+Programmatically, the NafStudyModel maintains a hash of **Constraints Category** lists, keyed by the **Optimizer** and number of tone holes. The appropriate list is swapped in when the **Instrument** or **Optimizer** selection changes.
