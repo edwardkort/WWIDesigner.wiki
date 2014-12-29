@@ -14,4 +14,10 @@ Enter the concept of a **Constraint**. A Constraint is associated with a single 
 * A unit of measure for the parameter and its bounds (meters, centimeters, inches, feet, dimensionless)
 * A lower bound, in the unit of measure specified
 * An upper bound, in the unit of measure specified
-Constraint are grouped into categories
+Constraint instances are grouped into categories, and multiple categories may be grouped under one objective function. A grouping of Constraint instances is call **Constraints**.
+
+With this bottom-up approach, Constraints are "owned" by an objective function: the Constraint instances are defined within the objective function class and are not interchangeable between objective functions (although they may be share by different MergedObjectiveFunction-derived classes). In practice, an objective function uses an instrument instance in making Constraints, to:
+* Determine and set the number of tone holes
+* Extract tone-hole names as part of the Constraint description
+* Set the unit of measure for each Constraint
+The study model (currently either whistle or NAF) also plays a role, defining the bounds for default and blank Constraints construction, which are expected to be different in each study (typically representing different instruments).
