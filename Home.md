@@ -1,6 +1,6 @@
-Welcome to the WWIDesigner wiki!
+Welcome to the WIDesigner wiki!
 
-WWIDesigner (Wood Wind Instrument Designer) is a Java application intended to facilitate the design of woodwind instruments.  [NAF GUI First Steps](https://github.com/edwardkort/WWIDesigner/wiki/NAF-GUI---First-Steps) describes the current instantiation of the application, and summarizes how to use it.
+WIDesigner (Woodwind Instrument Designer) is a Java application intended to facilitate the design of woodwind instruments.  [NAF GUI First Steps](https://github.com/edwardkort/WWIDesigner/wiki/NAF-GUI---First-Steps) describes the current instantiation of the application, and summarizes how to use it.
 
 See [User Stories](https://github.com/edwardkort/WWIDesigner/wiki/User-Stories) for the evolving list of features we hope to implement.
 
