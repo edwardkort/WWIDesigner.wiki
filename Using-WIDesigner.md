@@ -1,7 +1,9 @@
 ## Introduction
 WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  At present, it supports only fipple flutes, but we hope to add transverse flutes and reeds in the near future.
 
-WIDesigner supports two "Study Models". The **NAF Study Model** predicts a nominal playing frequency for each note, and offers a geometry models suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of geometry models.
+WIDesigner supports two "Study Models". The **NAF Study Model** predicts a nominal playing frequency for each note, and offers geometry models suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of geometry models. 
+
+See the [Bibliography](/edwardkort/WWIDesigner/wiki/Bibliography) for published work describing the acoustic models in WIDesigner.
 
 ## Data Files
 WIDesigner stores three types of data in XML files.  Users can display and edit each type of file either using the WIDesigner GUI panels, or directly as XML.  Users can open one or more files of each type.  WIDesigner displays the open files of each type in the left-hand **Study** panel.  Users select specific files to work with from the Study panel.
@@ -25,6 +27,6 @@ Once the user selects an instrument and tuning, WIDesigner offers the following 
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
 Select an optimizer in the Study tree, and use *Tool-->Optimize instrument* to run the specified optimization. A new instrument will be created in the main window and added to the Study tree. The Console panel displays the outcome of the optimization.
 
-Select the new instrument (called Untitled?) in the Study tree and click *Tool-->Calculate tuning* or *Tool-->Graph tuning* to model the optimized instrument.
+Select the new instrument (called Untitled*n*) in the Study tree and click *Tool-->Calculate tuning* or *Tool-->Graph tuning* to model the optimized instrument.
 
 To compare the optimized instrument with the original, select the original instrument in the Study panel and the optimized instrument in the editor pane, and click on *Tool-->Compare instruments*.
