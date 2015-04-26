@@ -1,4 +1,4 @@
-I thought it would be informative if I laid out the design steps I use in creating a NAF. It is my hope that WWIDesigner makes many of those steps much less painful and more accurate. Text in **bold** represents activities to be performed with the aid of WWIDesigner.
+I thought it would be informative if I laid out the design steps I use in creating a NAF. It is my hope that WWIDesigner makes many of those steps much less painful and more accurate. Text in **bold** represents activities to be performed with the aid of WIDesigner.
 
 In brief:
 
