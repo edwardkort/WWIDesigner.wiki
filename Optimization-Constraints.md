@@ -1,6 +1,6 @@
-WWIDesigner is, at its heart, a parametric optimizer in which the parameters are various components of the woodwind instrument design, and the optimization target is the tuning accuracy of that design. These parameters might include the size and position of the tone holes, bore characteristics, or any other parameter that is part of the instrument's design model. To constrain the optimizer's choice of values for these parameters so we get an instrument useful to its intended players, we configure lower and upper bounds for each parameter.
+WIDesigner is, at its heart, a parametric optimizer in which the parameters are various components of the woodwind instrument design, and the optimization target is the tuning accuracy of that design. These parameters might include the size and position of the tone holes, bore characteristics, or any other parameter that is part of the instrument's design model. To constrain the optimizer's choice of values for these parameters so we get an instrument useful to its intended players, we configure lower and upper bounds for each parameter.
 ### The world before Constraints
-The optimizers in WWIDesigner use plugins, called objective functions, that define the design strategy to be performed by the optimizer. There are a number of such strategies defined, such as:
+The optimizers in WIDesigner use plugins, called objective functions, that define the design strategy to be performed by the optimizer. There are a number of such strategies defined, such as:
 * Vary only the tone-hole sizes
 * Vary tone-hole sizes and positions
 * Vary tone-hole sizes and positions, and include simple bore perturbations
