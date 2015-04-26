@@ -1,4 +1,4 @@
-This page lists the libraries used in the developement of WWIDesigner.
+This page lists the libraries used in the developement of WIDesigner.
 
 ## Apache Commons Math ##
 Complex arithmetic and optimization routines are provided by [Apache Commons Math](http://commons.apache.org/proper/commons-math/)
