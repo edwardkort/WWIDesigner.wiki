@@ -1,0 +1,23 @@
+## Options Dialog
+
+Use the WIDesigner options dialog, at *Edit-->Options...* to select a study model, and configure the program's other parameters and settings.
+
+### Study Model
+
+The **NAF Study Model** predicts a nominal playing frequency for each note, and offers geometry models suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of geometry models. 
+
+### Length Type
+
+The **Length Type** setting controls what units WIDesigner uses when displaying lengths.  Options are MM (millimeters), CM (centimeters), M (meters), IN (inches), FT (feet).
+
+### Air Parameters
+
+WIDesigner uses air parameters to calculate the speed of sound, and other properties of the air within the body of the instrument.  Both study models use the **air temperature** (in Celsius) and **relative humidity** (in percent).  The whistle study model also uses the absolute **air pressure** (in kiloPascals) and the **CO2** concentration (in parts per million).  The air pressure is the actual absolute air pressure, not a barometric pressure that has been corrected to sea level pressure.  Air at sea level has a nominal pressure of 101.325 kPa.  Air pressure decreases with increasing altitude, about 1.2 kPa for every 100 meters at low altitudes; although air pressure does not affect the speed of sound directly, it does alter the effect of humidity and CO2 concentration.  Ambient air has a CO2 concentration around 390 ppm.  For mouth-blown instruments, we expect a relative humidity approaching 100%, and a CO2 concentration approaching 40000 ppm or possibly more.
+
+### Constraints Directory
+
+WIDesigner uses a multi-level directory structure for storing constraints files that apply to various instruments and optimizers.  Enter the root of this directory structure in the **constraints directory** field.
+
+### Blowing Level
+
+The whistle study model, because it models a range of possible frequencies for each note, needs an indication of how hard you like to blow your instrument.  You may tend to blow a whistle hard, so that notes are approaching the point where they break into the next register; you may tend to blow a whistle soft, so that notes in the upper register approach the point where they drop into the lower register.  The **blowing level** attempts to quantify this with an arbitrary number, from 0 (softest blowing) to 10 (hardest blowing).  
