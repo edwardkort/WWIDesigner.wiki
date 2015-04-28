@@ -1,6 +1,11 @@
 ## Options Dialog
 
 Use the WIDesigner options dialog, at *Edit-->Options...,* to select a study model, and configure the program's other parameters and settings.
+- [Study Model](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#study-model)
+- [Length Type](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#length-type)
+- [Air Parameters](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#air-parameters)
+- [Constraints Directory](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#constraints-directory)
+- [Blowing Level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level)
 
 ### Study Model
 
@@ -20,4 +25,4 @@ WIDesigner uses a multi-level directory structure for storing constraints files 
 
 ### Blowing Level
 
-The whistle study model, because it models a range of possible frequencies for each note, needs an indication of how hard you like to blow your instrument.  You may tend to blow a whistle hard, so that notes are approaching the point where they break into the next register; or you may tend to blow a whistle softly, so that notes in the upper register approach the point where they drop into the lower register.  The **blowing level** attempts to quantify this with an arbitrary number, from 0 (softest blowing) to 10 (hardest blowing).  
+The whistle study model, because it models a range of possible frequencies for each note, needs an indication of how hard you like to blow your instrument.  You may tend to blow a whistle hard, so that notes are approaching the point where they break into the next register; or you may tend to blow a whistle softly, so that notes in the upper register approach the point where they drop into the lower register.  The **blowing level** attempts to quantify this with an abstract number, from 0 (softest blowing) to 10 (hardest blowing).  
