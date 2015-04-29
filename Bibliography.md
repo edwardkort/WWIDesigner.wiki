@@ -1,3 +1,5 @@
+The WIDesigner developers express our gratitude to the authors listed below for their contributions to our work.
+
 WIDesigner uses a model for instrument bores that can be found in most modern acoustics texts, including:
 
 * Neville H. Fletcher, Thomas D. Rossing, _The Physics of Musical Instruments_, New York: Springer Science+Business Media Inc., 2010.
