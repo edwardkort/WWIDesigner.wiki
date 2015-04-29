@@ -11,3 +11,11 @@ WIDesigner uses a tonehole model derived from the following work:
 The model of playing ranges in the whistle study model derives from the following work:
 
 * Roman Auvray, Benoit Fabre, Pierre-Yves Lagree, "Regime change and oscillation thresholds in recorder-like instruments", _J. Acoust. Soc. Am._ 131 (2), February 2012.
+
+The model for the speed of sound and other physical properties of air derives from the following works:
+
+* P.T. Tsilingiris, "Thermophysical and transport properties of humid air at temperature range between 0 and 100 C", _Energy Conversion and Management_ 49 (2008) p.1098-1110.
+
+* A. Picard, R.S. Davis, M. Glaser and K. Fujii, "Revised formula for the density of moist air (CIPM-2007)", _Metrologia_ 45 (2008) p.149-155.
+
+* F.J. McQuillan, J.R. Culham, M.M. Yovanovich, "Properties of Dry Air at One Atmosphere", UW/MHTL 8406 G-01, Microelectronics Heat Transfer Lab, University of Waterloo, June 1984.
