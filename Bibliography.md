@@ -14,6 +14,8 @@ The model of playing ranges in the whistle study model derives from the followin
 
 * Roman Auvray, Benoit Fabre, Pierre-Yves Lagree, "Regime change and oscillation thresholds in recorder-like instruments", _J. Acoust. Soc. Am._ 131 (2), February 2012.
 
+* Patricio de la Cuadra, "The sound of oscillating air jets: Physics, modeling and simulation in flute-like instruments," Ph.D. thesis, Stanford University, 2005.
+
 The model for the speed of sound and other physical properties of air derives from the following works:
 
 * P.T. Tsilingiris, "Thermophysical and transport properties of humid air at temperature range between 0 and 100 C", _Energy Conversion and Management_ 49 (2008) p.1098-1110.
