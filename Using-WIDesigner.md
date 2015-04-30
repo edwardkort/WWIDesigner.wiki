@@ -1,7 +1,7 @@
 ## Introduction
 WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  At present, it supports only fipple flutes, but we hope to add transverse flutes and reeds in the near future.
 
-WIDesigner supports two "Study Models". The **NAF Study Model** predicts a nominal playing frequency for each note, and offers geometry models suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of geometry models. [WIDesigner Options](/edwardkort/WWIDesigner/wiki/WIDesigner-Options) describes how to choose a study model, and set other WIDesigner parameters.
+WIDesigner supports two "Study Models". The **NAF Study Model** predicts a nominal playing frequency for each note, and offers geometry models suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of geometry models. [WIDesigner Options](/edwardkort/WWIDesigner/wiki/WIDesigner-Options) describes how to choose a study model, and set other WIDesigner parameters. [WIDesigner Video Tutorials](/edwardkort/WWIDesigner/wiki/WIDesigner-Video-Tutorials) provides links to YouTube videos describing how to use the program.
 
 See the [Bibliography](/edwardkort/WWIDesigner/wiki/Bibliography) for published work describing the acoustic models in WIDesigner.
 
