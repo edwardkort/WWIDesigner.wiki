@@ -1,0 +1,1 @@
+Below are the links to YouTube videos describing various aspects of using WIDesigner. Although the emphasis is on the NAF Study Model, users of other study models may find these videos informative.
