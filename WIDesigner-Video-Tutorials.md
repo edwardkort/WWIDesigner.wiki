@@ -4,3 +4,17 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [2. WIDesigner Installation](http://youtu.be/nDlKJURdHfw)
 * [3. WIDesigner User Interface Tips and Tricks](http://youtu.be/X-d__lfwmQQ)
 
+### Native American Flute Tutorial Videos
+* Reading and editing Instrument data - coming soon
+* Understanding and using Tuning data - coming soon
+* Optimizer strategies - coming soon
+* Reading and editing Constraints - coming soon
+* Using the Tuning Wizard - coming soon
+
+### Native American Flute Walk-through Videos
+* Understanding the Fipple Factor - coming soon
+* Nodal interference and top-hole placement - coming soon
+* Using hole-position groups - coming soon
+* Designing with direction holes - coming soon
+* Designing with bore tapers - coming soon
+* Designing with irregular bore profiles - coming soon
