@@ -2,17 +2,23 @@
 
 The Whistle Study Model models the playing frequencies of whistles and other keyless fipple flutes.  In keeping with the discussion at [Tuning Winds](/edwardkort/WWIDesigner/wiki/Tuning-Winds), it predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency.
 
+This page covers two basic concepts:
+
 - [Measuring Frequencies](#measuring-frequencies)
 - [Calibrating the Whistle Model](#calibrating-the-whistle-model)
-- [Optimizing an Instrument](#optimizing-an-instrument)
+
+Additional tutorials will describe the use of the whistle study model:
+
+- Evaluating an instrument design, from tables and graphs
+- Optimizing a whistle under construction
 
 ## Measuring Frequencies
 
-For each note, the whistle model works with four different frequencies.
+For each note, the whistle model works with four different frequencies.  This section discusses what differentiates them, and how to measure them.
 
-**Maximum frequency** is the frequency of the _highest_ steady pitch that you can play for the note before it breaks into the next register.  This number goes in the "Max Freq" column, or &lt;frequencyMax&gt; tag, of your tuning file.
+**Maximum frequency** is the frequency of the _highest_ steady pitch that you can play for the note, before it breaks into the next register.  This number goes in the "Max Freq" column, or &lt;frequencyMax&gt; tag, of your tuning file.
 
-**Minimum frequency**, in the second register and higher, is the frequency of the _lowest_ steady pitch that you can play before it drops down into a lower register.  In the lowest register, "minimum frequency" is not well defined: generally speaking, it would be the lowest steady pitch that sounds like a musical note rather than wind noise.  This number goes in the "Min Freq" column, or &lt;frequencyMin&gt; tag, of your tuning file.
+**Minimum frequency**, in the second register and higher, is the frequency of the _lowest_ steady pitch that you can play, before it drops down into a lower register.  In the lowest register, "minimum frequency" is not well defined: generally speaking, it would be the lowest steady pitch that sounds like a musical note rather than wind noise.  This number goes in the "Min Freq" column, or &lt;frequencyMin&gt; tag, of your tuning file.
 
 **Target frequency** or **expected frequency** is the frequency you want the note to play at, such as A4 = 440 Hz.  This number goes in the "Frequency" column, or &lt;frequency&gt; tag, of your tuning file.
 
@@ -40,8 +46,8 @@ for a specific instrument, even while it is under construction.
 1. Measure the maximum and minimum frequency for each note through
 the range of the instrument.  Even before drilling the holes, or
 cutting the tube to final length, you can measure the harmonics of the
-bell note.  Save these frequencies in a tuning file.  You don't need
-to enter target frequencies for the notes.
+bell note.  Save these minimum and maximum frequencies in a tuning file.
+You don't need to enter target frequencies for the notes.
 
 1. Measure the current dimensions of the instrument, and save them in an
 instrument file.  Include an estimate for window height and beta.
