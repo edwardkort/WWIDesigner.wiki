@@ -2,6 +2,10 @@
 
 The Whistle Study Model models the playing frequencies of whistles and other keyless fipple flutes.  In keeping with the discussion at [Tuning Winds](/edwardkort/WWIDesigner/wiki/Tuning-Winds), it predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency.
 
+- [Measuring Frequencies](#measuring-frequencies)
+- [Calibrating the Whistle Model](#calibrating-the-whistle-model)
+- [Optimizing an Instrument](#optimizing-an-instrument)
+
 ## Measuring Frequencies
 
 For each note, the whistle model works with four different frequencies.
