@@ -5,7 +5,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [3. WIDesigner User Interface Tips and Tricks](http://youtu.be/X-d__lfwmQQ)
 
 ### Native American Flute Tutorial Videos
-* Reading and editing Instrument data - coming soon
+* [4. WIDesigner Instrument Representation - NAF](http://youtu.be/7sdnDpqy278)
 * Understanding and using Tuning data - coming soon
 * Optimizer strategies - coming soon
 * Reading and editing Constraints - coming soon
