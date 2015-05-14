@@ -6,7 +6,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 
 ### Native American Flute Tutorial Videos
 * [4. WIDesigner Instrument Representation - NAF](http://youtu.be/7sdnDpqy278)
-* Understanding and using Tuning data - coming soon
+* [5. WIDesigner Tuning Representation - NAF](http://youtu.be/VuhAx2JJofw)
 * Optimizer strategies - coming soon
 * Reading and editing Constraints - coming soon
 * Using the Tuning Wizard - coming soon
