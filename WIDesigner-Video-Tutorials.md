@@ -1,4 +1,4 @@
-Below are the links to YouTube videos describing various aspects of using WIDesigner. Although the emphasis is on the NAF Study Model, users of other study models may find these videos informative. These videos may also be found on YouTube in the "Woodwind Instrument Designer" channel.
+Below are the links to YouTube videos describing various aspects of using WIDesigner. Although the emphasis is on the NAF Study Model, users of other study models may find these videos informative. These videos may also be found on YouTube in the "Woodwind Instrument Designer" channel. The numbering represents the recommended order for viewing these videos.
 ### General Videos (all instrument types)
 * [1. WIDesigner Introduction](http://youtu.be/a3HMenuisBk)
 * [2. WIDesigner Installation](http://youtu.be/nDlKJURdHfw)
@@ -7,7 +7,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 ### Native American Flute Tutorial Videos
 * [4. WIDesigner Instrument Representation - NAF](http://youtu.be/7sdnDpqy278)
 * [5. WIDesigner Tuning Representation - NAF](http://youtu.be/VuhAx2JJofw)
-* Optimizer strategies - coming soon
+* [7. WIDesigner Optimizer Strategies - NAF](http://youtu.be/xO5e1x4THzg)
 * Reading and editing Constraints - coming soon
 
 ### Native American Flute Walk-through Videos
