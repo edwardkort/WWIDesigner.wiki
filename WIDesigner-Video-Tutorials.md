@@ -9,9 +9,9 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [5. WIDesigner Tuning Representation - NAF](http://youtu.be/VuhAx2JJofw)
 * Optimizer strategies - coming soon
 * Reading and editing Constraints - coming soon
-* Using the Tuning Wizard - coming soon
 
 ### Native American Flute Walk-through Videos
+* [6. WIDesigner Tuning File Wizard - NAF](http://youtu.be/PnS2bubmLDs)
 * Understanding the Fipple Factor - coming soon
 * Nodal interference and top-hole placement - coming soon
 * Using hole-position groups - coming soon
