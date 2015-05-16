@@ -11,6 +11,9 @@ As our example, we use the sample PVC high-D whistle included with the WIDesigne
 the instrument definition is at WhistleStudy\instruments\SamplePVC-Whistle.xml, the tuning is at
 WhistleStudy\tunings\SamplePVC-tuning.xml.
 
+- [The Tuning Table](#the-tuning-table)
+- [The Tuning Graph](#the-tuning-graph)
+
 ## The Tuning Table
 
 For the sample PVC whistle, with the
@@ -46,3 +49,8 @@ The diamond dots at the top and bottom of each line represent fmax and fmin, as 
 The open blue circles mark the frequencies that a hypothetical player would comfortably produce at the specified [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level):
 playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed in the windway increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.  The assumption is that a whistle with this uniform blowing pattern will be easier to play in tune.
 
+So what does this graph tell us about our sample whistle?
+
+Other than C-natural and C#, the first octave should be easy to play in tune.  For C-natural and C#, the filled circle (target) is well below the open blue circle (prediction), suggesting they will tend to play sharp unless you drop your breath pressure when you play them.  The red triangle on low D indicates that the target frequency is higher than the predicted fmax.  However, the difference looks small, and is likely within the prediction error we can expect from the model.  
+
+At this blowing level, the second octave would tend to play flat: the filled circles are below the open blue circles.  For the most part, increasing breath pressure in the second octave should be enough to compensate, but the transition from C/C# to D to E could be a challenge.  High C-natural will be very flat without a dramatic increase in breath pressure.  High D is likely to be quite sharp, especially relative to the other notes in the second octave.  It might be possible to blow high D in tune with a significant decrease in breath pressure, but given the limits to the model's accuracy, the target frequency might be lower than the actual fmin, making high D impossible to play in tune.
