@@ -13,13 +13,15 @@ WhistleStudy\tunings\SamplePVC-tuning.xml.
 
 ## The Tuning Table
 
-For the sample PVC whistle, The _Calculate tuning_ tool produces the table below.
+For the sample PVC whistle, with the
+[Blowing Level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level) option set to 4,
+the _Calculate tuning_ tool produces the table below.
 
 ![Tuning Table](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SamplePvcTuningTable.png)
 
 The whistle model produces three sets of information.
 
-- For the nominal playing frequency: the expected value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the nominal playing frequency: the expected or target value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
 
 - For the minimum frequency: the actual value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
 
@@ -27,10 +29,20 @@ The whistle model produces three sets of information.
 
 For the sample PVC whistle, we see that most of the fmax deviations are small, with the exception of the high C#.  This indicates that the Window Height in the instrument file is set appropriately, and except for that high C#, the whistle model can accurately predict fmax.
 
-In the upper octave, the fmin deviations are reasonably close.  For this octave, the Beta parameter in the instrument file is set appropriately, the whistle model is doing a reasonable job of predicting fmin.  For the bottom 5 notes, however, the predictions are consistently flat.  This is not a serious concern for two reasons: (1) for these notes, fmin is not as well defined, and (2) for these notes, fmin has much less influence on the nominal playing frequency than fmax.
+In the upper octave, the fmin deviations are reasonably close.  For this octave, the Beta parameter in the instrument file is set appropriately, the whistle model is doing a reasonable job of predicting fmin: somewhat flat at high F# and G, but otherwise pretty close.  For the 5 lowest notes, however, the predictions are consistently flat.  We do not consider this a serious concern for two reasons: (1) for these notes, fmin is not as well defined, and (2) these notes are generally played closer to fmax than fmin, so fmin has less influence on the nominal playing frequency than fmax.
+
+Looking at the deviation between the target scale, in the second column, and the predicted playing frequency, in the third column, we see that the low C-natural and C# are both likely to be played sharp. Other than the middle and high D, the entire second octave is likely to be played flat.  The flat second octave can be compensated by blowing harder, which we can model by increasing the blowing level.  However, this isn't enough to help the high C-natural, and is likely to make the high D come out even sharper than it is at the lower blowing level.
 
 ## The Tuning Graph
 
 For the sample PVC whistle, The _Graph tuning_ tool produces the table below.
 
 ![Tuning Table](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SamplePvcGraph.png)
+
+The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured.  This works well with a typical whistle tuning, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds and As of a D whistle.  The line colouring may not work as well for other forms of tuning. 
+
+The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the whistle model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.  The filled dots, green circles, or red or yellow triangles, show the calculated reactance at the target playing frequency.  These dots are yellow when the target is close to fmax or fmin, red when the target is beyond fmax or fmin, and green when the target is comfortably between fmax and fmin.  A green dot predicts that it is _possible_ to play the note at the target frequency, with good breath control.  However, that doesn't mean it will be _easy_ to play the target frequency in the middle of a tune.
+
+The open blue circles mark the frequencies that a hypothetical player would comfortably produce at the specified [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level):
+playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed in the windway increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.
+
