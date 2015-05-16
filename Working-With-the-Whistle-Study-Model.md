@@ -9,7 +9,10 @@ This page covers two basic concepts:
 
 Additional tutorials will describe the use of the whistle study model:
 
-- Evaluating an instrument design, from tables and graphs
+- [Evaluating an instrument design](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model),
+using [tuning tables](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table)
+and [graphs](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph)
+the whistle model generates.
 - Optimizing a whistle under construction
 
 ## Measuring Frequencies
