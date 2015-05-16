@@ -22,17 +22,27 @@ the _Calculate tuning_ tool produces the table below.
 
 ![Tuning Table](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SamplePvcTuningTable.png)
 
-The whistle model produces three sets of information.
+### About the Tuning Table
 
-- For the nominal playing frequency: the expected or target value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+In this table, the whistle model displays three sets of information.
 
-- For the minimum frequency: the actual value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the nominal playing frequency: the expected or target value from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
 
-- For the maximum frequency: the actual value, from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the minimum frequency: the actual value as given in the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+
+- For the maximum frequency: the actual value as given in the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+
+The bottom two rows in the table summarize the deviation columns, giving the average difference, and the standard deviation or root-mean-square difference.
+
+### What the Table Tells Us
+
+When we have measured fmax and fmin values, the tuning table tells us how well the whistle model is predicting these numbers.
 
 For the sample PVC whistle, we see that most of the fmax deviations are small, with the exception of the high C#.  This indicates that the Window Height in the instrument file is set appropriately, and except for that high C#, the whistle model can accurately predict fmax.
 
-In the upper octave, the fmin deviations are reasonably close.  For this octave, the Beta parameter in the instrument file is set appropriately, the whistle model is doing a reasonable job of predicting fmin: somewhat flat at high F# and G, but otherwise pretty close.  For the 5 lowest notes, however, the predictions are consistently flat.  We do not consider this a serious concern for two reasons: (1) for these notes, fmin is not as well defined, and (2) these notes are generally played closer to fmax than fmin, so fmin has less influence on the nominal playing frequency than fmax.
+In the upper octave, the fmin deviations are reasonably close.  For this octave, the Beta parameter in the instrument file is set appropriately, the whistle model is doing a reasonable job of predicting fmin: somewhat flat at high F# and G, but otherwise pretty close.  For the 5 lowest notes, however, the predictions are consistently flat.  We do not consider this a serious concern for two reasons: (1) fmin is not as well defined in the first octave, and (2) these notes are generally played closer to fmax than fmin, so fmin has less influence on the nominal playing frequency than fmax.
+
+The tuning table also gives us a quantitative indication of how well the whistle plays in tune, and which notes might be troublesome.
 
 Looking at the deviation between the target scale, in the second column, and the predicted playing frequency, in the third column, we see that the low C-natural and C# are both likely to be played sharp. Other than the middle and high D, the entire second octave is likely to be played flat.  The flat second octave can be compensated by blowing harder, which we can model by increasing the blowing level.  However, this isn't enough to help the high C-natural, and is likely to make the high D come out even sharper than it is at the lower blowing level.
 
@@ -42,15 +52,21 @@ For the sample PVC whistle, The _Graph tuning_ tool produces the table below.
 
 ![Tuning Table](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SamplePvcGraph.png)
 
-The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured.  This works well with a typical whistle tuning, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds and As of a D whistle.  The line colouring may not work as well for other forms of tuning. 
+### About the Tuning Graph
 
-The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the whistle model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.  The filled dots--green circles, yellow triangles, and red triangles--show the calculated reactance at the target playing frequency.  These dots are yellow when the target is close to fmax or fmin, red when the target is beyond fmax or fmin, and green when the target is comfortably between fmax and fmin.  A green dot predicts that it is _possible_ to play the note at the target frequency, if you have good breath control.  However, that doesn't mean it will be _easy_ to play the target frequency in the middle of a tune.
+The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured blue.  This colouring works well with a typical whistle tuning, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds (tonic) and As (dominant) of a D whistle.  This line colouring scheme may not work as well for other forms of tuning. 
+
+The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the whistle model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.
+
+The filled dots--green circles, yellow triangles, and red triangles--show the calculated reactance at the target playing frequency.  These dots are yellow when the target is close to fmax or fmin, red when the target is beyond fmax or fmin, and green when the target is comfortably between fmax and fmin.  A green dot predicts that it is _possible_ to play the note at the target frequency, if you have good breath control.  However, that doesn't mean it will be _easy_ to play the target frequency in the middle of a tune.
 
 The open blue circles mark the frequencies that a hypothetical player would comfortably produce at the specified [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level):
-playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed in the windway increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.  The assumption is that a whistle with this uniform blowing pattern will be easier to play in tune.
+playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed in the windway increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.  The assumption is that a whistle with this uniform blowing pattern will be easier to play in tune.  Where the open blue circle is below the filled (target) dot, this blowing pattern will play the note flat.  Where the open blue circle is above the filled dot, the blowing pattern will play the note sharp.
 
-So what does this graph tell us about our sample whistle?
+### What the Graph Tells Us
 
-Other than C-natural and C#, the first octave should be easy to play in tune.  For C-natural and C#, the filled circle (target) is well below the open blue circle (prediction), suggesting they will tend to play sharp unless you drop your breath pressure when you play them.  The red triangle on low D indicates that the target frequency is higher than the predicted fmax.  However, the difference looks small, and is likely within the prediction error we can expect from the model.  
+The tuning graphs gives us a visual indication of how well the whistle plays in tune, and where the trouble spots might be.
 
-At this blowing level, the second octave would tend to play flat: the filled circles are below the open blue circles.  For the most part, increasing breath pressure in the second octave should be enough to compensate, but the transition from C/C# to D to E could be a challenge.  High C-natural will be very flat without a dramatic increase in breath pressure.  High D is likely to be quite sharp, especially relative to the other notes in the second octave.  It might be possible to blow high D in tune with a significant decrease in breath pressure, but given the limits to the model's accuracy, the target frequency might be lower than the actual fmin, making high D impossible to play in tune.
+For the sample PVC whistle, other than C-natural and C# the first octave should be easy to play in tune.  For C-natural and C#, the filled circle (target) is well below the open blue circle (prediction), suggesting they will tend to play sharp unless you drop your breath pressure when you play them.  The red triangle on low D indicates that the target frequency is higher than the predicted fmax.  However, the difference looks small, and is likely within the prediction error we can expect from the model.  (In fact, the measured fmax for the low D on this whistle is slightly above the target frequency.)
+
+At this blowing level, the second octave would tend to play flat: the filled circles are below the open blue circles.  For the most part, increasing breath pressure in the second octave should be enough to compensate, but the transition from C/C# to D to E could be a challenge.  High C-natural will be very flat without a dramatic increase in breath pressure.  High D is likely to be quite sharp, especially relative to the other notes in the second octave.  It might be possible to blow high D in tune with a significant decrease in breath pressure.
