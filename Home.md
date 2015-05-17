@@ -1,7 +1,14 @@
-Welcome to the WIDesigner wiki!
+### About WIDesigner
 
-WIDesigner (Woodwind Instrument Designer) is a Java application intended to facilitate the design of woodwind instruments.  [Using WIDesigner](https://github.com/edwardkort/WWIDesigner/wiki/Using-WIDesigner) describes the current instantiation of the application, and summarizes how to use it.
+WIDesigner (Woodwind Instrument Designer) is a Java application intended to facilitate the design of woodwind instruments.  For an introduction to WIDesigner and how to use it,
+read [Using WIDesigner](https://github.com/edwardkort/WWIDesigner/wiki/Using-WIDesigner),
+or watch the video tutorial [WIDesigner Introduction](http://youtu.be/a3HMenuisBk).
 
+You can download the WIDesigner zip file from the
+[latest release page](/edwardkort/WWIDesigner/releases/latest), and watch
+[WIDesigner Installation](http://youtu.be/nDlKJURdHfw) for an explanation of how to install it.
+
+### About the WIDesigner Project
 See [User Stories](https://github.com/edwardkort/WWIDesigner/wiki/User-Stories) for the evolving list of features we hope to implement.
 
 See [Acceptance Tests](https://github.com/edwardkort/WWIDesigner/wiki/Acceptance-Tests) for the evolving list of black box acceptance tests.
