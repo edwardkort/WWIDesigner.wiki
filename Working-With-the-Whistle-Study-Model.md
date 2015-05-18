@@ -7,13 +7,13 @@ This page covers two basic concepts:
 - [Measuring Frequencies](#measuring-frequencies)
 - [Calibrating the Whistle Model](#calibrating-the-whistle-model)
 
-Additional tutorials will describe the use of the whistle study model:
+Additional tutorials describe the use of the whistle study model:
 
 - [Evaluating an instrument design](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model),
 using [tuning tables](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table)
 and [graphs](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph)
 the whistle model generates.
-- Optimizing a whistle under construction
+- [Optimizing a whistle](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design) under construction
 
 ## Measuring Frequencies
 
