@@ -7,7 +7,7 @@ If your design has a tuning slide, we suggest you make all tuning measurements w
 ## Creating the First Draft
 
 ### 1. The Instrument Model
-Use WIDesigner to record the current dimensions of the whistle in an instrument file.  Fill in the mouthpiece dimensions, including a rough guess at the window height.  Set the beta factor to 0.4.  In the table of bore points, enter the top and bottom of the bore, and any points where the taper of the bore changes.  You can leave the hole table empty, or enter rough guesses for position and diameter of the holes you plan to build.
+Use WIDesigner to record the current dimensions of the whistle in an instrument file.  Fill in the mouthpiece dimensions, including a rough guess at the window height.  Set the beta factor to 0.4.  In the table of bore points, enter the top and bottom of the bore, and any points where the taper of the bore changes.  You can leave the hole table empty, or enter rough guesses for position and diameter of the holes you plan to drill.
 
 ### 2. Calibrate the Model
 Measure the minimum and maximum frequency of the fundamental and next three overtones according to
@@ -16,9 +16,11 @@ Measure the minimum and maximum frequency of the fundamental and next three over
 Use [the procedure here](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model) to get recommended values for window height and beta.
 
 ### 3a. Optimize the Design with Default Constraints
-Choose a [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level) in the _Edit-->Options..._ dialog.
+If you haven't already done so, enter rough guesses for the diameter and position of the holes, in the hole table of your instrument definition.
 
 Choose a tuning file with target frequencies for the notes of your whistle.  You can use one of the WIDesigner sample files, or create your own.  Select this tuning file in the Tuning branch of the Study panel.
+
+Set a [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level) in the _Edit-->Options..._ dialog.
 
 Select "6. Hole Size+Spacing Optimizer" in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
@@ -26,6 +28,9 @@ Use the WIDesigner tools to [evaluate the new instrument definition](/edwardkort
 - If the tuning is satisfactory, save the instrument in a file, as the first draft of your instrument design.
 - If some notes aren't quite right, you can manually adjust hole sizes and positions to see the effect on tuning.
 - If the tuning isn't satisfactory, or some hole sizes or spacings are larger or smaller than you want, you can re-run the optimization with customized constraints, as described in the next section.
+- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using "5. Hole Spacing Optimizer".
+- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using "5. Hole Spacing Optimizer" to find optimal positions for these holes.
+- If you want the holes in specific positions, enter these positions in the instrument definition, and re-run the optimization using "4. Hole Size Optimizer" to find optimal sizes for these holes.
 
 ### 3b. Optimize the Design with Custom Constraints
 Select your instrument definition in the Instrument branch of the Study panel, and "6. Hole Size+Spacing Optimizer" in the Optimizer branch.  Run _File-->Create default constraints_ to create a new constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
