@@ -8,7 +8,7 @@ WIDesigner supports two "Study Models," two ways of looking at instrument tuning
 See [WIDesigner Video Tutorials](/edwardkort/WWIDesigner/wiki/WIDesigner-Video-Tutorials) for links to YouTube videos describing how to use the program,
 including [general videos](/edwardkort/WWIDesigner/wiki/WIDesigner-Video-Tutorials#general-videos-all-instrument-types),
 and [tutorials for the NAF study model](/edwardkort/WWIDesigner/wiki/WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos).
-[Working With the Whistle Study Model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model) introduces the whistle study model, with links to tutorials on using it.
+[Working With the Whistle Study Model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model) introduces the whistle study model, with links to tutorials on using it. And [WIDesigner, latest release](https://github.com/edwardkort/WWIDesigner/releases/latest) provides the latest release of the software, sample files, and source code.
 
 See the [Bibliography](/edwardkort/WWIDesigner/wiki/Bibliography) for published work describing the acoustic models in WIDesigner.
 
