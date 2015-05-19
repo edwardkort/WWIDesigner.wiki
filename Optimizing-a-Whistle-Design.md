@@ -1,10 +1,19 @@
 ## Introduction
 
-This tutorial presents a process to optimize the design of a whistle for playing in tune.  The process begins after the head and bore of the whistle are more-or-less complete, before you drill any toneholes.  Leave the bore a bit long, to allow for fine-tuning. The whistle plays a fundamental note, somewhat flat of the final design pitch.  By overblowing, you can generally play at least three overtones above that.
+This tutorial illustrates how to use WIDesigner to optimize the design of a whistle.  How you optimize the design depends on where you are in the construction process.
 
-If your design has a tuning slide, we suggest you make all tuning measurements with the slide in the middle of its range.
+- [Planning the Toneholes](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#planning-the-toneholes),
+after the head and bore of the whistle are more-or-less complete, before you drill any toneholes.  Leave the bore a bit long, to allow for fine-tuning. At this point, the whistle plays just the fundamental note, somewhat flat of the final design pitch.  By overblowing, you can generally play at least three overtones above that.
+- [Fine-Tuning the Model](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#fine-tuning-the-model),
+for a whistle that has toneholes that are still substantially smaller than the final size.
+- [Fine-Tuning the Whistle](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#fine-tuning-the-whistle),
+when the holes are close to their final size.
+- [Planning a New Whistle](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#planning-a-new-whistle),
+while the whistle is still on the drawing board, and you want to include changes to the bore taper in your design.
 
-## Creating the First Draft
+If your design has a tuning slide, we suggest you make all tuning measurements with the slide in the same position, in the middle of its range.
+
+## Planning the Toneholes
 
 ### 1. The Instrument Model
 Use WIDesigner to record the current dimensions of the whistle in an instrument file.  Fill in the mouthpiece dimensions, including a rough guess at the window height.  Set the beta factor to 0.4.  In the table of bore points, enter the top and bottom of the bore, and any points where the taper of the bore changes.  You can leave the hole table empty, or enter rough guesses for position and diameter of the holes you plan to drill.
@@ -22,7 +31,7 @@ Choose a tuning file with target frequencies for the notes of your whistle.  You
 
 Set a [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level) in the _Edit-->Options..._ dialog.
 
-Select "6. Hole Size+Spacing Optimizer" in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
+Select "6. Hole Size+Spacing Optimizer" in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
 
 Use the WIDesigner tools to [evaluate the new instrument definition](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model).
 - If the tuning is satisfactory, save the instrument in a file, as the first draft of your instrument design.
@@ -51,8 +60,19 @@ With your draft instrument design and tuning file selected in the Study panel, s
 ### 2b. Re-Optimize Hole Sizes with Custom Constraints
 Select your instrument definition in the Instrument branch of the Study panel, and "4. Hole Size Optimizer" in the Optimizer branch.  Run _File-->Create default constraints_ to create a new hole-size constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
 
+Once a tonehole is drilled, you can make it larger, but you can't generally make it smaller.  With custom constraints, you can enter the existing diameter of each hole as the lower bound for the hole size.
+
 Select your customized constraints in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
 ## Fine-Tuning the Whistle
 
 We recommend that you always make the final tuning adjustments--trimming the bore to its final length and drilling the holes to their final size--based on what you measure on the actual whistle.
+
+## Planning a New Whistle
+
+If your construction process allows you to make different bore tapers, the whistle study model can optimize simple two-section tapered bores.  Create three entries in the instrument's list of bore points.  The first entry supplies the position and diameter at the head of the bore.  The second entry supplies the bore diameter where the two tapered sections meet.  Selecting "7. Taper Optimizer" in the Optimizer branch will keep these two diameters constant, and vary the diameter at the end of the bore, and the position of the second bore point, to optimize the tuning.
+
+Selecting "8. Hole and Taper Optimizer" will keep the first two diameters constant, and vary the following to optimize the tuning:
+- Bore length and diameter at the end of the bore
+- Position of the second bore point
+- Position and diameter of each tonehole
