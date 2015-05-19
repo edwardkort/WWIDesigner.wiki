@@ -2,14 +2,10 @@
 
 This tutorial illustrates how to use WIDesigner to optimize the design of a whistle.  How you optimize the design depends on where you are in the construction process.
 
-- [Planning the Toneholes](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#planning-the-toneholes),
-after the head and bore of the whistle are more-or-less complete, before you drill any toneholes.  Leave the bore a bit long, to allow for fine-tuning. At this point, the whistle plays just the fundamental note, somewhat flat of the final design pitch.  By overblowing, you can generally play at least three overtones above that.
-- [Fine-Tuning the Model](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#fine-tuning-the-model),
-for a whistle that has toneholes that are still substantially smaller than the final size.
-- [Fine-Tuning the Whistle](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#fine-tuning-the-whistle),
-when the holes are close to their final size.
-- [Planning a New Whistle](/edwardkort/WWIDesigner/wiki/Optimizing-a-Whistle-Design/#planning-a-new-whistle),
-while the whistle is still on the drawing board, and you want to include changes to the bore taper in your design.
+- [Planning the Toneholes](#planning-the-toneholes), after the head and bore of the whistle are more-or-less complete, before you drill any toneholes.  Leave the bore a bit long, to allow for fine-tuning. At this point, the whistle plays just the fundamental note, somewhat flat of the final design pitch.  By overblowing, you can generally play at least three overtones above that.
+- [Fine-Tuning the Model](#fine-tuning-the-model), for a whistle that has toneholes that are still substantially smaller than the final size.
+- [Fine-Tuning the Whistle](#fine-tuning-the-whistle), when the holes are close to their final size.
+- [Planning a New Whistle](#planning-a-new-whistle), while the whistle is still on the drawing board, and you want to include changes to the bore taper in your design.
 
 If your design has a tuning slide, we suggest you make all tuning measurements with the slide in the same position, in the middle of its range.
 
