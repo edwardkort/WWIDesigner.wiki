@@ -4,6 +4,11 @@ WIDesigner (Woodwind Instrument Designer) is a Java application intended to faci
 read [Using WIDesigner](https://github.com/edwardkort/WWIDesigner/wiki/Using-WIDesigner),
 or watch the video tutorial [WIDesigner Introduction](http://youtu.be/a3HMenuisBk).
 
+WIDesigner offers several advantages over other tuning calculators:
+- It models notes over the full range of an instrument, including arbitrary cross-fingerings, and notes in higher registers.
+- It supports tapered bores, including multiple tapered sections.
+- It uses multivariate optimization, varying multiple instrument dimensions to get accurate tuning across the full range of notes.
+
 You can download the WIDesigner zip file from the
 [latest release page](/edwardkort/WWIDesigner/releases/latest), and watch
 [WIDesigner Installation](http://youtu.be/nDlKJURdHfw) for an explanation of how to install it.
