@@ -12,7 +12,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 
 ### Native American Flute Walk-through Videos
 * [6. WIDesigner Tuning File Wizard - NAF](http://youtu.be/PnS2bubmLDs)
-* Understanding the Fipple Factor - coming soon
+* [9. WIDesigner Fipple Factor - NAF](http://youtu.be/jK1XgpGvaDE)
 * Nodal interference and top-hole placement - coming soon
 * Using hole-position groups - coming soon
 * Designing with direction holes - coming soon
