@@ -11,6 +11,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [8. WIDesigner Optimizer Constraints - NAF](http://youtu.be/-F5NV88xQ8k)
 
 ### Native American Flute Walk-through Videos
+* [0. WIDesigner Quick Start - NAF](http://youtu.be/HzQKwxo7SgI)
 * [6. WIDesigner Tuning File Wizard - NAF](http://youtu.be/PnS2bubmLDs)
 * [9. WIDesigner Fipple Factor - NAF](http://youtu.be/FdsGqeKcp4U)
 * [10. WIDesigner Nodal Interference and Top Hole Placement - NAF](http://youtu.be/F90l9vpMTZY)
