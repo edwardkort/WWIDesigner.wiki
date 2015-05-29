@@ -16,6 +16,6 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [9. WIDesigner Fipple Factor - NAF](http://youtu.be/FdsGqeKcp4U)
 * [10. WIDesigner Nodal Interference and Top Hole Placement - NAF](http://youtu.be/F90l9vpMTZY)
 * [11. WIDesigner Hole-Spacing Groups - NAF](http://youtu.be/PqkLj2vmivc)
-* Designing with direction holes - coming soon
+* [12. WIDesigner Designing with Direction Holes - NAF](http://youtu.be/0mn5jKF_I3k)
 * Designing with bore tapers - coming soon
 * Designing with irregular bore profiles - coming soon
