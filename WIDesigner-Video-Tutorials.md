@@ -9,6 +9,8 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [5. WIDesigner Tuning Representation - NAF](http://youtu.be/VuhAx2JJofw)
 * [7. WIDesigner Optimizer Strategies - NAF](http://youtu.be/xO5e1x4THzg)
 * [8. WIDesigner Optimizer Constraints - NAF](http://youtu.be/-F5NV88xQ8k)
+* [14. WIDesigner Hemispherical Bore Head - NAF](http://youtu.be/WLC9PJixtoA)
+* [15. WIDesigner Using Multi-Start Optimization - NAF](http://youtu.be/iGZXTrQxgmQ)
 
 ### Native American Flute Walk-through Videos
 * [0. WIDesigner Quick Start - NAF](http://youtu.be/mMWxLaZ7jPM)
