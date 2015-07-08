@@ -24,7 +24,7 @@ WIDesigner stores three types of data in XML files.  Users can display and edit 
 ## Modeling Instrument Tuning
 Once the user selects an instrument and tuning, WIDesigner offers several tools on the Tool menu to model instrument behaviour, and evaluate how well the chosen instrument plays according to the chosen tuning.   In general, each tool displays results in a new pop-up window, but does not shift focus to that window. 
 
-*Tool-->Calculate tuning* displays an instrument tuning table in a new window, comparing predicted and target tuning.  The NAF study model displays only playing frequencies.
+*Tool-->Calculate tuning* displays an instrument tuning table in a new window, comparing predicted and target tuning.  The NAF study model displays playing frequencies only.
 The [whistle study model](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table) displays playing frequencies, along with minimum and maximum frequencies for each note.
 
 *Tool-->Graph tuning* displays a
@@ -32,6 +32,8 @@ The [whistle study model](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-wi
 as a function of frequency for the notes in the tuning.  This tool is most useful with the whistle study model.
 
 *Tool-->Sketch instrument* displays a scaled diagram of the current instrument.
+
+*Tool-->Graph note spectrum*, displays a [graph of the impedance spectrum](/edwardkort/WWIDesigner/wiki/Reading-the-Note-Spectrum-Graph) for a selected fingering.
 
 ## Optimizing Instruments
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
