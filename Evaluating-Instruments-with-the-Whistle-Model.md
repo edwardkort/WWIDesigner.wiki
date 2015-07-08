@@ -14,6 +14,8 @@ WhistleStudy\tunings\SamplePVC-tuning.xml.
 - [The Tuning Table](#the-tuning-table)
 - [The Tuning Graph](#the-tuning-graph)
 
+Release 1.0.7 of WIDesigner introduces an additional tool, _Graph note spectrum_, which you can read about in [Reading the Note Spectrum Graph](/edwardkort/WWIDesigner/wiki/Reading-the-Note-Spectrum-Graph).
+
 ## The Tuning Table
 
 For the sample PVC whistle, with the
