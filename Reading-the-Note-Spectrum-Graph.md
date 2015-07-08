@@ -1,6 +1,8 @@
 ## Introduction
 
-Release 1.0.7 of WIDesigner introduces a new tool for evaluating instrument performance: _Graph note spectrum_. This tool plots impedance characteristics for a specific fingering over a range of frequencies around a specific note.  As our example, we use the "middle D" fingering, OXXXXX, on the sample PVC high-D whistle included with the WIDesigner release: the instrument definition is at WhistleStudy\instruments\SamplePVC-Whistle.xml, the tuning is at WhistleStudy\tunings\SamplePVC-tuning.xml.
+Release 1.0.7 of WIDesigner introduces a new tool for evaluating instrument performance: _Graph note spectrum_. This tool plots impedance characteristics for a specific fingering over a range of frequencies around a specific note.  You can use this tool with both the NAF study model and the whistle study model.
+
+As our example, we use the "middle D" fingering, OXXXXX, on the sample PVC high-D whistle included with the WIDesigner release: the instrument definition is at WhistleStudy\instruments\SamplePVC-Whistle.xml, the tuning is at WhistleStudy\tunings\SamplePVC-tuning.xml.
 
 ## The Note Spectrum
 
