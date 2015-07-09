@@ -1,0 +1,46 @@
+## Introduction
+This page summarizes the optimizer tools that the whistle study model provides.  Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  The whistle study model currently supports the optimizers listed below.
+
+	[Window Height Calibrator]
+	[Beta Calibrator]
+	[Length Optimizer]
+	[Hole Size Optimizer]
+	[Hole Spacing Optimizer]
+	[Hole Size+Spacing Optimizer]
+	[Taper Optimizer]
+	[Hole and Taper Optimizer]
+	[Rough-Cut Optimizer]
+
+When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).  Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the whistle model, for all notes in the tuning file that have a target frequency.
+
+### 1. Window Height Calibrator
+Varies the window height to minimize the difference between the measured _maximum_ frequencies and the predictions of the whistle model. Total number of dimensions: 1. 
+
+Used in [calibrating the whistle model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model).  The tuning file must include measured maximum frequencies for at least some of the notes.
+
+### 2. Beta Calibrator
+Varies the beta factor to minimize the difference between measured _minimum_ frequencies and the predictions of the whistle model.  Total number of dimensions = 1.
+
+Used in [calibrating the whistle model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model).  The tuning file must include measured minimum frequencies for at least some of the notes.
+
+### 3. Length Optimizer
+Varies the total bore length to minimize the difference between the target and predicted tuning _for the lowest note only_.  Total number of dimensions = 1.
+
+### 4. Hole Size Optimizer
+Varies the sizes of all holes to minimize the tuning error.  Total number of dimensions = number of holes.
+
+### 5. Hole Spacing Optimizer
+Varies the total bore length and the spacing between holes to minimize the tuning error.  Total number of dimensions = number of holes + 1.
+
+### 6. Hole Size+Spacing Optimizer
+Varies the total bore length and spacing between holes, and the sizes of holes, to minimize the tuning error.  Total number of dimensions = 2 * number of holes + 1.
+
+### 7. Taper Optimizer
+Introduces a basic two-section taper in the bore.  Keeps the diameter at the first and second bore points (nearest the mouthpiece) constant, and keeps the total bore length constant.  Varies the position of the second bore point (relative to the total bore length), and the diameter at the bottom bore point (relative to the diameter at the second bore point).  Total number of dimensions = 2.
+
+### 8. Hole and Taper Optimizer
+Introduces a basic two-section taper in the bore.  Varies the total bore length, spacing between holes, the sizes of holes, the position of the second bore point, and the diameter at the bottom bore point.  Keeps the diameter at the first and second bore points constant.  Total number of dimensions = 2 * number of holes + 3.
+
+### 9. Rough-Cut Optimizer
+Similar to the hole spacing optimizer, varies the total bore length and the spacing between holes to minimize the tuning error.  Total number of dimensions = number of holes + 1.  However, whereas the other optimizers start from the current dimensions of the instrument, the rough-cut optimizer tries a wide variety of starting points searching for the best geometry.  Useful when starting from a very rough draft of an instrument, or modifying a design for a drastically different tuning.
+
