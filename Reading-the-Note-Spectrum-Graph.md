@@ -6,7 +6,11 @@ As our example, we use the "middle D" fingering, OXXXXX, on the sample PVC high-
 
 ## The Note Spectrum
 
-To display a note spectrum, select an instrument in the Study panel, and display the editor tab of a corresponding tuning file.  Select a specific note in the fingering list of the tuning file dialog.  Select _Tool-->Graph note tuning_. 
+To display a note spectrum:
+- Select an instrument in the Study panel.
+- In the editor pane, display the editor tab of a corresponding tuning file.
+- Select a specific note in the fingering list on the tuning file dialog.
+- Select _Tool-->Graph note tuning_. 
 
 For the middle D of the sample PVC whistle, the _Graph note spectrum_ tool produces the graph below.
 
@@ -32,4 +36,4 @@ However, the resonance around 900 Hz suggests that if we don't blow strongly eno
 
 In contrast, the predicted resonance at 1950 Hz cannot be played in practice.  This whistle jumps directly from around 1200 Hz to around 2400 Hz.  A spectrum analyzer does show a hint of the 1950 Hz resonance, but I can't actually play the whistle at that frequency.
 
-The whistle will play at the final resonance.  However, the playing range at this resonance is a bit too high for D7.  The sample tuning file uses the fingering OXXOOO for D7, which may still come out a bit sharp, but not as bad as OXXXXX.
+The whistle does play at the fourth resonance.  However, the playing range at this resonance is a bit too high for D7.  The sample tuning file uses the fingering OXXOOO for D7, which may still come out a bit sharp, but not as sharp as OXXXXX.
