@@ -15,7 +15,7 @@ Unless specified below, optimizers minimize the difference in cents between the 
 ### Fipple factor
 Varies the fipple factor value to minimize the difference between the measured frequencies in the tuning file and the predictions of the NAF model. Total number of dimensions: 1. 
 
-Used in calibrating the whistle model.  The tuning file must specify actual, _measured_ frequencies for the instrument, rather than target frequencies.
+Used in calibrating the NAF model for a given instrument.  The tuning file must specify actual, _measured_ frequencies for the instrument, rather than target frequencies.
 
 ### Grouped-hole position &amp; size
 Varies the total bore length and spacing between holes, and the sizes of holes, to minimize the tuning error.  The holes for each hand are equally spaced. Total number of dimensions = 1 for no holes, 11 for 6 holes, 13 for 7 holes.
@@ -27,9 +27,10 @@ Varies the total bore length and spacing between holes, and the sizes of holes, 
 Varies the sizes of all holes to minimize the tuning error.  Total number of dimensions = number of holes.
 
 ### Single taper, grouped hole
-Introduces a three-section bore with a taper in the middle section.  Keeps the diameter at the bottom bore point constant.  Varies the following dimensions:
-- Diameter of the bottom section, relative to the diameter of the bottom section.
-- Position of the second bore point, relative to the total bore length.
+Introduces a three-section bore with a taper.  Keeps the diameter at the bottom bore point constant.  Varies the following dimensions:
+- Diameter of the top section, relative to the diameter of the bottom section.
+- Position of the start of the taper, relative to the total bore length.
+- Length of the taper, relative to the bore length below the taper.
 - Total bore length.
 - Spacing between holes, with equal spacing between the holes for each hand.
 - Hole sizes.
@@ -44,8 +45,9 @@ Identical to the [[Single taper, no hole grouping|Optimizers-in-the-NAF-Study-Mo
 
 ### Single taper, no hole grouping
 Introduces a three-section bore with a taper in the middle section.  Keeps the diameter at the bottom bore point constant.  Varies the following dimensions:
-- Diameter of the bottom section, relative to the diameter of the bottom section.
-- Position of the second bore point, relative to the total bore length.
+- Diameter of the top section, relative to the diameter of the bottom section.
+- Position of the start of the taper, relative to the total bore length.
+- Length of the taper, relative to the bore length below the taper.
 - Total bore length.
 - Spacing between holes, varied independently of each other.
 - Hole sizes.
