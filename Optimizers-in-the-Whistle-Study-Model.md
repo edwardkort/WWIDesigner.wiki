@@ -1,15 +1,15 @@
 ## Introduction
 This page summarizes the optimizer tools that the whistle study model provides.  Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  The whistle study model currently supports the optimizers listed below.
 
-	[[Window Height Calibrator|#1-window-height-calibrator]]
-	[[Beta Calibrator|#2-beta-calibrator]]
-	[[Length Optimizer|3-length-optimizer]]
-	[[Hole Size Optimizer|4-hole-size-optimizer]]
-	[[Hole Spacing Optimizer|5-hole-spacing-optimizer]]
-	[[Hole Size+Spacing Optimizer|#6-hole-sizespacing-optimizer]]
-	[[Taper Optimizer|#7-taper-optimizer]]
-	[[Hole and Taper Optimizer|#8-hole-and-taper-optimizer]]
-	[[Rough-Cut Optimizer|#9-rough-cut-optimizer]]
+- [[Window Height Calibrator|Optimizers-in-the-Whistle-Study-Model#1-window-height-calibrator]]
+- [[Beta Calibrator|Optimizers-in-the-Whistle-Study-Model#2-beta-calibrator]]
+- [[Length Optimizer|Optimizers-in-the-Whistle-Study-Model#3-length-optimizer]]
+- [[Hole Size Optimizer|Optimizers-in-the-Whistle-Study-Model#4-hole-size-optimizer]]
+- [[Hole Spacing Optimizer|Optimizers-in-the-Whistle-Study-Model#5-hole-spacing-optimizer]]
+- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]]
+- [[Taper Optimizer|Optimizers-in-the-Whistle-Study-Model#7-taper-optimizer]]
+- [[Hole and Taper Optimizer|Optimizers-in-the-Whistle-Study-Model#8-hole-and-taper-optimizer]]
+- [[Rough-Cut Optimizer|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]]
 
 When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).  Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the whistle model, for all notes in the tuning file that have a target frequency.
 
