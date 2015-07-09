@@ -15,7 +15,7 @@ Unless specified below, optimizers minimize the difference in cents between the 
 ### Fipple factor
 Determines the fipple factor value for a given instrument. Ideally, this optimization should be run with a flute with no holes. However, if the flute and corresponding tuning file have holes, the optimizer will use the note/fingering with the lowest frequency to minimize the difference between this measured frequency in the tuning file and the prediction of the NAF model. Total number of dimensions: 1. 
 
-Used in calibrating the NAF model for a given instrument.  The tuning file must specify actual, _measured_ frequencies for the instrument, rather than target frequencies.
+Used in calibrating the NAF model for a given instrument.  The tuning file must specify actual, _measured_ frequencies for the instrument, rather than target frequencies. And the instrument file must also specify actual, _measured_ dimensions.
 
 ### Grouped-hole position &amp; size
 Varies the total bore length and spacing between holes, and the sizes of holes, to minimize the tuning error.  Hole-spacing groups (a set of adjacent holes with the same inter-hole spacing) are set in the interface. Total number of dimensions = 1 for no holes, and varies with the number of holes and groups.
