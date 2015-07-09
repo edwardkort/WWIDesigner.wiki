@@ -11,7 +11,7 @@ This page summarizes the optimizer tools that the whistle study model provides. 
 - [[Hole and Taper Optimizer|Optimizers-in-the-Whistle-Study-Model#8-hole-and-taper-optimizer]]
 - [[Rough-Cut Optimizer|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]]
 
-When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).  Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the whistle model, for all notes in the tuning file that have a target frequency.
+Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the whistle model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
 ### 1. Window Height Calibrator
 Varies the window height to minimize the difference between the measured _maximum_ frequencies and the predictions of the whistle model. Total number of dimensions: 1. 
@@ -42,5 +42,6 @@ Introduces a basic two-section taper in the bore.  Keeps the diameter at the fir
 Introduces a basic two-section taper in the bore.  Varies the total bore length, spacing between holes, the sizes of holes, the position of the second bore point, and the diameter at the bottom bore point.  Keeps the diameter at the first and second bore points constant.  Total number of dimensions = 2 * number of holes + 3.
 
 ### 9. Rough-Cut Optimizer
-Similar to the hole spacing optimizer, varies the total bore length and the spacing between holes to minimize the tuning error.  Total number of dimensions = number of holes + 1.  However, whereas the other optimizers start from the current dimensions of the instrument, the rough-cut optimizer tries a wide variety of starting points searching for the best geometry.  Useful when starting from a very rough draft of an instrument, or modifying a design for a drastically different tuning.
+Similar to the hole spacing optimizer, varies the total bore length and the spacing between holes to minimize the tuning error.  Total number of dimensions = number of holes + 1.  
 
+Whereas the other optimizers start from the current dimensions of the instrument, the rough-cut optimizer tries a wide variety of starting points searching for the best geometry.  Useful when starting from a very rough draft of an instrument, or modifying a design for a drastically different tuning.
