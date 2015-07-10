@@ -16,28 +16,28 @@ Use WIDesigner to record the current dimensions of the whistle in an instrument 
 
 ### 2. Calibrate the Model
 Measure the minimum and maximum frequency of the fundamental and next three overtones according to
-[these definitions](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#measuring-frequencies) and record them in a tuning file.  You can create your file from the sample file WhistleStudy\tunings\BellNoteTuning-0hole.xml if your instrument's hole table is empty, or WhistleStudy\tunings\BellNoteTuning-6hole.xml if your instrument's hole table has 6 holes. You don't need to enter target frequencies in this tuning file.
+[[these definitions|Working-With-the-Whistle-Study-Model#measuring-frequencies]] and record them in a tuning file.  You can create your file from the sample file WhistleStudy\tunings\BellNoteTuning-0hole.xml if your instrument's hole table is empty, or WhistleStudy\tunings\BellNoteTuning-6hole.xml if your instrument's hole table has 6 holes. You don't need to enter target frequencies in this tuning file.
 
-Use [the procedure here](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model) to get recommended values for window height and beta.
+Use [[the procedure here|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]] to get recommended values for window height and beta.
 
 ### 3a. Optimize the Design with Default Constraints
 If you haven't already done so, enter rough guesses for the diameter and position of the holes, in the hole table of your instrument definition.
 
 Choose a tuning file with target frequencies for the notes of your whistle.  You can use one of the WIDesigner sample files, or create your own.  Select this tuning file in the Tuning branch of the Study panel.
 
-Set a [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level) in the _Edit-->Options..._ dialog.
+Set a [[blowing level|WIDesigner-Options#blowing-level]] in the _Edit-->Options..._ dialog.
 
-Select "6. Hole Size+Spacing Optimizer" in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
+Select [["6. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]] in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
 
-Use the WIDesigner tools to [evaluate the new instrument definition](/edwardkort/WWIDesigner/wiki/Evaluating-Instruments-with-the-Whistle-Model).
+Use the WIDesigner tools to [[evaluate the new instrument definition|Evaluating-Instruments-with-the-Whistle-Model]].
 - If the tuning is satisfactory, save the instrument in a file, as the first draft of your instrument design.
 - If some notes aren't quite right, you can manually adjust hole sizes and positions to see the effect on tuning.
 - If the tuning isn't satisfactory, or some hole sizes or spacings are larger or smaller than you want, you can re-run the optimization with customized constraints, as described in the next section.
-- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using "5. Hole Spacing Optimizer" to find optimal positions for these holes.
-- If you want the holes in specific positions, enter these positions in the instrument definition, and re-run the optimization using "4. Hole Size Optimizer" to find optimal sizes for these holes.
+- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using [["5. Hole Spacing Optimizer"|Optimizers-in-the-Whistle-Study-Model#5-hole-spacing-optimizer]] to find optimal positions for these holes.
+- If you want the holes in specific positions, enter these positions in the instrument definition, and re-run the optimization using [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-Study-Model#4-hole-size-optimizer]] to find optimal sizes for these holes.
 
 ### 3b. Optimize the Design with Custom Constraints
-Select your instrument definition in the Instrument branch of the Study panel, and "6. Hole Size+Spacing Optimizer" in the Optimizer branch.  Run _File-->Create default constraints_ to create a new constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
+Select your instrument definition in the Instrument branch of the Study panel, and [["6. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
 
 Select your customized constraints in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
@@ -46,15 +46,15 @@ Select your customized constraints in the Optimizer branch of the Study panel, a
 When you have an instrument design you are satisfied with, you can drill the holes, and perhaps trim the bore closer to its final length.  Drill the holes under-sized at first, to allow for fine-tuning.  Once you have holes drilled, you can re-measure the whistle and re-calibrate the whistle model.  If the re-calibration produces new values for window height or beta, you may want to re-optimize the hole sizes with the new values.
 
 ### 1. Re-Calibrate the Model
-Measure [minimum and maximum frequencies](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#measuring-frequencies) again, this time for all of the notes of the whistle and record them in a tuning file, along with the target frequencies for each note.
+Measure [[minimum and maximum frequencies|Working-With-the-Whistle-Study-Model#measuring-frequencies]] again, this time for all of the notes of the whistle and record them in a tuning file, along with the target frequencies for each note.
 
-Use [the procedure here](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model) to get new values for window height and beta.
+Use [[the procedure here|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]] to get new values for window height and beta.
 
 ### 2a. Re-Optimize Hole Sizes with Default Constraints
-With your draft instrument design and tuning file selected in the Study panel, select "4. Hole Size Optimizer" in the Optimizer branch, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
+With your draft instrument design and tuning file selected in the Study panel, select [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-Study-Model#4-hole-size-optimizer]] in the Optimizer branch, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
 ### 2b. Re-Optimize Hole Sizes with Custom Constraints
-Select your instrument definition in the Instrument branch of the Study panel, and "4. Hole Size Optimizer" in the Optimizer branch.  Run _File-->Create default constraints_ to create a new hole-size constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
+Select your instrument definition in the Instrument branch of the Study panel, and [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-Study-Model#4-hole-size-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new hole-size constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
 
 Once a tonehole is drilled, you can make it larger, but you can't generally make it smaller.  With custom constraints, you can enter the existing diameter of each hole as the lower bound for the hole size.
 
@@ -66,9 +66,9 @@ We recommend that you always make the final tuning adjustments--trimming the bor
 
 ## Planning a New Whistle
 
-If your construction process allows you to make different bore tapers, the whistle study model can optimize simple two-section tapered bores.  Create three entries in the instrument's list of bore points.  The first entry supplies the position and diameter at the head of the bore.  The second entry supplies the bore diameter where the two tapered sections meet.  Selecting "7. Taper Optimizer" in the Optimizer branch will keep these two diameters constant, and vary the diameter at the end of the bore, and the position of the second bore point, to optimize the tuning.
+If your construction process allows you to make different bore tapers, the whistle study model can optimize simple two-section tapered bores.  Create three entries in the instrument's list of bore points.  The first entry supplies the position and diameter at the head of the bore.  The second entry supplies the bore diameter where the two tapered sections meet.  Selecting [["7. Taper Optimizer"|Optimizers-in-the-Whistle-Study-Model#7-taper-optimizer]] in the Optimizer branch will keep these two diameters constant, and vary the diameter at the end of the bore, and the position of the second bore point, to optimize the tuning.
 
-Selecting "8. Hole and Taper Optimizer" will keep the first two diameters constant, and vary the following to optimize the tuning:
+Selecting [["8. Hole and Taper Optimizer"|Optimizers-in-the-Whistle-Study-Model#8-hole-and-taper-optimizer]] will keep the first two diameters constant, and vary the following to optimize the tuning:
 - Bore length and diameter at the end of the bore
 - Position of the second bore point
 - Position and diameter of each tonehole
