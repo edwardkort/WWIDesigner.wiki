@@ -28,7 +28,7 @@ The study model (currently either whistle or NAF) also plays a role, defining th
 A categorical hierarchy grouping Constraints instances would then be:
 number of tone holes => objective function name => study model name. As implemented under the NafStudyModel, the UI attempts to help the user in creating and selecting the appropriate Constraints for the instrument and optimizer (really the objective function) being used for a given optimization. The next paragraphs describe these UI features.
 ### Menu support for Constraints
-The **Options** dialog offers a new preference, the base directory for all Constraints files. The UI uses this base directory to build a file path that reflects the categorical hierarchy described above.
+The [[**Options** dialog|WIDesigner-Options]] offers a new preference, the [[base directory for Constraints files|WIDesigner-Options#constraints-directory]]. The UI uses this base directory to build a file path that reflects the categorical hierarchy described above.
 The UI offers 4 new menu items in the **File** menu specific to Constraints handling:
 * **Open constraints...** is only enabled when the base directory is set in the **Options** dialog, and an Instrument and Optimizer are selected in the Study View. When selected, this menu item invokes an **Open** dialog set to the appropriate constraints directory. Exiting the dialog resets the "lastDirectory" value of the UI to its prior value.
 * **Save-as constraints...** similarly opens a **Save** dialog in the appropriate directory. This menu item is enabled whenever Constraints are selected in the editor pane.
