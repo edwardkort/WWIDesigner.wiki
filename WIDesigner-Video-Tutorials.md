@@ -3,6 +3,7 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [1. WIDesigner Introduction](http://youtu.be/a3HMenuisBk)
 * [2. WIDesigner Installation](http://youtu.be/nDlKJURdHfw)
 * [3. WIDesigner User Interface Tips and Tricks](http://youtu.be/X-d__lfwmQQ)
+* [16. WIDesigner Note Spectrum Graphing](http://youtu.be/scRkbepDRfc)
 
 ### Native American Flute Tutorial Videos
 * [4. WIDesigner Instrument Representation - NAF](http://youtu.be/7sdnDpqy278)
