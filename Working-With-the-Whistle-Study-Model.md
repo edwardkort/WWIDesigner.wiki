@@ -62,7 +62,7 @@ in the Optimizer branch of the Study panel.
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
 The window height of this new instrument minimizes the deviation
 between the measured maximum frequencies, and the predictions
-of the whistle model.  Transfer this window width to your original
+of the whistle model.  Transfer this window height to your original
 instrument definition.
 
 1. Select your instrument and tuning files in the WIDesigner Study panel.
