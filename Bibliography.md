@@ -4,6 +4,8 @@ WIDesigner uses a model for instrument bores that can be found in most modern ac
 
 * Neville H. Fletcher, Thomas D. Rossing, _The Physics of Musical Instruments_, New York: Springer Science+Business Media Inc., 2010.
 
+* Antoine Chaigne, Jean Kergomard, _Acoustique des instruments de musique_, Belin, 2013.
+
 WIDesigner uses a tonehole model derived from the following work:
 
 * Antoine Lefebvre, "Computational Acoustic Methods for the Design of Woodwind Instruments", Ph.D. Thesis, McGill University, 2011.
