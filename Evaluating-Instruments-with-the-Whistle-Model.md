@@ -2,11 +2,9 @@
 
 This tutorial illustrates how you can use the _Calculate tuning_ and _Graph tuning_ tools to evaluate the tuning of an instrument.
 It assumes you have followed the instructions in
-[Working With the Whistle Study Model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model) to
-[measure](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#measuring-frequencies)
-the tuning of your whistle, and
-[calibrate](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model)
-the model for your instrument.
+[[Working With the Whistle Study Model|Working-With-the-Whistle-Study-Model]]
+or [[Working With the Flute Study Model]] to
+measure the tuning of your whistle or flute, and calibrate the model for your instrument.
 As our example, we use the sample PVC high-D whistle included with the WIDesigner release:
 the instrument definition is at WhistleStudy\instruments\SamplePVC-Whistle.xml, the tuning is at
 WhistleStudy\tunings\SamplePVC-tuning.xml.
@@ -26,19 +24,19 @@ the _Calculate tuning_ tool produces the table below.
 
 ### About the Tuning Table
 
-In this table, the whistle model displays three sets of information.
+In this table, the whistle model and flute model display three sets of information.
 
-- For the nominal playing frequency: the expected or target value from the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the nominal playing frequency: the expected or target value from the tuning file, the predicted value from the model, and the difference between the two, in cents.
 
-- For the minimum frequency: the actual value as given in the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the minimum frequency: the actual value as given in the tuning file, the predicted value from the model, and the difference between the two, in cents.
 
-- For the maximum frequency: the actual value as given in the tuning file, the predicted value from the whistle model, and the difference between the two, in cents.
+- For the maximum frequency: the actual value as given in the tuning file, the predicted value from the model, and the difference between the two, in cents.
 
 The bottom two rows in the table summarize the deviation columns, giving the average difference, and the [root-mean-square difference](https://en.wikipedia.org/wiki/Root-mean-square_deviation).
 
 ### What the Table Tells Us
 
-When we have measured fmax and fmin values, the tuning table tells us how well the whistle model is predicting these numbers.
+When we have measured fmax and fmin values, the tuning table tells us how well the whistle model or flute model are predicting these numbers.
 
 For the sample PVC whistle, we see that most of the fmax deviations are small, with the exception of the high C#.  This indicates that the Window Height in the instrument file is set appropriately, and except for that high C#, the whistle model can accurately predict fmax.
 
@@ -56,18 +54,18 @@ For the sample PVC whistle, The _Graph tuning_ tool produces the table below.
 
 ### About the Tuning Graph
 
-The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured blue.  This colouring works well with a typical whistle tuning, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds (tonic) and As (dominant) of a D whistle.  This line colouring scheme may not work as well for other forms of tuning. 
+The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model or flute model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured blue.  This colouring works well with a typical whistle or keyless flute range, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds (tonic) and As (dominant) of a D whistle or flute.  This line colouring scheme may not work as well for other forms of tuning. 
 
-The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the whistle model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.
+The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.
 
 The filled dots--green circles, yellow triangles, and red triangles--show the calculated reactance at the _target_ playing frequency.  These dots are yellow when the target is close to fmax or fmin, red when the target is beyond fmax or fmin, and green when the target is comfortably between fmax and fmin.  A green dot predicts that it is _possible_ to play the note at the target frequency, if you have good breath control.  However, that doesn't mean it will be _easy_ to play the target frequency in the middle of a tune.
 
 The open blue circles mark the frequencies that a hypothetical player would comfortably produce at the specified [blowing level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level):
-playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed in the windway increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.  The assumption is that a whistle with a uniform blowing pattern will be easier to play in tune.  Where the open blue circle is below the filled (target) dot, this blowing pattern will play the note flat.  Where the open blue circle is above the filled dot, the blowing pattern will play the note sharp.
+playing closer to fmax at the lowest note, and closer to fmin at the highest note, with the air speed increasing uniformly from the lowest note to the highest.  If you change the blowing level, only the position of these blue circles will change, the rest of the graph remains the same.  The assumption is that a whistle with a uniform blowing pattern will be easier to play in tune.  Where the open blue circle is below the filled (target) dot, this blowing pattern will play the note flat.  Where the open blue circle is above the filled dot, the blowing pattern will play the note sharp.
 
 ### What the Graph Tells Us
 
-The tuning graphs gives us a visual indication of how well the whistle plays in tune, and where the trouble spots might be.
+The tuning graphs gives us a visual indication of how well the whistle or flute plays in tune, and where the trouble spots might be.
 
 For the sample PVC whistle, other than C-natural and C# the first octave should be easy to play in tune.  For C-natural and C#, the filled circle (target) is well below the open blue circle (prediction), suggesting they will tend to play sharp unless you drop your breath pressure when you play them.  The red triangle on low D indicates that the target frequency is higher than the predicted fmax.  However, the difference looks small, and is likely within the prediction error we can expect from the model.  (In fact, the target frequency is less than the _measured_ fmax for the low D on this whistle.)
 
