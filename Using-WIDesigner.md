@@ -35,7 +35,7 @@ as a function of frequency for the notes in the tuning.  This tool is most usefu
 
 *Tool-->Graph note spectrum* displays a [[graph of the impedance spectrum|Reading-the-Note-Spectrum-Graph]] for a selected fingering.
 
-*Tool-->Supplementary Info* displays a table of additional information calculated from the tuning model.  (The mathematical models used to calculate this information are somewhat speculative, so it should be used with caution.)
+*Tool-->Supplementary Info* displays a [[table of additional information|The Supplementary Information Table]] calculated from the tuning model.  (The mathematical models used to calculate this information are somewhat speculative, so it should be used with caution.)
 
 ## Optimizing Instruments
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
