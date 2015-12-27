@@ -1,7 +1,7 @@
 ## Introduction
-WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  At present, it supports only fipple flutes, but we hope to add transverse flutes and reeds in the near future.  This page introduces the WIDesigner facilities for [describing](#data-files), [evaluating](#modeling-instrument-tuning), and [improving](#optimizing-instruments), instrument designs.
+WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  As of the next release, it supports fipple flutes and transverse flutes, although the transverse flute model needs additional validation.  We hope to add reeds in the near future.  This page introduces the WIDesigner facilities for [describing](#data-files), [evaluating](#modelling-instrument-tuning), and [improving](#optimizing-instruments), instrument designs.
 
-WIDesigner supports two "Study Models," two ways of looking at instrument tuning. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-Study-Model]]. 
+WIDesigner supports three "Study Models," for three different classes of instruments. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-Study-Model]]. 
 
 ### Learning More
 [[WIDesigner Options|WIDesigner-Options]] describes how to choose a study model, and set other WIDesigner parameters.
@@ -15,13 +15,13 @@ See the [[Bibliography|Bibliography]] for published work describing the acoustic
 ## Data Files
 WIDesigner stores three types of data in XML files.  Users can display and edit each type of file either using the WIDesigner GUI panels, or directly as XML.  Users can open one or more files of each type.  WIDesigner displays the open files of each type in the left-hand **Study** panel.  Users select specific files to work with from the Study panel.
 
-**Instrument** files record the description and geometry of an instrument, including the number of holes and their size and positions, and any changes in bore taper.  Positions are all measured from the same origin at the mouthpiece end of the instrument toward the open end of the bore.  While you may use whatever origin you find convenient, for fipple flutes we use the position of the sound blade or splitting edge at the bottom of the window or "true sound hole".  This is the reference point for defining the mouthpiece position, so all of the examples have Mouthpiece Position set to 0.0.
+**Instrument** files record the description and geometry of an instrument, including the number of holes and their size and positions, and any changes in bore taper.  Positions are all measured from the same origin at the mouthpiece end of the instrument toward the open end of the bore.  While you may use whatever origin you find convenient, for fipple flutes we generally use the position of the sound blade or splitting edge at the bottom of the window or "true sound hole".  For fipple flutes, this is the reference point for defining the mouthpiece position, so all of the examples have Mouthpiece Position set to 0.0.  For transverse flutes, the reference point for Mouthpiece Position is the centre of the embouchure hole.
 
 **Tuning** files record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle study model, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
 
 **Constraint** files record upper and lower bounds to be placed on each geometry dimension when optimizing an instrument design.
 
-## Modeling Instrument Tuning
+## Modelling Instrument Tuning
 Once the user selects an instrument and tuning, WIDesigner offers several tools on the Tool menu to model instrument behaviour, and evaluate how well the chosen instrument plays according to the chosen tuning.   In general, each tool displays results in a new pop-up window, but does not shift focus to that window. 
 
 *Tool-->Calculate tuning* displays an instrument tuning table in a new window, comparing predicted and target tuning.  The NAF study model displays playing frequencies only.
@@ -33,7 +33,9 @@ as a function of frequency for the notes in the tuning.  This tool is most usefu
 
 *Tool-->Sketch instrument* displays a scaled diagram of the current instrument.
 
-*Tool-->Graph note spectrum*, displays a [[graph of the impedance spectrum|Reading-the-Note-Spectrum-Graph]] for a selected fingering.
+*Tool-->Graph note spectrum* displays a [[graph of the impedance spectrum|Reading-the-Note-Spectrum-Graph]] for a selected fingering.
+
+*Tool-->Supplementary Info* displays a table of additional information calculated from the tuning model.  (The mathematical models used to calculate this information are somewhat speculative, so it should be used with caution.)
 
 ## Optimizing Instruments
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
