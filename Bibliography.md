@@ -8,6 +8,8 @@ WIDesigner uses a model for instrument bores that can be found in most modern ac
 
 WIDesigner uses a tonehole model derived from the following work:
 
+* Antoine Lefebvre, Gary P. Scavone, "Characterization of woodwind instrument toneholes with the finite element method", J. Acoust. Soc. Am., 131:3153-3163.
+
 * Antoine Lefebvre, "Computational Acoustic Methods for the Design of Woodwind Instruments", Ph.D. Thesis, McGill University, 2011.
 
 * Antoine Lefebvre, Gary P. Scavone, "Refinements to the Model of a Single Woodwind Instrument Tonehole", _Proc. 20th ISMA_, 2010.
