@@ -20,7 +20,8 @@ these instructions for [[whistle|Working-With-the-Whistle-Study-Model#measuring-
 WhistleStudy\tunings\BellNoteTuning-0hole.xml or FluteStudy\tunings\BellNoteTuning-0hole.xml if your instrument's hole table is empty,
 or WhistleStudy\tunings\BellNoteTuning-6hole.xml or FluteStudy\tunings\BellNoteTuning-6hole.xml if your instrument's hole table has 6 holes. You don't need to enter target frequencies in this tuning file.
 
-Use the procedure for [[whistle|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]] or [[flute|Working-With-the-Flute-Study-Model#calibrating-the-flute-model]] to get recommended values for window height and beta.
+Use the [[procedure for whistle|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]] to get recommended values for window height and beta.  Use the [[procedure for flute|Working-With-the-Flute-Study-Model#calibrating-the-flute-model]] to get recommended values for airstream length and beta.
+
 
 ### 3a. Optimize the Design with Default Constraints
 If you haven't already done so, enter rough guesses for the diameter and position of the holes, in the hole table of your instrument definition.
