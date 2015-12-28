@@ -9,11 +9,11 @@ This page covers two basic concepts:
 
 Additional tutorials describe the use of the whistle study model:
 
-- [[Evaluating an instrument design|Evaluating-Instruments-with-the-Whistle-Model]],
-using [[tuning tables|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table]]
-and [[graphs|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph]]
+- [[Evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
+using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
+and [[graphs|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-graph]]
 the whistle model generates.
-- [[Optimizing a whistle|Optimizing-a-Whistle-Design]] under construction
+- [[Optimizing a whistle|Optimizing-a-Whistle-or-Flute-Design]]
 
 ## Measuring Frequencies
 
@@ -56,7 +56,7 @@ You don't need to enter target frequencies for the notes.
 instrument file.  Include an estimate for window height and beta.
 
 1. Select the instrument and tuning files in the WIDesigner Study panel.
-Select [["1. Window Height Calibrator"|Optimizers-in-the-Whistle-Study-Model#1-window-height-calibrator]]
+Select [["1. Window Height Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-window-height-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
@@ -66,7 +66,7 @@ of the whistle model.  Transfer this window height to your original
 instrument definition.
 
 1. Select your instrument and tuning files in the WIDesigner Study panel.
-Select [["2. Beta Calibrator"|Optimizers-in-the-Whistle-Study-Model#2-beta-calibrator]]
+Select [["2. Beta Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-beta-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
