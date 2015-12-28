@@ -1,16 +1,16 @@
 ## Introduction
 This page summarizes the optimizer tools that the flute and whistle study models provide.  Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  The flute and whistle study models currently support the optimizers listed below.
 
-- [[Window Height Calibrator|Optimizers-in-the-Whistle-Study-Model#1-window-height-calibrator]] (whistle study model only)
-- [[Airstream Length Calibrator|Optimizers-in-the-Whistle-Study-Model#1-airstream-length-calibrator]] (flute study model only)
-- [[Beta Calibrator|Optimizers-in-the-Whistle-Study-Model#2-beta-calibrator]]
-- [[Length Optimizer|Optimizers-in-the-Whistle-Study-Model#3-length-optimizer]]
-- [[Hole Size Optimizer|Optimizers-in-the-Whistle-Study-Model#4-hole-size-optimizer]]
-- [[Hole Spacing Optimizer|Optimizers-in-the-Whistle-Study-Model#5-hole-spacing-optimizer]]
-- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]]
-- [[Taper Optimizer|Optimizers-in-the-Whistle-Study-Model#7-taper-optimizer]]
-- [[Hole and Taper Optimizer|Optimizers-in-the-Whistle-Study-Model#8-hole-and-taper-optimizer]]
-- [[Rough-Cut Optimizer|Optimizers-in-the-Whistle-Study-Model#6-hole-sizespacing-optimizer]]
+- [[Window Height Calibrator|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-window-height-calibrator]] (whistle study model only)
+- [[Airstream Length Calibrator|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-airstream-length-calibrator]] (flute study model only)
+- [[Beta Calibrator|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-beta-calibrator]]
+- [[Length Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#3-length-optimizer]]
+- [[Hole Size Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-size-optimizer]]
+- [[Hole Spacing Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#5-hole-spacing-optimizer]]
+- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#6-hole-sizespacing-optimizer]]
+- [[Taper Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#7-taper-optimizer]]
+- [[Hole and Taper Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#8-hole-and-taper-optimizer]]
+- [[Rough-Cut Optimizer|Optimizers-in-the-Whistle-and-Flute-Study-Models#9-rough-cut-optimizer]]
 
 Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the flute model or whistle model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
