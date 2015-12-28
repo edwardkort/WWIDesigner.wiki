@@ -32,7 +32,7 @@ Set a [[blowing level|WIDesigner-Options#blowing-level]] in the _Edit-->Options.
 
 Select [["6. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#6-hole-sizespacing-optimizer]] in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
 
-Use the WIDesigner tools to [[evaluate the new instrument definition|Evaluating-Instruments-with-the-Whistle-Model]].
+Use the WIDesigner tools to [[evaluate the new instrument definition|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]].
 - If the tuning is satisfactory, save the instrument in a file, as the first draft of your instrument design.
 - If some notes aren't quite right, you can manually adjust hole sizes and positions to see the effect on tuning.
 - If the tuning isn't satisfactory, or some hole sizes or spacings are larger or smaller than you want, you can re-run the optimization with customized constraints, as described in the next section.
