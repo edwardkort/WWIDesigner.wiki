@@ -9,11 +9,11 @@ This page covers two basic concepts:
 
 Additional tutorials describe the use of the flute study model:
 
-- [[Evaluating an instrument design|Evaluating-Instruments-with-the-Whistle-Model]],
-using [[tuning tables|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table]]
-and [[graphs|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph]]
+- [[Evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
+using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
+and [[graphs|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-graph]]
 the flute model generates.
-- [[Optimizing a flute|Optimizing-a-Whistle-Design]].
+- [[Optimizing a flute|Optimizing-a-Whistle-or-Flute-Design]].
 
 ## Measuring Frequencies
 
@@ -61,7 +61,7 @@ as best you can while measuring maximum and minimum frequencies.
 instrument file.  Include an estimate for airstream length, airstream height, and beta.
 
 1. Select the instrument and tuning files in the WIDesigner Study panel.
-Select [["1. Airstream Length Calibrator"|Optimizers-in-the-Whistle-Study-Model#1-airstream-length-calibrator]]
+Select [["1. Airstream Length Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-airstream-length-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
@@ -71,7 +71,7 @@ of the flute model.  Transfer this airstream length to your original
 instrument definition.
 
 1. Select your instrument and tuning files in the WIDesigner Study panel.
-Select [["2. Beta Calibrator"|Optimizers-in-the-Whistle-Study-Model#2-beta-calibrator]]
+Select [["2. Beta Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-beta-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
