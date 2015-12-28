@@ -9,7 +9,7 @@ Use the WIDesigner options dialog, at *Edit-->Options...,* to select a study mod
 
 ### Study Model
 
-The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes and a corresponding set of optimizers.  The **Whistle Study Model** predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offers a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-Study-Model]]. 
+The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes and a corresponding set of optimizers.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-Study-Model]]. 
 
 ### Length Type
 
@@ -25,6 +25,6 @@ WIDesigner uses a multi-level directory structure for storing constraints files 
 
 ### Blowing Level
 
-The whistle study model, because it models a range of possible frequencies for each note, needs an indication of how hard you like to blow your instrument.  You may tend to blow a whistle hard, so that notes are approaching the point where they break into the next register; or you may tend to blow a whistle softly, so that notes in the upper register approach the point where they drop into the lower register.  The **blowing level** attempts to quantify this with an abstract number, from 0 (softest blowing) to 10 (hardest blowing).
+The whistle study model and flute study model, because they model a range of possible frequencies for each note, need an indication of how hard you like to blow your instrument.  You may tend to blow a whistle hard, so that notes are approaching the point where they break into the next register; or you may tend to blow a whistle softly, so that notes in the upper register approach the point where they drop into the lower register.  The **blowing level** attempts to quantify this with an abstract number, from 0 (softest blowing) to 10 (hardest blowing).
 
-The blowing level affects the whistle model's prediction of nominal playing frequency, shown on [[the tuning table|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table]]. These frequencies appear on [[the tuning graph|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph]] as a line of open blue circles. 
+The blowing level affects the whistle or flute model's prediction of nominal playing frequency, shown on [[the tuning table|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-table]]. These frequencies appear on [[the tuning graph|Evaluating-Instruments-with-the-Whistle-Model#the-tuning-graph]] as a line of open blue circles. 
