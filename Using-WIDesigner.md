@@ -8,7 +8,7 @@ WIDesigner supports three "Study Models," for three different classes of instrum
 See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTube videos describing how to use the program,
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
-[[Working With the Whistle Study Model|Working-With-the-Whistle-Study-Model]] introduces the whistle study model, with links to tutorials on using it. And [WIDesigner, latest release](https://github.com/edwardkort/WWIDesigner/releases/latest) provides the latest release of the software, sample files, and source code.
+[[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials. And [WIDesigner, latest release](https://github.com/edwardkort/WWIDesigner/releases/latest) provides the latest release of the software, sample files, and source code.
 
 See the [[Bibliography|Bibliography]] for published work describing the acoustic models in WIDesigner.
 
