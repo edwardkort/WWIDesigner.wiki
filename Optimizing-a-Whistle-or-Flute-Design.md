@@ -5,7 +5,7 @@ This tutorial illustrates how to use WIDesigner to optimize the design of a whis
 - [Planning the Toneholes](#planning-the-toneholes), after the head and bore of the instrument are more-or-less complete, before you drill any toneholes.  Leave the bore a bit long, to allow for fine-tuning. At this point, the instrument plays just the fundamental note, somewhat flat of the final design pitch.  By overblowing, you can generally play at least three overtones above that.
 - [Fine-Tuning the Model](#fine-tuning-the-model), for an instrument that has toneholes that are still substantially smaller than the final size.
 - [Fine-Tuning the Instrument](#fine-tuning-the-instrument), when the holes are close to their final size.
-- [Planning a New Instrument](#planning-a-new-instrument), while a flute or whistle is still on the drawing board, and you want to include changes to the bore taper in your design.
+- [Planning a New Instrument](#planning-a-new-instrument), when you want to include changes to the bore taper while a flute or whistle is still on the drawing board.
 
 If your design has a tuning slide, we suggest you make all tuning measurements with the slide in the same position, in the middle of its range.
 
