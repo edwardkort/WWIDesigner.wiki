@@ -14,10 +14,12 @@ This page summarizes the optimizer tools that the flute and whistle study models
 
 Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the flute model or whistle model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
+The tutorial [[Optimizing a Whistle or Flute Design]] explains a process for using these optimizers to optimize the design of a whistle or transverse flute.
+
 ### 1. Window Height Calibrator
 Varies the window height to minimize the difference between the measured _maximum_ frequencies and the predictions of the whistle model. Total number of dimensions: 1. 
 
-Used in [calibrating the whistle model](/edwardkort/WWIDesigner/wiki/Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model).  The tuning file must include measured maximum frequencies for at least some of the notes.
+Used in [[calibrating the whistle model|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]].  The tuning file must include measured maximum frequencies for at least some of the notes.
 
 ### 1. Airstream Length Calibrator
 Varies the airstream to minimize the difference between the measured _maximum_ frequencies and the predictions of the flute model. Total number of dimensions: 1. 
