@@ -8,9 +8,13 @@ WIDesigner supports three "Study Models," for three different classes of instrum
 See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTube videos describing how to use the program,
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
-[[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials. And [WIDesigner, latest release](https://github.com/edwardkort/WWIDesigner/releases/latest) provides the latest release of the software, sample files, and source code.
+[[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials. [[Optimizers in the NAF Study Model]] and [[Optimizers in the Whistle and Flute Study Models]] are reference pages for the optimization tools WIDesigner supports.
 
-See the [[Bibliography|Bibliography]] for published work describing the acoustic models in WIDesigner.
+The written tutorial pages include instructions on [[Optimizing a Whistle or Flute Design]], and information on the evaluation tools: [[Evaluating Instruments with the Tuning Table and Tuning Graph]], [[Reading the Note Spectrum Graph]], and [[the Supplementary Information Table|The Supplementary Information Table]].
+
+[WIDesigner, latest release](https://github.com/edwardkort/WWIDesigner/releases/latest) provides the latest release of the software, sample files, and source code.
+
+See the [[Bibliography]] for published work describing the acoustic models in WIDesigner.
 
 ## Data Files
 WIDesigner stores three types of data in XML files.  Users can display and edit each type of file either using the WIDesigner GUI panels, or directly as XML.  Users can open one or more files of each type.  WIDesigner displays the open files of each type in the left-hand **Study** panel.  Users select specific files to work with from the Study panel.
