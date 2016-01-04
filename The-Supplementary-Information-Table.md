@@ -1,6 +1,6 @@
 ## Introduction
 
-The next release of WIDesigner will introduce a new tool for evaluating instrument performance: _Supplementary Info_. This tool generates a table of additional information calculated by the study model.  You can use this tool with any study model.  At present, the mathematical models used to calculate this information are somewhat speculative, so it should be used with caution.
+The _Supplementary Info_ tool generates a table of additional information calculated by the study model, to assist with evaluating instrument performance.  You can use this tool with any study model.  At present, the mathematical models used to calculate this information are somewhat speculative, so it should be used with caution.
 
 ## Supplementary Information
 
