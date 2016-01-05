@@ -13,7 +13,7 @@ Additional tutorials describe the use of the flute study model:
 using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
 and [[graphs|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-graph]]
 the flute model generates.
-- [[Optimizing a flute|Optimizing-a-Whistle-or-Flute-Design]].
+- [[Optimizing a flute design|Optimizing-a-Whistle-or-Flute-Design]].
 
 ## Measuring Frequencies
 
