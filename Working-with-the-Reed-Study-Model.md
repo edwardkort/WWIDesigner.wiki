@@ -39,7 +39,7 @@ bell note.  Save these measured frequencies in a tuning file.
 instrument file.  
 
 1. Select the instrument and tuning files in the WIDesigner Study panel.
-Select [["1. Reed Calibrator"|Optimizers-in-the-Reed-Study-Models#1-reed-calibrator]]
+Select [["1. Reed Calibrator"|Optimizers-in-the-Reed-Study-Model#1-reed-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
