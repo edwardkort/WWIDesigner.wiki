@@ -4,15 +4,15 @@ This page summarizes the optimizer tools that the reed study models provides.  E
 - [[Reed Calibrator|Optimizers-in-the-Reed-Study-Model#1-reed-calibrator]]
 - [[Hole Size Optimizer|Optimizers-in-the-Reed-Study-Model#3-hole-size-optimizer]]
 - [[Hole Spacing Optimizer|Optimizers-in-the-Reed-Study-Model#4-hole-spacing-optimizer]]
-- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Reed-Study-Model#5-hole-sizespacing-optimizer]] (local and global)
+- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Reed-Study-Model#5-hole-sizespacing-optimizer-e-global-hole-sizespacing-optimizer]] (local and global)
 - [[Conical Bore Optimizer|Optimizers-in-the-Reed-Study-Model#6-conical-bore-optimizer]]
 - [[Bore Diameter Optimizer|Optimizers-in-the-Reed-Study-Model#7-bore-diameter-optimizer]]
 - [[Bore Point Position Optimizer|Optimizers-in-the-Reed-Study-Model#8-bore-point-position-optimizer]]
-- [[Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#9-bore-point-optimizer]] (local and global)
+- [[Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#9-bore-point-optimizer-f-global-bore-point-optimizer]] (local and global)
 - [[Hole and Conical Bore Optimizer|Optimizers-in-the-Reed-Study-Model#a-hole-and-conical-bore-optimizer]]
-- [[Hole and Bore Diameter Optimizer|Optimizers-in-the-Reed-Study-Model#b-hole-and-bore-diameter-optimizer]] (local and global)
+- [[Hole and Bore Diameter Optimizer|Optimizers-in-the-Reed-Study-Model#b-hole-and-bore-diameter-optimizer-g-global-hole-and-bore-diameter-optimizer]] (local and global)
 - [[Hole and Bore Point Position Optimizer|Optimizers-in-the-Reed-Study-Model#c-hole--bore-position-optimizer]]
-- [[Hole and Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#d-hole--bore-point-optimizer]] (local and global)
+- [[Hole and Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#d-hole--bore-point-optimizer-h-global-hole--bore-point-optimizer]] (local and global)
 
 Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the reed model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
@@ -47,13 +47,13 @@ Total number of dimensions = number of bore points - 2.
 Varies the position of all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  The constraints limit the absolute position of the bottom bore point,
 and the relative positions of remaining bore points.  The relative position constraints should always be greater than zero and less than 1.  Total number of dimensions = number of bore points - 2.
 
-### 9. Bore Point Optimizer
+### 9. Bore Point Optimizer, F. Global Bore Point Optimizer
 Varies the position and diameter for all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  Uses the same form of constraints as the bore diameter and bore position optimizers.  Total number of dimensions = 2 * (number of bore points - 2).
 
 ### A. Hole and Conical Bore Optimizer
 Varies position and diameter of toneholes, plus the diameter at the bottom bore point and (proportionally) any other bore points in the bottom part of the bore.  Total number of dimensions = 2 * number of holes + 2.
 
-### B. Hole and Bore Diameter Optimizer
+### B. Hole and Bore Diameter Optimizer, G. Global Hole and Bore Diameter Optimizer
 Varies position and diameter of toneholes, plus the diameter of all bore points except the top two.
 Total number of dimensions = 2 * number of holes + number of bore points - 1.
 
@@ -61,7 +61,7 @@ Total number of dimensions = 2 * number of holes + number of bore points - 1.
 Varies position and diameter of toneholes, plus the position of all bore points except the top two.
 Total number of dimensions = 2 * number of holes + number of bore points - 2.
 
-### D. Hole + Bore Point Optimizer
+### D. Hole + Bore Point Optimizer, H. Global Hole + Bore Point Optimizer
 Varies position and diameter of toneholes, plus the position and diameters of all bore points except the top two.
 Total number of dimensions = 2 * number of holes + 2 * number of bore points - 4.
 
