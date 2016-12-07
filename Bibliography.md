@@ -20,6 +20,24 @@ The model of loop gain, and of playing ranges in the whistle study model derives
 
 * Patricio de la Cuadra, "The sound of oscillating air jets: Physics, modeling and simulation in flute-like instruments," Ph.D. thesis, Stanford University, 2005.
 
+WIDesigner's global optimizers use a variant of the DIRECT global optimization method.  DIRECT was first described in:
+
+* D. R. Jones, C. D. Perttunen, and B. E. Stuckmann, "Lipschitzian optimization without the Lipschitz constant,"
+J. Optimization Theory and Applications, vol. 79, p. 157 (1993).
+
+Our implementation is adapted from that of Steven G. Johnson:
+
+* Steven G. Johnson, "The NLopt nonlinear-optimization package," Available at http://ab-initio.mit.edu/wiki/index.php/NLopt_Algorithms#DIRECT_and_DIRECT-L.
+
+* Steven G. Johnson, "cdirect re-implementation of the DIRECT and DIRECT-L algorithms," 20 May 2014.
+Available at https://github.com/stevengj/nlopt/tree/master/cdirect. 
+
+The DIRECT-C variant we use was inspired in part by the multi-level DIRECT-HD optimizer described in:
+
+* Arash Tavassoli, Kambiz Haji Hajikolaei, Soheil Sadeqi, G. Gary Wang, and Erik Kjeang,
+"Modification of DIRECT for high-dimensional design problems," Engineering Optimization, 2013, Taylor and Francis,
+DOI:10.1080/0305215X.2013.800057
+
 The model for the speed of sound and other physical properties of air derives from the following works:
 
 * P.T. Tsilingiris, "Thermophysical and transport properties of humid air at temperature range between 0 and 100 C", _Energy Conversion and Management_ 49 (2008) p.1098-1110.
