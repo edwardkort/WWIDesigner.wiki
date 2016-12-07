@@ -1,0 +1,67 @@
+## Introduction
+This page summarizes the optimizer tools that the reed study models provides.  Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  The reed study models currently support the optimizers listed below.  A number of these optimizers appear in two versions, a normal version for making local refinements to a near-optimal instrument, and a global version for finding a global optimum in the entire search space.
+
+- [[Reed Calibrator|Optimizers-in-the-Reed-Study-Model#1-reed-calibrator]]
+- [[Hole Size Optimizer|Optimizers-in-the-Reed-Study-Model#3-hole-size-optimizer]]
+- [[Hole Spacing Optimizer|Optimizers-in-the-Reed-Study-Model#4-hole-spacing-optimizer]]
+- [[Hole Size+Spacing Optimizer|Optimizers-in-the-Reed-Study-Model#5-hole-sizespacing-optimizer]] (local and global)
+- [[Conical Bore Optimizer|Optimizers-in-the-Reed-Study-Model#6-conical-bore-optimizer]]
+- [[Bore Diameter Optimizer|Optimizers-in-the-Reed-Study-Model#7-bore-diameter-optimizer]]
+- [[Bore Point Position Optimizer|Optimizers-in-the-Reed-Study-Model#8-bore-point-position-optimizer]]
+- [[Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#9-bore-point-optimizer]] (local and global)
+- [[Hole and Conical Bore Optimizer|Optimizers-in-the-Reed-Study-Model#a-hole-and-conical-bore-optimizer]]
+- [[Hole and Bore Diameter Optimizer|Optimizers-in-the-Reed-Study-Model#b-hole-and-bore-diameter-optimizer]] (local and global)
+- [[Hole and Bore Point Position Optimizer|Optimizers-in-the-Reed-Study-Model#c-hole--bore-position-optimizer]]
+- [[Hole and Bore Point Optimizer|Optimizers-in-the-Reed-Study-Model#d-hole--bore-point-optimizer]] (local and global)
+
+Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the reed model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
+
+The tutorial [[Optimizing a Reed Design]] explains a process for using these optimizers to optimize the design of a reed instrument.
+
+### 1. Reed Calibrator
+Varies the alpha and beta factors to minimize the difference between the measured playing frequencies and the predictions of the reed model. Total number of dimensions: 2. 
+
+Used in [[calibrating the reed model|Working-With-the-Reed-Study-Model#calibrating-the-reed-model]].  The tuning file must include measured frequencies for at least some of the notes.
+
+### 3. Hole Size Optimizer
+Varies the sizes of all holes to minimize the tuning error.  Total number of dimensions = number of holes.
+
+### 4. Hole Spacing Optimizer
+Varies the total bore length and the spacing between holes to minimize the tuning error.  Total number of dimensions = number of holes + 1.
+
+### 5. Hole Size+Spacing Optimizer, E. Global Hole Size+Spacing Optimizer
+Varies the total bore length and spacing between holes, and the sizes of holes, to minimize the tuning error.  Total number of dimensions = 2 * number of holes + 1.
+
+### 6. Conical Bore Optimizer
+Varies the diameter at the bottom bore point and (proportionally) any other bore points in the bottom part of the bore.  Total number of dimensions = 1.
+
+### 7. Bore Diameter Optimizer
+Varies the diameter of all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  The constraints limit the absolute diameter of the bottom bore point,
+and the relative ratios between remaining bore points.
+Use of diameter ratios rather than absolute diameters allows the constraints to control
+the direction of taper.  When the lower bound is 1.0, the bore will flare out toward the bottom;
+when the upper bound is 1.0, the bore will taper inward toward the bottom.
+Total number of dimensions = number of bore points - 2.
+
+### 8. Bore Point Position Optimizer
+Varies the position of all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  The constraints limit the absolute position of the bottom bore point,
+and the relative positions of remaining bore points.  The relative position constraints should always be greater than zero and less than 1.  Total number of dimensions = number of bore points - 2.
+
+### 9. Bore Point Optimizer
+Varies the position and diameter for all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  Uses the same form of constraints as the bore diameter and bore position optimizers.  Total number of dimensions = 2 * (number of bore points - 2).
+
+### A. Hole and Conical Bore Optimizer
+Varies position and diameter of toneholes, plus the diameter at the bottom bore point and (proportionally) any other bore points in the bottom part of the bore.  Total number of dimensions = 2 * number of holes + 2.
+
+### B. Hole and Bore Diameter Optimizer
+Varies position and diameter of toneholes, plus the diameter of all bore points except the top two.
+Total number of dimensions = 2 * number of holes + number of bore points - 1.
+
+### C. Hole + Bore Position Optimizer
+Varies position and diameter of toneholes, plus the position of all bore points except the top two.
+Total number of dimensions = 2 * number of holes + number of bore points - 2.
+
+### D. Hole + Bore Point Optimizer
+Varies position and diameter of toneholes, plus the position and diameters of all bore points except the top two.
+Total number of dimensions = 2 * number of holes + 2 * number of bore points - 4.
+
