@@ -11,6 +11,8 @@ An additional tutorial discusses
 [[evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
 using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
 the reed model generates.
+The [[reed study model provides a number of optimizers|Optimizers-in-the-reed-study-model]]
+for optimizing instrument designs.
 
 ## Measuring Frequencies
 
