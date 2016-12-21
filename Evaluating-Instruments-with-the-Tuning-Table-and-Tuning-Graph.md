@@ -14,6 +14,8 @@ WhistleStudy\tunings\SamplePVC-tuning.xml.
 
 Release 1.0.7 of WIDesigner introduces an additional tool, _Graph note spectrum_, which you can read about in [Reading the Note Spectrum Graph](/edwardkort/WWIDesigner/wiki/Reading-the-Note-Spectrum-Graph).  The next release will include [[the Supplementary Information Table|The Supplementary Information Table]] tool.
 
+The tuning table and tuning graph are also available with the NAF and reed study models, although they display less information.
+
 ## The Tuning Table
 
 For the sample PVC whistle, with the
@@ -24,7 +26,7 @@ the _Calculate tuning_ tool produces the table below.
 
 ### About the Tuning Table
 
-In this table, the whistle model and flute model display three sets of information.
+In this table, the whistle model and flute model display three sets of information as listed below.  For other study models, the table does not include predictions for minimum or maximum frequency.
 
 - For the nominal playing frequency: the expected or target value from the tuning file, the predicted value from the model, and the difference between the two, in cents.
 
