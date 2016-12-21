@@ -1,6 +1,6 @@
 ## Introduction
 
-Release 1.0.7 of WIDesigner introduces a new tool for evaluating instrument performance: _Graph note spectrum_. This tool plots impedance characteristics for a specific fingering over a range of frequencies around a specific note.  You can use this tool with both the NAF study model and the whistle study model.
+Release 1.0.7 of WIDesigner introduces a new tool for evaluating instrument performance: _Graph note spectrum_. This tool plots impedance characteristics for a specific fingering over a range of frequencies around a specific note.  You can use this tool with any study model.
 
 As our example, we use the "middle D" fingering, OXXXXX, on the sample PVC high-D whistle included with the WIDesigner release: the instrument definition is at WhistleStudy\instruments\SamplePVC-Whistle.xml, the tuning is at WhistleStudy\tunings\SamplePVC-tuning.xml.
 
@@ -22,7 +22,7 @@ The note spectrum graph displays two quantities as a function of frequency:
 
 1) The calculated impedance is plotted as a black line, more specifically ratio of the imaginary part to the real part: reactance divided by resistance.  It is impractical to graph reactance alone, because between resonances, the reactance tends to infinity.  The imaginary/real ratio, however, remains finite, so it is a much more practical quantity to graph.  Flute and whistle resonances occur where the reactance is zero; at these points the imaginary/real ratio is zero and increasing.  For frequencies at which the imaginary part is infinite, the imaginary/real ratio is zero and decreasing.
 
-2) The estimated loop gain for oscillation is plotted as a series of circles: green circles if the gain is 1 or more, red circles if the gain is less than 1.  
+2) The estimated loop gain for oscillation is plotted as a series of circles: green circles if the gain is 1 or more, red circles if the gain is less than 1.  (Loop gain is available only for the whistle and flute study model.  For other study models, the loop gain always appears as 1 on the graph.)
 
 When the tuning file gives actual playing frequencies, the graph also marks these frequencies with grey diamonds.
 
