@@ -16,7 +16,7 @@ This page summarizes the optimizer tools that the reed study models provides.  E
 
 Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the reed model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
-The tutorial [[Optimizing a Reed Design]] explains a process for using these optimizers to optimize the design of a reed instrument.
+To refine an instrument design from a reasonable initial geometry, use the local (non-global) version of an optimizer.  The success of the local optimizers can be highly dependent on the initial instrument geometry.  If you do not have a reasonable initial geometry, or want to find the best solution over the entire search space, use the global version of the optimizer.  The global optimizers generally take considerably more time than the local versions.  Global optimizers do not use the initial geometry, but success can be highly dependent on the constraints used.  You should generally reduce the constraint bounds, particularly the bounds on bore length or bore diameter ratios, to bracket the expected solution.  You may need to run several trials with different constraint bounds for best results.
 
 ### 1. Reed Calibrator
 Varies the alpha and beta factors to minimize the difference between the measured playing frequencies and the predictions of the reed model. Total number of dimensions: 2. 
