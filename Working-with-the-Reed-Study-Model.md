@@ -7,13 +7,10 @@ This page covers two basic concepts:
 - [Measuring Frequencies](#measuring-frequencies)
 - [Calibrating the Reed Model](#calibrating-the-reed-model)
 
-Additional tutorials describe the use of the reed study model:
-
-- [[Evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
+An additional tutorial discusses
+[[evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
 using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
-and [[graphs|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-graph]]
 the reed model generates.
-- [[Optimizing a reed instrument design|Optimizing-a-Reed-Design]].
 
 ## Measuring Frequencies
 
