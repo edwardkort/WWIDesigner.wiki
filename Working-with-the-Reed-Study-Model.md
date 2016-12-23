@@ -28,6 +28,9 @@ The reed model uses two calibration factors, referred to as alpha and beta.  As 
 
 You can use the procedure below to calibrate the reed model
 for a specific instrument, even while it is under construction.
+For double reeds, the calibration parameters of a reed and staple should remain the same
+if you move the reed and staple to a different instrument.
+On the other hand, the individual player may influence the calibration parameters.
 
 1. Measure the playing frequency for each note through
 the range of the instrument.  Even before drilling the holes, or
