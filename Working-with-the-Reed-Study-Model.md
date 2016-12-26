@@ -49,3 +49,40 @@ Alpha and beta for this new instrument minimize the deviation
 between the measured frequencies, and the predictions
 of the reed model.  Transfer the alpha and beta parameters to your original
 instrument definition.
+
+## Using the Calibration Spreadsheet for Calibration
+
+With reed instruments, in particular, it is not unusual to have tuning data for a single mouthpiece that comes
+from several different instruments.  For example, one double reed and staple, or one brass mouthpiece, can be tested in different tubes.  The WIDesigner reed calibrator described above cannot combine measured results from different geometries.  For these circumstances, we provide a spreadsheet with the example files,
+ReedStudy\instruments\Calibration.xlsx.
+
+1. Open the calibration spreadsheet with Microsoft Excel or other compatible spreadsheet application.
+
+1. For each instrument in which the mouthpiece is tested:
+
+    Create an instrument definition and tuning definition in WIDesigner.  The instrument definition gives the
+actual instrument geometry, _with alpha and beta for the mouthpiece both set to zero_.
+The tuning definition gives actual, measured frequencies for each note.
+
+    Run _Tool-->Supplementary Info_ to produce the
+[[Supplementary Information Table|The-Supplementary-Information-Table]].
+
+    Select the data rows of the supplementary information table, and use copy and paste
+(typically, `Ctrl-C` and `Ctrl-V`) to transfer the data to the Calibration spreadsheet,
+beginning at the second row and working downward.
+
+    Close the supplementary information table, and continue with the next instrument.
+
+1. The Calibration spreadsheet shows a graph of admittance vs. frequency, with a best-fit interpolation line.
+Some of the plotted points may be outliers, some distance away from the main trend of the data.
+The example below shows an outlier circled in red.
+
+    ![Calibration Graph](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/CalibrationGraph.png)
+
+1. If there are obvious outliers, we suggest you find each one in the data table, and delete its frequency value,
+so the outlier is not included in the graph or interpolation line.
+
+1. Read the best-fit alpha and beta values from the top of columns H and I.
+For single and double reed mouthpieces, the spreadsheet will show beta with a negative sign;
+omit the negative sign when you transfer the value to WIDesigner.
+For lip reeds, transfer alpha and beta with the signs given on the spreadsheet.
