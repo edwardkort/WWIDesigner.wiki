@@ -7,10 +7,11 @@ This page covers two basic concepts:
 - [Measuring Frequencies](#measuring-frequencies)
 - [Calibrating the Reed Model](#calibrating-the-reed-model)
 
-An additional tutorial discusses
+Additional tutorials discuss
 [[evaluating an instrument design|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]],
 using [[tuning tables|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]]
-the reed model generates.
+the reed model generates; and describe sample files used to
+[[design simple PVC didgeridoos|Reed-Instrument-Example:-Didgeridoos]].
 The [[reed study model provides a number of optimizers|Optimizers-in-the-reed-study-model]]
 for optimizing instrument designs.
 
