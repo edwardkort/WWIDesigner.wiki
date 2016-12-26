@@ -16,15 +16,18 @@ This page summarizes the optimizer tools that the reed study models provides.  E
 
 Unless specified below, optimizers minimize the difference in cents between the target frequency and the frequency predicted by the reed model, for all notes in the tuning file that have a target frequency.  When optimizing the tuning of more than one note, the optimizer minimizes the sum of the squares of the differences (multiplied by any optimization weights).
 
-The reed study model offers a number of options for optimizing the bore profile,
-and the bore profile optimizations, in particular, tend to be difficult for optimizers.
-The standard (local) optimizers works well refining an instrument design from a reasonable initial geometry.
-However, the success of the local optimizers can be highly dependent on the initial instrument geometry.  If you do not have a reasonable initial geometry, or want to find the best solution over the entire search space, use the global version of the optimizer.  The global optimizers generally take considerably more time than the local versions.  Global optimizers do not use the initial geometry, but success can be highly dependent on the constraints used.  You should generally reduce the constraint bounds, particularly the bounds on bore length or bore diameter ratios, to bracket the expected solution.  You may need to run several trials with different constraint bounds for best results.
+The reed study model offers a number of options for optimizing the bore profile.
+The bore profile optimizations, in particular, tend to be difficult for optimizers.
+The standard (local) optimizers work well refining an instrument design from a reasonable initial geometry.
+However, the success of the local optimizers can be highly dependent on the initial instrument geometry.
+A local optimizer may find a local optimum close to the initial geometry, missing a much better global optimum that is farther away.  
+
+If you do not have a reasonable initial geometry, or want to find the best solution over the entire search space, use the global version of the optimizer.  The global optimizers may take considerably more time than the local versions.  Global optimizers do not use the initial geometry, but success can be highly dependent on the constraints used.  You should generally reduce the constraint bounds, particularly the bounds on bore length or bore diameter ratios, to bracket the expected solution.  You may need to run several trials with different constraint bounds for best results.
 
 ### 1. Reed Calibrator
 Varies the alpha and beta factors to minimize the difference between the measured playing frequencies and the predictions of the reed model. Total number of dimensions: 2. 
 
-Used in [[calibrating the reed model|Working-With-the-Reed-Study-Model#calibrating-the-reed-model]].  The tuning file must include measured frequencies for at least some of the notes.
+Used in [[calibrating the reed model|Working-With-the-Reed-Study-Model#calibrating-the-reed-model]].  The tuning file must have measured frequencies, rather than target frequencies.
 
 ### 3. Hole Size Optimizer
 Varies the sizes of all holes to minimize the tuning error.  Total number of dimensions = number of holes.
@@ -51,7 +54,7 @@ Varies the position of all bore points except the top two.  Leaves the top two b
 and the relative positions of remaining bore points.  The relative position constraints should always be greater than zero and less than 1.  Total number of dimensions = number of bore points - 2.
 
 ### 9. Bore Point Optimizer, F. Global Bore Point Optimizer
-Varies the position and diameter for all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  Uses the same form of constraints as the bore diameter and bore position optimizers.  Total number of dimensions = 2 * (number of bore points - 2).
+Varies the position and diameter for all bore points except the top two.  Leaves the top two bore points unchanged to represent the staple or reed mouthpiece.  Uses the same form of constraints as the bore diameter and bore position optimizers described above.  Total number of dimensions = 2 * (number of bore points - 2).
 
 ### A. Hole and Conical Bore Optimizer
 Varies position and diameter of toneholes, plus the diameter at the bottom bore point and (proportionally) any other bore points in the bottom part of the bore.  Total number of dimensions = 2 * number of holes + 2.
@@ -67,4 +70,3 @@ Total number of dimensions = 2 * number of holes + number of bore points - 2.
 ### D. Hole + Bore Point Optimizer, H. Global Hole + Bore Point Optimizer
 Varies position and diameter of toneholes, plus the position and diameters of all bore points except the top two.
 Total number of dimensions = 2 * number of holes + 2 * number of bore points - 4.
-
