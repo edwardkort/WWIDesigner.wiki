@@ -59,7 +59,7 @@ this produces the sudden step in the bore diameter between the final two section
 Our sample tuning file for didgeridoos has only two notes: the fundamental and first trumpet.
 If the optimization has more than two degrees of freedom, we may have an infinite number
 of optimal instrument geometries; WIDesigner will find only one geometry, not necessarily
-the most useful one.  To avoid this, each of the constraint files has only two significant
+the most useful one.  To avoid this, the sample constraint files have only one or two significant
 degrees of freedom.  For the 2-stage constraints, the significant degrees are the total
 bore length and the length of the first section.  For the 3-stage constraints, the
 only significant degree of freedom is the total bore length; each stage of the bore
