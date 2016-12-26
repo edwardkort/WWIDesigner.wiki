@@ -55,3 +55,15 @@ or about one third of the total bore.
 The final constraint limits the position of the sixth bore point
 to be just past the fifth bore point: 0.00 to 0.01 of the distance from point 5 to point 7;
 this produces the sudden step in the bore diameter between the final two sections.
+
+Our sample tuning file for didgeridoos has only two notes: the fundamental and first trumpet.
+If the optimization has more than two degrees of freedom, we may have an infinite number
+of optimal instrument geometries; WIDesigner will find only one geometry, not necessarily
+the most useful one.  To avoid this, each of the constraint files has only two significant
+degrees of freedom.  For the 2-stage constraints, the significant degrees are the total
+bore length and the length of the first section.  For the 3-stage constraints, the
+only significant degree of freedom is the total bore length; each stage of the bore
+is constrained to be about 1/3 of this total length, with slight variations permitted
+to perfect the tuning of the two notes. For some 3-stage instruments, with different
+bore diameters, it may be necessary to relax one of the relative position constraints,
+so the bore sections are not necessarily equal, to get the two notes in perfect tune.
