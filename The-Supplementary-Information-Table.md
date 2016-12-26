@@ -10,7 +10,7 @@ To display the supplementary information:
 
 For the sample PVC whistle, the _Supplementary Info_ tool produces the table below.
 
-![Note Spectrum](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SampleSupplementaryInfo.png)
+![Supplementary Information](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/SampleSupplementaryInfo.png)
 
 ### About the Supplementary Information
 
@@ -19,6 +19,9 @@ For each note in the tuning, the table shows some the following quantities at th
 **Note:** The name of the note.
 
 **Freq:** The target frequency for the note.
+
+**Im(Z):** The overall reactance or admittance of the instrument at the specified frequency.
+Can be used for calibrating reed instrument mouthpieces.
 
 **Gain:** The overall loop gain calculated by the model at that frequency.  We expect the note to sound only if the gain is greater than one.
 
