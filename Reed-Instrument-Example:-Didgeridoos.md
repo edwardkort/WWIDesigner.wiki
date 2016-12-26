@@ -30,7 +30,7 @@ The sample constraint files include two sets of constraints for designing instru
 cylindrical pipe with a stepped bore between sections.
 
 DidgeridooConstraints-2stage.xml uses the bore position optimizer to tune a bore with five bore points.
-The top two bore points are left unchanged.  
+The top two bore points are left unchanged.
 The first constraint limits the absolute position of the bottom bore point.
 The second constraint limits the position of the third bore point
 (the end of the first section of the bore) relative to the distance between points 2 and 5,
@@ -40,7 +40,7 @@ to be just past the third bore point: 0.00 to 0.01 of the distance from point 3 
 this produces the sudden step in the bore diameter between the two sections.
 
 DidgeridooConstraints-3stage.xml uses the bore position optimizer to tune a bore with seven bore points.
-The top two bore points are left unchanged.  
+The top two bore points are left unchanged.
 The first constraint limits the absolute position of the bottom bore point.
 The second constraint limits the position of the third bore point
 (the end of the first section of the bore) relative to the distance between points 2 and 7,
