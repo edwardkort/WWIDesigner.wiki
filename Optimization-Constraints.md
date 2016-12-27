@@ -1,4 +1,5 @@
 WIDesigner is, at its heart, a parametric optimizer in which the parameters are various components of the woodwind instrument design, and the optimization target is the tuning accuracy of that design. These parameters might include the size and position of the tone holes, bore characteristics, or any other parameter that is part of the instrument's design model. To constrain the optimizer's choice of values for these parameters so we get an instrument useful to its intended players, we configure lower and upper bounds for each parameter.
+
 ### The world before Constraints
 The optimizers in WIDesigner use plugins, called objective functions, that define the design strategy to be performed by the optimizer. There are a number of such strategies defined, such as:
 * Vary only the tone-hole sizes
@@ -9,6 +10,7 @@ The optimizers in WIDesigner use plugins, called objective functions, that defin
 Each of these strategies may be applied to different instrument types, with various number of tone holes. The associated parameters and bounds similarly proliferate.
 
 The objective function serves two arrays of numbers to the optimizer, one each for the lower and upper bounds. The array size must match the number of parameters, and the order must be the same as the order the parameters are presented to the optimizer. This level of obfuscation is tolerable when the bounds were supplied programmatically but is impossible for the user to understand when that user is allowed to edit the bounds.
+
 ### What are Constraints?
 Enter the concept of a **Constraint**. A Constraint is associated with a single optimization parameter and contains:
 * A description of the associated parameter
@@ -28,7 +30,7 @@ The study model (currently either whistle or NAF) also plays a role, defining th
 A categorical hierarchy grouping Constraints instances would then be:
 number of tone holes => objective function name => study model name. As implemented under the NafStudyModel, the UI attempts to help the user in creating and selecting the appropriate Constraints for the instrument and optimizer (really the objective function) being used for a given optimization. The next paragraphs describe these UI features.
 ### Menu support for Constraints
-The [[**Options** dialog|WIDesigner-Options]] offers a new preference, the [[base directory for Constraints files|WIDesigner-Options#constraints-directory]]. The UI uses this base directory to build a file path that reflects the categorical hierarchy described above.
+The [[Options dialog|WIDesigner-Options]] allow customization of the [[base directory for Constraints files|WIDesigner-Options#constraints-directory]]. The UI uses this base directory to build a file path that reflects the categorical hierarchy described above.
 The UI offers 4 new menu items in the **File** menu specific to Constraints handling:
 * **Open constraints...** is only enabled when the base directory is set in the **Options** dialog, and an Instrument and Optimizer are selected in the Study View. When selected, this menu item invokes an **Open** dialog set to the appropriate constraints directory. Exiting the dialog resets the "lastDirectory" value of the UI to its prior value.
 * **Save-as constraints...** similarly opens a **Save** dialog in the appropriate directory. This menu item is enabled whenever Constraints are selected in the editor pane.
@@ -45,5 +47,5 @@ Multiple Constraints files may be open in the editor pane at any particular time
 
 Programmatically, the NafStudyModel maintains a hash of **Constraints Category** lists, keyed by the **Optimizer** and number of tone holes. The appropriate list is swapped in when the **Instrument** or **Optimizer** selection changes.
 
-### Constraints Files in the Whistle Study Model
-Each Constraints file identifies a specific objective function from the **Optimizer** list. To optimize an instrument, you can select one of the standard objective functions from the **Optimizer** list, and use its default constraints, or you can use **Create blank constraints** or **Create default constraints** to open those constraints in the editor pane, and customize the lower and upper bounds.  Each open Constraints file appears as a new entry in the **Optimizer** list.  When you select one of these entries, the optimizer will use the corresponding objective function, and the customized lower and upper bounds.  Unlike the NAF Study Model, the Whistle Study Model does not have a separate branch in the Study tree for **Constraints**.
+### Constraints Files in Other Study Models
+Each Constraints file identifies a specific objective function from the **Optimizer** list. To optimize an instrument, you can select one of the standard objective functions from the **Optimizer** list, and use its default constraints, or you can use **Create blank constraints** or **Create default constraints** to open those constraints in the editor pane, and customize the lower and upper bounds.  Each open Constraints file appears as a new entry in the **Optimizer** list.  When you select one of these entries, the optimizer will use the corresponding objective function, and the customized lower and upper bounds.  Unlike the NAF Study Model, other study models do not have a separate branch in the Study tree for **Constraints**.
