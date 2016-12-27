@@ -1,9 +1,16 @@
-WIDesigner is, at its heart, a parametric optimizer in which the parameters are various components of the woodwind instrument design, and the optimization target is the tuning accuracy of that design. These parameters might include the size and position of the tone holes, bore characteristics, or any other parameter that is part of the instrument's design model. To constrain the optimizer's choice of values for these parameters so we get an instrument useful to its intended players, we configure lower and upper bounds for each parameter.
+### Optimization Parameters
+WIDesigner is, at its heart, a parametric optimizer in which the parameters are various dimensions of a woodwind instrument geometry, and the optimization target is the tuning accuracy of that geometry. These parameters might include the size and position of the tone holes, bore characteristics, or any other parameter that is part of the instrument's design model. To constrain the optimizer's choice of values for these parameters so we get an instrument useful to its intended players, we configure lower and upper bounds for each parameter.
+
+The optimization parameters need not be identical to dimensions of the geometry.  To make the constraints more physically meaningful, there may be a transform involved that maps parameters to the physical instrument.  For example, hole position parameters typically specify the _spacing_ between holes, rather than the _absolute position_.
+Spacing constraints ensure the holes remain in the same relative order, and can accommodate the physical limitations of the player's fingers.  Similarly, parameters for bore point position and diameter generally specify _ratios,_ rather than absolute values.  This allows constraints to control the relative appearance of the bore, or the direction of taper.
+
+An optimization parameter can even determine more than one dimension of the geometry, as illustrated by the grouped hole optimizers of the NAF study model.  These optimizers maintain equal spacing between finger holes, for aesthetic effect, and a single optimization parameter controls the spacing between neighbouring holes in a group.
 
 ### The world before Constraints
 The optimizers in WIDesigner use plugins, called objective functions, that define the design strategy to be performed by the optimizer. There are a number of such strategies defined, such as:
 * Vary only the tone-hole sizes
 * Vary tone-hole sizes and positions
+* Vary bore profile
 * Vary tone-hole sizes and positions, and include simple bore perturbations
 * As above, but also specify that the spacing of defined groups of tone holes are uniform
 
