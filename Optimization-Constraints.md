@@ -4,7 +4,7 @@ WIDesigner is, at its heart, a parametric optimizer in which the parameters are 
 The optimization parameters need not be identical to dimensions of the geometry.  To make the constraints more physically meaningful, there may be a transform involved that maps parameters to the physical instrument.  For example, hole position parameters typically specify the _spacing_ between holes, rather than the _absolute position_.
 Spacing constraints ensure the holes remain in the same relative order, and can accommodate the physical limitations of the player's fingers.  Similarly, parameters for bore point position and diameter generally specify _ratios,_ rather than absolute values.  This allows constraints to control the relative appearance of the bore, or the direction of taper.
 
-An optimization parameter can even determine more than one dimension of the geometry, as illustrated by the grouped hole optimizers of the NAF study model.  These optimizers maintain equal spacing between finger holes, for aesthetic effect, and a single optimization parameter controls the spacing between neighbouring holes in a group.
+An optimization parameter can even determine more than one dimension of the geometry, as illustrated by the grouped hole optimizers of the NAF study model.  These optimizers maintain equal spacing between finger holes, for aesthetic effect, and a single optimization parameter controls the spacing between neighbouring holes for all holes in a group.
 
 ### The world before Constraints
 The optimizers in WIDesigner use plugins, called objective functions, that define the design strategy to be performed by the optimizer. There are a number of such strategies defined, such as:
