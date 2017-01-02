@@ -2,8 +2,9 @@
 
 The Reed Study Model models the playing frequencies of single and double reed woodwinds with toneholes.  It can also model a limited set of lip reed instruments with or without toneholes, such as didgeridoos, cornetts and serpents.  As yet, WIDesigner cannot model instruments with valves, crooks or slides, such as trumpets and trombones.  At present, the reed model is still a prototype; we need more empirical data before we can be sure the model predicts the behaviour of real instruments.
 
-This page covers two basic concepts:
+This page covers these basic concepts:
 
+- [Mouthpiece Geometry](#mouthpiece-geometry)
 - [Measuring Frequencies](#measuring-frequencies)
 - [Calibrating the Reed Model](#calibrating-the-reed-model)
 
@@ -14,6 +15,14 @@ the reed model generates; and describe sample files used to
 [[design simple PVC didgeridoos|Reed-Instrument-Example:-Didgeridoos]].
 The [[reed study model provides a number of optimizers|Optimizers-in-the-reed-study-model]]
 for optimizing instrument designs.
+
+## Mouthpiece Geometry
+
+For single-reed and double-reed mouthpieces, the interior bore profile tapers down to almost nothing at the tip of the reed, so there is some uncertainty how much of this taper to specify in WIDesigner.  For double reeds, we advise you use the top two bore points in the instrument geometry to describe the _staple_, and omit the profile of the reed itself from the description of the bore.
+We are still working out guidelines for single-reed mouthpieces.
+WIDesigner requires that mouthpiece position be set to the position of the uppermost point in the list of bore points.
+WIDesigner assumes that the top two bore points describe the mouthpiece, and does not alter them when optimizing
+reed instrument bore profiles.
 
 ## Measuring Frequencies
 
