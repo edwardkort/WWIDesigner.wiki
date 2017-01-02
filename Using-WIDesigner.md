@@ -1,14 +1,17 @@
 ## Introduction
-WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  At present, it supports fipple flutes and transverse flutes, although the tuning model for transverse flute model needs additional validation.  We hope to add reeds in the near future.  This page introduces the WIDesigner facilities for [describing](#data-files), [evaluating](#modelling-instrument-tuning), and [improving](#optimizing-instruments), instrument designs.
+WIDesigner is a Java application to assist the design of woodwind instruments.  In its current version, it calculates instrument dimensions to provide optimum tuning accuracy over the range of an instrument.  At present, it supports fipple flutes, transverse flutes, and single- and double-reed instruments. (The tuning model for transverse flutes would benefit from additional validation.)  This page introduces the WIDesigner facilities for [describing](#data-files), [evaluating](#modelling-instrument-tuning), and [improving](#optimizing-instruments), instrument designs.
 
-WIDesigner supports three "Study Models," for three different classes of instruments. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]]. 
+WIDesigner supports four "Study Models," for four different classes of instruments. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]]. The **Reed Study Model** predicts a nominal playing frequency for each note; its [[geometry optimizers|Optimizers-in-the-Reed-Study-Model]] offer a broader range of options for optimizing the bore profile.  The reed study model serves primarily single and double reed instruments, but can also be used on a limited range of lip reed instruments.
 
 ### Learning More
 [[WIDesigner Options|WIDesigner-Options]] describes how to choose a study model, and set other WIDesigner parameters.
 See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTube videos describing how to use the program,
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
-[[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials. [[Optimizers in the NAF Study Model]] and [[Optimizers in the Whistle and Flute Study Models]] are reference pages for the optimization tools WIDesigner supports.
+[[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. 
+Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials,
+and [[Working With the Reed Study Model]] introduces the reed study model. 
+[[Optimizers in the NAF Study Model]], [[Optimizers in the Whistle and Flute Study Models]] and [[Optimizers in the Reed Study Model]] are reference pages for the optimization tools WIDesigner supports.
 
 The written tutorial pages include instructions on [[Optimizing a Whistle or Flute Design]], and information on the evaluation tools: [[Evaluating Instruments with the Tuning Table and Tuning Graph]], [[Reading the Note Spectrum Graph]], and [[the Supplementary Information Table|The Supplementary Information Table]].
 
@@ -44,7 +47,7 @@ as a function of frequency for the notes in the tuning.  This tool is most usefu
 
 ## Optimizing Instruments
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
-Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  Typical optimizers vary hole sizes, hole positions, bore taper, or some combination of these.  [[Optimizers in the NAF Study Model]] and [[Optimizers in the Whistle and Flute Study Models]] describe the optimizer choices in more detail.
+Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  Typical optimizers vary hole sizes, hole positions, bore taper, or some combination of these.  [[Optimizers in the NAF Study Model]], [[Optimizers in the Whistle and Flute Study Models]] and [[Optimizers in the Reed Study Model]] describe the optimizer choices in more detail.
 
 Select an optimizer in the Study tree, and use *Tool-->Optimize instrument* to run the specified optimization. WIDesigner creates a new instrument in the main window and adds it to the Study tree. The Console panel displays the outcome of the optimization.
 
