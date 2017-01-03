@@ -45,7 +45,7 @@ The graph below shows the spectrum for a fingering with few open toneholes, OXXX
 
 ![Note Spectrum, OXXXXX](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/NoteSpectrumForD.png)
 
-In this spectrum, the extremes in the impedance ratio and gain, particularly the negative extremes of the impedance ratio get progressively smaller, in a gradual and regular fashion.  There is no evidence of a dramatic cutoff.
+In this spectrum, the extremes in the impedance ratio and gain, particularly the negative extremes of the impedance ratio, get progressively smaller, in a gradual and regular fashion.  There is no evidence of a dramatic cutoff.
 
 In contrast, consider the spectrum for a fingering with many open toneholes, XOOOOO, as shown below.  There is a sudden drop in the magnitude of the extremes, particularly the negative extremes of the impedance ratio, between 2000 Hz and 2600 Hz.  From this spectrum, we infer that the cutoff frequency is somewhere in the neighbourhood of 2600 Hz.
 
