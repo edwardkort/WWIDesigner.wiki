@@ -37,3 +37,16 @@ However, the resonance around 900 Hz suggests that if we don't blow strongly eno
 In contrast, the predicted resonance at 1950 Hz cannot be played in practice.  This whistle jumps directly from around 1200 Hz to around 2400 Hz.  A spectrum analyzer does show a hint of the 1950 Hz resonance, but I can't actually play the whistle at that frequency.
 
 The whistle does play at the fourth resonance.  However, the playing range at this resonance is a bit too high for D7.  The sample tuning file uses the fingering OXXOOO for D7, which may still come out a bit sharp, but not as sharp as OXXXXX.
+
+## Tonehole Lattice Cutoff Frequency
+In _Fundamentals of Musical Acoustics_ (1976), Arthur Benade defines the concept of the tonehole lattice cutoff frequency, the frequency above which acoustic waves propagate significantly past the first open tone hole, and gives an estimation formula for it.  Some sources suggest the cutoff frequency has a significant effect on the timbre of an instrument.  However, formulas for the cutoff frequency generally assume that the line of toneholes is infinitely long; it is not easy to identify a precise cutoff frequency for a finite instrument.  Fortunately, the note spectrum graph can give a general idea of where the cutoff falls.
+
+The graph below shows the spectrum for a fingering with few open toneholes, OXXXXX.  This is same graph as shown above, extended to higher frequencies.  You can generate it by setting the fingering of high D (2349.3 Hz) to OXXXXX.
+
+![Note Spectrum, OXXXXX](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/NoteSpectrumForD.png)
+
+In this spectrum, the extremes in the impedance ratio and gain, particularly the negative extremes of the impedance ratio get progressively smaller, in a gradual and regular fashion.  There is no evidence of a dramatic cutoff.
+
+In contrast, consider the spectrum for a fingering with many open toneholes, XOOOOO, as shown below.  There is a sudden drop in the magnitude of the extremes, particularly the negative extremes of the impedance ratio, between 2000 Hz and 2600 Hz.  From this spectrum, we infer that the cutoff frequency is somewhere in the neighbourhood of 2600 Hz.
+
+![Note Spectrum, XOOOOO](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/NoteSpectrumForB.png)
