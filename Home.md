@@ -3,12 +3,16 @@
 WIDesigner (Woodwind Instrument Designer) is a Java application intended to facilitate the design of woodwind instruments.  For an introduction to WIDesigner and how to use it,
 read [Using WIDesigner](https://github.com/edwardkort/WWIDesigner/wiki/Using-WIDesigner),
 or watch the video tutorial [WIDesigner Introduction](http://youtu.be/a3HMenuisBk).
+WIDesigner is available free under the GNU Public License.
+As a stand-alone Java application, it should run under Windows, Mac OSX, Linux, and more, with a suitable JRE installed.
+(Look [here for automatic Java installation](https://www.java.com/inc/BrowserRedirect1.jsp?locale=en),
+or [here to select your preferred download](https://www.java.com/en/download/manual.jsp).)
 
 WIDesigner offers several advantages over other tuning calculators:
 - It models notes over the full range of an instrument, including arbitrary cross-fingerings, and notes in higher registers.
 - It supports tapered bores, including multiple tapered sections.
 - It uses multivariate optimization, varying multiple instrument dimensions to get accurate tuning across the full range of notes.
-- It supports a broad range of wind instruments: fipple flutes, transverse flutes, and single- and double-reed instruments.
+- It supports a broad range of wind instruments: fipple flutes, transverse flutes, and single-reed and double-reed instruments.
 
 You can download the WIDesigner zip file from the
 [latest release page](/edwardkort/WWIDesigner/releases/latest), and watch
