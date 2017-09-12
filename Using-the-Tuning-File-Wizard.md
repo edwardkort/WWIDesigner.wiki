@@ -1,0 +1,55 @@
+## The Tuning File Wizard
+
+In WIDesigner, a Tuning associates musical notes with fingerings (open and closed holes) for an instrument. The Tuning File Wizard guides the process of creating a Tuning from reusable components in seven steps.
+
+- [1. Introduction](#1-introduction)
+- [2. Scale Symbols](#2-scale-symbols)
+- [3. Musical Temperament](#3-musical-temperament)
+- [4. Scale with Intervals](#4-scale-with-intervals)
+- [5. Scale with Frequencies](#5-scale-with-frequencies)
+- [6. Fingering Pattern](#5-fingering-pattern)
+- [7. Tuning: Scale with Frequencies and Fingering](#7-tuning-scale-with-frequencies-and-fingering)
+
+In general, each of these pages allows you to:
+
+- Add, modify and delete entries in a list of elements.
+- Save the list of elements to an XML file.
+- Load a previously saved list from an XML file.
+
+## 1. Introduction
+
+The first page of the wizard explains the purpose of each of the remaining pages in the wizard, much like this wiki page.
+
+## 2. Scale Symbols
+
+A scale symbol set identifies the symbols that identify each note in a tuning. Each symbol may be any arbitrary text string. On this page, you may load a symbol set saved in a file, load one of the conventional Western symbol sets, or create a new set of your own.
+
+For example, to create scale symbols for a high D whistle, we might start with the standard set, "Scientific symbols, sharps only," delete all the symbols below D5 and all the symbols above D7, delete the sharps except F# and C#, then delete F#5 and F#6.
+
+## 3. Musical Temperament
+
+A [musical temperament](https://en.wikipedia.org/wiki/Musical_temperament) defines the relative frequencies of each note in the scale. This page expresses relative frequencies as the ratio of each note's frequency to the base note of the tuning.  Again, you may load a temperament from a file, load the ratios of one of the standard sets, either 12-tone [Equal Temperament](https://en.wikipedia.org/wiki/Equal_temperament) or 12-tone [Just Intonation](https://en.wikipedia.org/wiki/Just_intonation), or define a temperament from scratch.
+
+For our high D whistle tuning, we can start with 12-tone Just Intonation, delete all but the first two octaves, and delete the ratios for chromatic notes that are not in our chosen scale. This temperament is delivered with the WIDesigner sample files as WhistleStudy/temperaments/JustIntonation_diatonic_temperament.xml.
+
+## 4. Scale with Intervals
+
+This page combines the symbols of a scale with the temperament ratios that go with them. Load scale symbols from the scale symbol set page or from a file, select the desired symbols, and drag them to the Symbol column in the centre.
+Load frequency ratios from the temperament page or from a file, select the desired ratios, and drag them to the Interval column in the centre.
+
+## 5. Scale with Frequencies
+
+This page translates the frequency ratios of a temperament to absolute frequencies. Load a scale with intervals from the previous page, specify which of the notes is the reference note of the tuning, specify an absolute frequency for that reference note, and click on "Create scale with frequencies."
+
+For our high D whistle, we can specify D5 as the reference note, with a frequency of 587.33 Hz, or we can specify A5 as the reference note, with a frequency of 880.00 Hz.  With Just Intonation tuning, these will give slightly different tuning for most notes.
+
+## 6. Fingering Pattern
+
+A fingering pattern identifies the pattern of open and closed holes for each note.  To define a new fingering, first specify the number of toneholes the instrument has.  Click on "Add/Remove Closable End" if the end of the bore can be closed for specific notes. Click on the buttons in each fingering pattern to denote the closed holes. Use the Insert buttons to add fingering rows for each note.
+
+## 7. Tuning: Scale with Frequencies and Fingering
+
+This page combines the symbols and note frequencies of a scale with the fingering patterns that produce them on specific instruments. Load a scale symbols from the scale-with-frequencies page or from a file, select the desired notes, and drag them to the Symbol column in the centre.
+Load fingering patterns from the fingering pattern page or from a file, select the desired fingerings, and drag them to the Fingering column in the centre. 
+Give the finished tuning a name and description, then click on the Save button to save it to an XML file.
+
