@@ -38,7 +38,7 @@ For our high D whistle tuning, we can start with 12-tone Just Intonation, delete
 
 ## 4. Scale with Intervals
 
-This page combines the symbols of a scale with the temperament ratios that go with them. Load scale symbols from the scale symbol set page or from a file, select the desired symbols, and drag them to the Symbol column in the centre.
+This page combines the symbols of a scale with the temperament ratios that go with them. Load scale symbols from the scale symbols page or from a file, select the desired symbols, and drag them to the Symbol column in the centre.
 Load frequency ratios from the temperament page or from a file, select the desired ratios, and drag them to the Interval column in the centre.
 
 ## 5. Scale with Frequencies
@@ -50,6 +50,8 @@ For our high D whistle, we can specify D5 as the reference note, with a frequenc
 ## 6. Fingering Pattern
 
 A fingering pattern identifies the pattern of open and closed holes for each note.  To define a new fingering, first specify the number of toneholes the instrument has.  Click on "Add/Remove Closable End" if the end of the bore can be closed for specific notes, as in an overtone flute or uilleann pipe. Click on the buttons in each fingering pattern to denote the closed holes. Use the Insert buttons to add fingering rows for each note.
+
+Because creating a new fingering from scratch can be a tedious process, we encourage you to start with one of the sample fingering files delivered with WIDesigner, and save any fingerings you create for later re-use.  For example, the file WhistleStudy/fingerings/diatonic_whistle_fingering.xml gives a standard 6-hole fingering pattern for a two-octave diatonic scale plus flattened sevenths.
 
 ## 7. Tuning: Scale with Frequencies and Fingering
 
