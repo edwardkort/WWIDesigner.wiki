@@ -8,6 +8,7 @@ WIDesigner supports four "Study Models," for four different classes of instrumen
 See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTube videos describing how to use the program,
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
+[[Using the Tuning File Wizard]] describes the wizard pages that facilitate the process of generating a WIDesigner tuning file for your instruments.
 [[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. 
 Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials,
 and [[Working With the Reed Study Model]] introduces the reed study model. 
