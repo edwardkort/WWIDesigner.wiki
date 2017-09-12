@@ -1,6 +1,6 @@
 ## The Tuning File Wizard
 
-In WIDesigner, a Tuning associates musical notes with fingerings (open and closed holes) for an instrument. The Tuning File Wizard guides the process of creating a Tuning from reusable components in seven steps.
+In WIDesigner, a Tuning associates musical notes with fingerings (open and closed holes) for a wind instrument. The Tuning File Wizard guides the process of creating a Tuning from reusable components in seven steps.
 
 - [1. Introduction](#1-introduction)
 - [2. Scale Symbols](#2-scale-symbols)
@@ -10,11 +10,15 @@ In WIDesigner, a Tuning associates musical notes with fingerings (open and close
 - [6. Fingering Pattern](#5-fingering-pattern)
 - [7. Tuning: Scale with Frequencies and Fingering](#7-tuning-scale-with-frequencies-and-fingering)
 
-In general, each of these pages allows you to:
+Use the File menu to launch the Tuning File Wizard, _File-->New Tuning..._
+
+In general, pages of the wizard allow you to:
 
 - Add, modify and delete entries in a list of elements.
 - Save the list of elements to an XML file.
 - Load a previously saved list from an XML file.
+
+WIDesigner comes with sample files that you can load onto specific wizard pages to facilitate the creation of new tunings: the _symbols_ folder for page 2, the _temperaments_ folder for page 3, the _scales_ folder (NAF Study only) for page 5, the _fingerings_ folder for page 6, along with a _tunings_ folder with completed tunings.
 
 ## 1. Introduction
 
@@ -24,11 +28,11 @@ The first page of the wizard explains the purpose of each of the remaining pages
 
 A scale symbol set identifies the symbols that identify each note in a tuning. Each symbol may be any arbitrary text string. On this page, you may load a symbol set saved in a file, load one of the conventional Western symbol sets, or create a new set of your own.
 
-For example, to create scale symbols for a high D whistle, we might start with the standard set, "Scientific symbols, sharps only," delete all the symbols below D5 and all the symbols above D7, delete the sharps except F# and C#, then delete F#5 and F#6.
+For example, to create scale symbols for a high D whistle, we might start with the standard set, "Scientific symbols, sharps only," delete all the symbols below D5 and all the symbols above D7, delete the sharps except F# and C#, then delete F5 and F6.
 
 ## 3. Musical Temperament
 
-A [musical temperament](https://en.wikipedia.org/wiki/Musical_temperament) defines the relative frequencies of each note in the scale. This page expresses relative frequencies as the ratio of each note's frequency to the base note of the tuning.  Again, you may load a temperament from a file, load the ratios of one of the standard sets, either 12-tone [Equal Temperament](https://en.wikipedia.org/wiki/Equal_temperament) or 12-tone [Just Intonation](https://en.wikipedia.org/wiki/Just_intonation), or define a temperament from scratch.
+A [musical temperament](https://en.wikipedia.org/wiki/Musical_temperament) defines the relative frequencies of each note in a scale. This page expresses relative frequencies as the ratio of each note's frequency to the reference note of the tuning.  Again, you may load a temperament from a file, load the ratios of one of the standard sets, either 12-tone [Equal Temperament](https://en.wikipedia.org/wiki/Equal_temperament) or 12-tone [Just Intonation](https://en.wikipedia.org/wiki/Just_intonation), or define a temperament from scratch.
 
 For our high D whistle tuning, we can start with 12-tone Just Intonation, delete all but the first two octaves, and delete the ratios for chromatic notes that are not in our chosen scale. This temperament is delivered with the WIDesigner sample files as WhistleStudy/temperaments/JustIntonation_diatonic_temperament.xml.
 
@@ -41,11 +45,11 @@ Load frequency ratios from the temperament page or from a file, select the desir
 
 This page translates the frequency ratios of a temperament to absolute frequencies. Load a scale with intervals from the previous page, specify which of the notes is the reference note of the tuning, specify an absolute frequency for that reference note, and click on "Create scale with frequencies."
 
-For our high D whistle, we can specify D5 as the reference note, with a frequency of 587.33 Hz, or we can specify A5 as the reference note, with a frequency of 880.00 Hz.  With Just Intonation tuning, these will give slightly different tuning for most notes.
+For our high D whistle, we can specify D5 as the reference note, with a frequency of 587.33 Hz, or we can specify A5 as the reference note, with a frequency of 880.00 Hz.  While these two choices will give slightly different frequency scales with Just Intonation tuning, the notes in the two scales will differ by only 2 cents, close enough for practical purposes.
 
 ## 6. Fingering Pattern
 
-A fingering pattern identifies the pattern of open and closed holes for each note.  To define a new fingering, first specify the number of toneholes the instrument has.  Click on "Add/Remove Closable End" if the end of the bore can be closed for specific notes. Click on the buttons in each fingering pattern to denote the closed holes. Use the Insert buttons to add fingering rows for each note.
+A fingering pattern identifies the pattern of open and closed holes for each note.  To define a new fingering, first specify the number of toneholes the instrument has.  Click on "Add/Remove Closable End" if the end of the bore can be closed for specific notes, as in an overtone flute or uilleann pipe. Click on the buttons in each fingering pattern to denote the closed holes. Use the Insert buttons to add fingering rows for each note.
 
 ## 7. Tuning: Scale with Frequencies and Fingering
 
