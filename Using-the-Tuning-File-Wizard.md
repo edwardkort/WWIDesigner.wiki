@@ -12,9 +12,10 @@ In WIDesigner, a Tuning associates musical notes with fingerings (open and close
 
 Use the File menu to launch the Tuning File Wizard, _File-->New Tuning..._
 
-In general, pages of the wizard allow you to:
+Pages of the wizard typically support operations such as the following:
 
 - Add, modify and delete entries in a list of elements.
+- Merge subcomponents from files or prior pages.
 - Save the list of elements to an XML file.
 - Load a previously saved list from an XML file.
 
