@@ -9,7 +9,7 @@ Use the WIDesigner options dialog, at *Edit-->Options...,* to select a study mod
 
 ### Study Model
 
-The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes and a corresponding set of optimizers.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]]. 
+The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]]. The **Reed Study Model** supports single and double reeds, as well as lip reeds, predicting a nominal playing frequency for each note, with [[an extensive set of optimizers|Optimizers-in-the-Reed-Study-Model]] for tonehole geometry and bore profile.
 
 ### Length Type
 
@@ -17,7 +17,7 @@ The **NAF Study Model** predicts a nominal playing frequency for each note, and 
 
 ### Air Parameters
 
-WIDesigner uses air parameters to calculate the speed of sound, and other properties of the air within the body of the instrument.  Both study models use the **air temperature** (in Celsius) and **relative humidity** (in percent).  The whistle study model also uses the absolute **air pressure** (in kiloPascals) and the **CO2** concentration (in parts per million).  The air pressure is the actual absolute air pressure, not a barometric pressure that has been corrected to sea level pressure.  Air at sea level has a nominal pressure of 101.325 kPa.  Air pressure decreases with increasing altitude, about 1.2 kPa for every 100 meters at low altitudes.  Although air pressure does not affect the speed of sound directly, it does alter the effect of humidity and CO2 concentration.  Ambient air has a CO2 concentration around 390 ppm.  For mouth-blown instruments, we suggest you use a relative humidity of up to 100%, and a CO2 concentration of 40000 ppm. 
+WIDesigner uses air parameters to calculate the speed of sound, and other properties of the air within the body of the instrument.  All study models use the **air temperature** (in Celsius) and **relative humidity** (in percent).  The whistle, flute and reed study models also use the absolute **air pressure** (in kiloPascals) and the **CO2** concentration (in parts per million).  The air pressure is the actual absolute air pressure, not a barometric pressure that has been corrected to sea level pressure.  Air at sea level has a nominal pressure of 101.325 kPa.  Air pressure decreases with increasing altitude, about 1.2 kPa for every 100 meters at low altitudes.  Although air pressure does not affect the speed of sound directly, it does alter the effect of humidity and CO2 concentration.  Ambient air has a CO2 concentration around 390 ppm.  For mouth-blown instruments, we suggest you use a relative humidity of up to 100%, and a CO2 concentration of 40000 ppm. 
 
 ### Constraints Directory
 
