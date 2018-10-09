@@ -4,7 +4,6 @@ WIDesigner is a Java application to assist the design of woodwind instruments.  
 WIDesigner supports four "Study Models," for four different classes of instruments. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer a simpler set of [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]]. The **Reed Study Model** predicts a nominal playing frequency for each note; its [[geometry optimizers|Optimizers-in-the-Reed-Study-Model]] offer a broader range of options for optimizing the bore profile.  The reed study model serves primarily single and double reed instruments, but can also be used on a limited range of lip reed instruments.
 
 ### Starting Out
-
 Suggested first steps with WIDesigner:
 
 * Download the [latest release](https://github.com/edwardkort/WWIDesigner/releases/latest), and follow the instructions in the [installation video](http://youtu.be/nDlKJURdHfw).
@@ -39,6 +38,14 @@ WIDesigner stores three types of data in XML files.  Users can display and edit 
 **Tuning** files record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle study model, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
 
 [[**Constraint** files|Optimization-Constraints]] record upper and lower bounds to be placed on each geometry dimension when optimizing an instrument design.
+
+### Calibration Factors
+In our experience, the physical mouthpiece dimensions captured in an instrument file don't entirely explain the instrument tuning.  To improve the tuning predictions from the WIDesigner model, each study model includes one or two **calibration factors** in the instrument definition.  The wiki pages for different study models suggest an appropriate starting value for each factor.  You may find these starting values perfectly adequate for your needs.  However, if you want to improve the calibration of the WIDesigner model from these starting values, each study model has a calibration process to adjust the calibration factors.  In general:
+
+* Measure the tuning of the instrument, and enter the tuning in a tuning file.
+* Run the calibrators that appear at the top of the list of optimizers for the study model.  The calibrator produces a new instrument definition with an adjusted calibration factor.
+
+Before an instrument is built, you can run this calibration on any instrument with a similar mouthpiece, to get suggested calibration values.  While an instrument is under construction, you can start calibrating the model as soon as the instrument can produce a few notes, or even one note plus a few overtones.
 
 ## Modelling Instrument Tuning
 Once the user selects an instrument and tuning, WIDesigner offers several tools on the Tool menu to model instrument behaviour, and evaluate how well the chosen instrument plays according to the chosen tuning.   In general, each tool displays results in a new pop-up window, but does not shift focus to that window. 
