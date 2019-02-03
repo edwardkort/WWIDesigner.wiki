@@ -19,10 +19,11 @@ See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTu
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
 [[Using the Tuning File Wizard]] describes the wizard pages that facilitate the process of generating a WIDesigner tuning file for your instruments.
+
 [[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. 
 Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials,
 and [[Working With the Reed Study Model]] introduces the reed study model. 
-[[Optimizers in the NAF Study Model]], [[Optimizers in the Whistle and Flute Study Models]] and [[Optimizers in the Reed Study Model]] are reference pages for the optimization tools WIDesigner supports.
+[[Optimizers in the NAF Study Model]], [[Optimizers in the Whistle and Flute Study Models]] and [[Optimizers in the Reed Study Model]] are reference pages for the optimization tools WIDesigner supports.  [[WIDesigner Optimizers]] gives some background about what exactly WIDesigner is optimizing, and how.
 
 The written tutorial pages include instructions on [[Optimizing a Whistle or Flute Design]], and information on the evaluation tools: [[Evaluating Instruments with the Tuning Table and Tuning Graph]], [[Reading the Note Spectrum Graph]], and [[the Supplementary Information Table|The Supplementary Information Table]].
 
