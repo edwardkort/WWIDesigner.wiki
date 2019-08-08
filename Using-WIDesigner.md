@@ -36,7 +36,7 @@ WIDesigner stores three types of data in XML files.  Users can display and edit 
 
 **Instrument files** record the description and geometry of an instrument, including the number of holes and their size and positions, and any changes in bore taper.  Positions are all measured from the same origin at the mouthpiece end of the instrument toward the open end of the bore.  While you may use whatever origin you find convenient, for fipple flutes we generally use the position of the sound blade or splitting edge at the bottom of the window or "true sound hole".  For fipple flutes, this is the reference point for defining the mouthpiece position, so all of the examples have Mouthpiece Position set to 0.0.  For transverse flutes, the reference point for Mouthpiece Position is the centre of the embouchure hole.  For reeds, WIDesigner requires that the mouthpiece position equals the position of the uppermost bore point.
 
-**Tuning files** record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle study model, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
+**Tuning files** record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle and flute study models, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
 
 **[[Constraint files|Optimization-Constraints]]** record upper and lower bounds to be placed on each geometry dimension when optimizing an instrument design.
 
@@ -44,7 +44,7 @@ WIDesigner stores three types of data in XML files.  Users can display and edit 
 In our experience, the physical mouthpiece dimensions captured in an instrument file don't entirely explain the instrument tuning.  To improve the tuning predictions from the WIDesigner model, each study model includes one or two **calibration factors** in the instrument definition.  The wiki pages for different study models suggest an appropriate starting value for each factor.  You may find these starting values perfectly adequate for your needs.  However, if you want to improve the calibration of the WIDesigner model from these starting values, each study model has a calibration process to adjust the calibration factors.  In general:
 
 * Measure the tuning of the instrument, and enter the tuning in a tuning file.
-* Run the calibrators that appear at the top of the list of optimizers for the study model.  The calibrator produces a new instrument definition with an adjusted calibration factor.
+* Run the calibrator that appears at the top of the list of optimizers for the study model.  The calibrator produces a new instrument definition with adjusted calibration factors.
 
 Before an instrument is built, you can run this calibration on any instrument with a similar mouthpiece, to get suggested calibration values.  While an instrument is under construction, you can start calibrating the model as soon as the instrument can produce a few notes, or even one note plus a few overtones.
 
