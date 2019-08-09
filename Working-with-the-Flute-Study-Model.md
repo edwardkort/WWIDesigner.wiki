@@ -49,33 +49,16 @@ then adjust beta to refine the model's prediction of minimum frequency.
 You can use the procedure below to calibrate the flute model
 for a specific instrument, even while it is under construction.
 
-1. Measure the maximum and minimum frequency for each note through
-the range of the instrument.  Even before drilling the holes, or
-cutting the tube to final length, you can measure the harmonics of the
-bell note.  Save these minimum and maximum frequencies in a tuning file.
-You don't need to enter target frequencies for the notes.
-For each note, use an embouchure and mouth position suited for the note, and hold this embouchure and mouth position
-as best you can while measuring maximum and minimum frequencies.
+1. Measure frequencies for each note through the range of the instrument. Ideally, these would be minimum and maximum frequencies for each playable note. Even before drilling the holes, or cutting the tube to final length, you can measure frequencies for the harmonics of the bell note. More likely, because minimum and maximum frequencies are so dependent on your embouchure and mouth position, you will choose to measure nominal playing frequencies for each note, especially if the instrument has its full complement of notes. Save these measured frequencies in a tuning file: minimum and maximum frequencies in the "Min Freq" and "Max Freq" columns, or playing frequencies in the "Frequency" column. You don't need to enter target frequencies for the notes.
 
 1. Measure the current dimensions of the instrument, and save them in an
 instrument file.  Include an estimate for airstream length, airstream height, and beta.
 
 1. Select the instrument and tuning files in the WIDesigner Study panel.
-Select [["1. Airstream Length Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-airstream-length-calibrator]]
+Select [["1. Flute Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#1-flute-calibrator]]
 in the Optimizer branch of the Study panel.
 
 1. Run _Tool-->Optimize instrument_ to generate a new instrument.
-The airstream length of this new instrument minimizes the deviation
-between the measured maximum frequencies, and the predictions
-of the flute model.  Transfer this airstream length to your original
-instrument definition.
-
-1. Select your instrument and tuning files in the WIDesigner Study panel.
-Select [["2. Beta Calibrator"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-beta-calibrator]]
-in the Optimizer branch of the Study panel.
-
-1. Run _Tool-->Optimize instrument_ to generate a new instrument.
-Beta factor of this new instrument minimizes the deviation
-between the measured minimum frequencies, and the predictions
-of the flute model.  Transfer this beta to your original
-instrument definition.
+The airstream length and beta factor of this new instrument minimize the deviation
+between the measured frequencies, and the predictions of the flute model.
+Transfer the airstream length and beta factor to your original instrument definition.
