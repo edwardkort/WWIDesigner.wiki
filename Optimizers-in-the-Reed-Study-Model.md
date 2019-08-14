@@ -54,6 +54,6 @@ Uses the same form of constraints as the bore diameter and bore position optimiz
 Varies position and diameter of toneholes, plus the diameter of bore points at the bottom of the instrument.  The lowest bore point left unchanged will be: the highest bore point with a name that contains the word "Body", or the lowest bore point with a name that contains the word "Head", or the lowest bore point above the top tonehole, or the lowest bore point above the middle of the bore if there are no toneholes. 
 Total number of dimensions = 2 * number of holes + number of bore points below the unchanged bore point.
 
-### 09. Hole + Bore Position Optimizer
+### 09. Hole and Bore Position Optimizer
 Varies position and diameter of toneholes, plus the position of all bore points at the bottom of the instrument.  The lowest bore point left unchanged will be: the highest bore point with a name that contains the word "Body", or the lowest bore point with a name that contains the word "Head", or the lowest bore point above the top tonehole, or the lowest bore point above the middle of the bore if there are no toneholes. 
 Total number of dimensions = 2 * number of holes + number of bore points below the unchanged bore point.
