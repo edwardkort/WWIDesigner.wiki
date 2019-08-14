@@ -4,7 +4,7 @@ WIDesigner (Woodwind Instrument Designer) is a Java application intended to faci
 read [Using WIDesigner](https://github.com/edwardkort/WWIDesigner/wiki/Using-WIDesigner),
 or watch the video tutorial [WIDesigner Introduction](http://youtu.be/a3HMenuisBk).
 WIDesigner is available free under the GNU Public License.
-As a stand-alone Java application, it should run under Windows, Mac OSX, Linux, and more, with a suitable JRE installed.
+As a stand-alone Java application, it should run under Windows, Mac OSX, Linux, and more, with a suitable Version 8 JRE installed.
 (Look [here for automatic Java installation](https://www.java.com/inc/BrowserRedirect1.jsp?locale=en),
 or [here to select your preferred download](https://www.java.com/en/download/manual.jsp).)
 
