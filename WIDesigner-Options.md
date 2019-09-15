@@ -5,6 +5,7 @@ Use the WIDesigner options dialog, at *Edit-->Options...,* to select a study mod
 - [Length Type](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#length-type)
 - [Air Parameters](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#air-parameters)
 - [Constraints Directory](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#constraints-directory)
+- [Note Spectrum multiplier](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#note-spectrum-multiplier)
 - [Blowing Level](/edwardkort/WWIDesigner/wiki/WIDesigner-Options#blowing-level)
 
 ### Study Model
@@ -22,6 +23,10 @@ WIDesigner uses air parameters to calculate the speed of sound, and other proper
 ### Constraints Directory
 
 WIDesigner uses a multi-level directory structure for storing constraints files that apply to various instruments and optimizers.  Enter the root of this directory structure in the **constraints directory** field.  This is generally the `constraints` directory included in the WIDesigner release directory.  WIDesigner uses the constraints directories for [[constraints file operations on the File menu|Optimization-Constraints#menu-support-for-constraints]].
+
+### Note Spectrum Multiplier
+
+The **Max Note Spectrum frequency multiplier** field controls the upper limit shown on the [[Note Spectrum Graph|Reading the Note Spectrum Graph]]; the highest frequency shown is the target frequency times this multiplier.  The default value is 3.17, or just above the third harmonic.
 
 ### Blowing Level
 
