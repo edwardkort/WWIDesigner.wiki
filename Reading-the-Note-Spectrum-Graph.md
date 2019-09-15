@@ -24,13 +24,13 @@ The note spectrum graph displays two quantities as a function of frequency:
 
 2) The estimated loop gain for oscillation is plotted as a series of circles: green circles if the gain is 1 or more, red circles if the gain is less than 1.  (Loop gain is available only for the whistle and flute study model.  For other study models, the loop gain always appears as 1 on the graph.)
 
-When the tuning file gives actual playing frequencies, the graph also marks these frequencies with grey diamonds.
+When the tuning file gives actual playing frequencies, the graph also marks these frequencies with grey diamonds.  Harmonics of the note are marked with small grey triangles.
 
 The NAF study model predicts the instrument will play at frequencies where the reactance is zero.  The whistle study model predicts the instrument will play at a range of frequencies where the reactance is less than or equal to zero, and the loop gain is greater than 1.  These are necessary conditions, but they aren't always sufficient.
 
 ### What the Graph Tells Us
 
-The sample graph above shows four potential resonances, where the reactance is zero and the gain is greater than 1, around 900 Hz, 1200 Hz, 1950 Hz, and 2450 Hz.  Our target for this note is D6, 1174.7 Hz; the graph shows a robust resonance around this frequency, and the instrument actually can play a good D6.
+The sample graph above shows several potential resonances, where the reactance is zero and the gain is greater than 1, the first four around 900 Hz, 1200 Hz, 1950 Hz, and 2450 Hz.  Our target for this note is D6, 1174.7 Hz; the graph shows a robust resonance around this frequency, and the instrument actually can play a good D6.
 
 However, the resonance around 900 Hz suggests that if we don't blow strongly enough, the whistle will play a lower, un-intended note around this frequency.  That is what actually happens: if I blow gently enough, the whistle plays a note around 870 to 900 Hz.  All the whistles I've tried exhibit this behaviour when blown gently with OXXXXX fingering: a pitch lower than the expected note.
 
@@ -41,7 +41,7 @@ The whistle does play at the fourth resonance.  However, the playing range at th
 ## Tonehole Lattice Cutoff Frequency
 In _Fundamentals of Musical Acoustics_ (1976), Arthur Benade defines the concept of the tonehole lattice cutoff frequency, the frequency above which acoustic waves propagate significantly past the first open tone hole, and gives an estimation formula for it.  Some sources suggest the cutoff frequency has a significant effect on the timbre of an instrument.  However, formulas for the cutoff frequency generally assume that the line of toneholes is infinitely long; it is not easy to identify a precise cutoff frequency for a finite instrument.  Fortunately, the note spectrum graph can give a general idea of where the cutoff falls.
 
-The graph below shows the spectrum for a fingering with few open toneholes, OXXXXX.  This is same graph as shown above, extended to higher frequencies.  You can generate it by setting the fingering of high D (2349.3 Hz) to OXXXXX.
+The graph below shows the spectrum for a fingering with few open toneholes, OXXXXX.  This is same graph as shown above, extended to higher frequencies.  You can generate it by changing the Max Note Spectrum frequency on the [[WIDesigner Options]] dialogue to 6.5 from its default of 3.17.
 
 ![Note Spectrum, OXXXXX](/edwardkort/WWIDesigner/blob/master/WWIDesigner/images/NoteSpectrumForD.png)
 
