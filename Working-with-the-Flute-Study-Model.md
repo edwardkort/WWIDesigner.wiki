@@ -19,9 +19,9 @@ the flute model generates.
 
 For each note, the flute model works with four different frequencies.  This section discusses what differentiates them, and how to measure them.
 
-**Maximum frequency** is the frequency of the _highest_ steady pitch that you can play for the note, before it breaks into the next register.  This number goes in the "Max Freq" column, or &lt;frequencyMax&gt; tag, of your tuning file.
+**Maximum frequency** is the frequency of the _highest_ steady pitch that you can play for the note, before it breaks into the next register.  If available, this number goes in the "Max Freq" column, or &lt;frequencyMax&gt; tag, of your tuning file.
 
-**Minimum frequency**, in the second register and higher, is the frequency of the _lowest_ steady pitch that you can play, before it drops down into a lower register.  In the lowest register, "minimum frequency" is not well defined: generally speaking, it would be the lowest steady pitch that sounds like a musical note rather than wind noise.  This number goes in the "Min Freq" column, or &lt;frequencyMin&gt; tag, of your tuning file.
+**Minimum frequency**, in the second register and higher, is the frequency of the _lowest_ steady pitch that you can play, before it drops down into a lower register.  In the lowest register, "minimum frequency" is not well defined: generally speaking, it would be the lowest steady pitch that sounds like a musical note rather than wind noise.  If available, this number goes in the "Min Freq" column, or &lt;frequencyMin&gt; tag, of your tuning file.
 
 **Target frequency** or **expected frequency** is the frequency you want the note to play at, such as A4 = 440 Hz.  This number goes in the "Frequency" column, or &lt;frequency&gt; tag, of your tuning file, and in the "Target" column of [[the tuning table|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]].
 
