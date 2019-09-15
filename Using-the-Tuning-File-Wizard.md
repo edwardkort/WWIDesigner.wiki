@@ -21,6 +21,8 @@ Pages of the wizard typically support operations such as the following:
 
 WIDesigner comes with sample files that you can load onto specific wizard pages to facilitate the creation of new tunings: the _symbols_ folder for page 2, the _temperaments_ folder for page 3, the _scales_ folder (NAF Study only) for page 5, the _fingerings_ folder for page 6, along with a _tunings_ folder with completed tunings.
 
+In addition to copying entire subcomponents from prior pages, most of the tables in the wizard allow you to copy and paste columns of names or numbers to and from spreadsheet applications like Microsoft Excel.
+
 ## 1. Introduction
 
 The first page of the wizard explains the purpose of each of the remaining pages in the wizard, much like this wiki page.
