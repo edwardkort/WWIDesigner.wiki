@@ -30,17 +30,17 @@ Choose a tuning file with target frequencies for the notes of your whistle.  You
 
 Set a [[blowing level|WIDesigner-Options#blowing-level]] in the _Edit-->Options..._ dialog.
 
-Select [["6. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#6-hole-sizespacing-optimizer]] in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
+Select [["4. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-sizespacing-optimizer]] in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition with recommended hole sizes and positions, and a recommended bore length.
 
 Use the WIDesigner tools to [[evaluate the new instrument definition|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph]].
 - If the tuning is satisfactory, save the instrument in a file, as the first draft of your instrument design.
 - If some notes aren't quite right, you can manually adjust hole sizes and positions to see the effect on tuning.
 - If the tuning isn't satisfactory, or some hole sizes or spacings are larger or smaller than you want, you can re-run the optimization with customized constraints, as described in the next section.
-- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using [["5. Hole Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#5-hole-spacing-optimizer]] to find optimal positions for these holes.
-- If you want the holes in specific positions, enter these positions in the instrument definition, and re-run the optimization using [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-size-optimizer]] to find optimal sizes for these holes.
+- If you want to use specific hole sizes, enter them in the instrument definition, and re-run the optimization using [["3. Hole Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#3-hole-spacing-optimizer]] to find optimal positions for these holes.
+- If you want the holes in specific positions, enter these positions in the instrument definition, and re-run the optimization using [["2. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-hole-size-optimizer]] to find optimal sizes for these holes.
 
 ### 3b. Optimize the Design with Custom Constraints
-Select your instrument definition in the Instrument branch of the Study panel, and [["6. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#6-hole-sizespacing-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
+Select your instrument definition in the Instrument branch of the Study panel, and [["4. Hole Size+Spacing Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-sizespacing-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
 
 For a large-hole flute with 6 holes, WIDesigner includes a sample constraints file FluteStudyModel\HoleObjectiveFunction\LargeHoleSize_Spacing_6holes.xml.  Select your instrument definition in the Instrument branch of the Study panel, and use _File-->Open constraints_ to open this file.
 
@@ -51,15 +51,15 @@ Select your customized constraints in the Optimizer branch of the Study panel, a
 When you have an instrument design you are satisfied with, you can drill the holes, and perhaps trim the bore closer to its final length.  Drill the holes under-sized at first, to allow for fine-tuning.  Once you have holes drilled, you can re-measure the tuning and re-calibrate the model.  If the re-calibration produces new values for window height or beta, you may want to re-optimize the hole sizes with the new values.
 
 ### 1. Re-Calibrate the Model
-Measure minimum and maximum frequencies of the [[whistle|Working-With-the-Whistle-Study-Model#measuring-frequencies]] or [[flute|Working-With-the-Flute-Study-Model#measuring-frequencies]] again, this time for all of the notes of the whistle and record them in a tuning file, along with the target frequencies for each note.
+Measure frequencies of the [[whistle|Working-With-the-Whistle-Study-Model#measuring-frequencies]] or [[flute|Working-With-the-Flute-Study-Model#measuring-frequencies]] again, this time for all of the notes, and record them in a tuning file.
 
 For a whistle, use the procedure [[here|Working-With-the-Whistle-Study-Model#calibrating-the-whistle-model]] to get new values for window height and beta.  For a flute, use the procedure [[here|Working-With-the-Flute-Study-Model#calibrating-the-flute-model]] to get new values for airstream length and beta.
 
 ### 2a. Re-Optimize Hole Sizes with Default Constraints
-With your draft instrument design and tuning file selected in the Study panel, select [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-size-optimizer]] in the Optimizer branch, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
+With your draft instrument design and target tuning file selected in the Study panel, select [["2. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-hole-size-optimizer]] in the Optimizer branch, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
 ### 2b. Re-Optimize Hole Sizes with Custom Constraints
-Select your instrument definition in the Instrument branch of the Study panel, and [["4. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#4-hole-size-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new hole-size constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
+Select your instrument definition in the Instrument branch of the Study panel, and [["2. Hole Size Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#2-hole-size-optimizer]] in the Optimizer branch.  Run _File-->Create default constraints_ to create a new hole-size constraints definition.  Adjust the constraints according to your preferences.  If you want to save the constraints in a file, use _File-->Save-as Constraints_.
 
 For a large-hole flute with 6 holes, WIDesigner includes a sample constraints file FluteStudyModel\HoleSizeObjectiveFunction\LargeHoleSize_6holes.xml.  Select your instrument definition in the Instrument branch of the Study panel, and use _File-->Open constraints_ to open this file.
 
@@ -67,15 +67,25 @@ Once a tonehole is drilled, you can make it larger, but you can't generally make
 
 Select your customized constraints in the Optimizer branch of the Study panel, and run _Tool-->Optimize instrument_ to generate a new instrument definition.
 
+### 3. Adjusting the Stopper Position
+
+For a flute with an adjustable stopper at the top of the bore, you can use WIDesigner to see whether adjusting the stopper position might improve the tuning.  Selecting [["6. Stopper Position Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#6-stopper-position-optimizer]] will vary the distance from the topmost bore point to the upper end of the embouchure hole to optimize the tuning.
+
 ## Fine-Tuning the Instrument
 
 We recommend that you always make the final tuning adjustments--trimming the bore to its final length and drilling the holes to their final size--based on what you measure on the actual whistle.
 
 ## Planning a New Instrument
 
-If your construction process allows you to make different bore tapers, the whistle study model and flute study model can optimize simple two-section tapered bores.  Create three entries in the instrument's list of bore points.  The first entry supplies the position and diameter at the head of the bore.  The second entry supplies the bore diameter where the two tapered sections meet.  Selecting [["7. Taper Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#7-taper-optimizer]] in the Optimizer branch will keep these two diameters constant, and vary the diameter at the end of the bore, and the position of the second bore point, to optimize the tuning.
+If your construction process allows you to make different bore tapers, the whistle study model and flute study model can optimize a variety of bore profiles.  
 
-Selecting [["8. Hole and Taper Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#8-hole-and-taper-optimizer]] will keep the first two diameters constant, and vary the following to optimize the tuning:
+For the simple taper optimizer, create three entries in the instrument's list of bore points.  The first entry supplies the position and diameter at the head of the bore.  The second entry supplies the bore diameter where the two tapered sections meet.  Selecting [["5. Taper Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#5-taper-optimizer]] in the Optimizer branch will keep these two diameters constant, and vary the diameter at the end of the bore, and the position of the second bore point, to optimize the tuning.
+
+Selecting [[5.1 Hole and Taper Optimizer"|Optimizers-in-the-Whistle-and-Flute-Study-Models#51-hole-and-taper-optimizer]] will keep the first two diameters constant, and vary the following to optimize the tuning:
 - Bore length and diameter at the end of the bore
 - Position of the second bore point
 - Position and diameter of each tonehole
+
+To vary the bore geometry of the headjoint more generally, add bore points to the bore point table for the points you want the taper to change.  Give a name to at least the bore point at the bottom of the head-joint, a name that contains "Head".  Use the upper bore diameter optimizers in the whistle study model, the headjoint optimizers in the flute study model, or the upper bore spacing optimizers in either study model, to vary the diameter or position of all bore points _above_ the bore point with "Head" in its name.
+
+To vary the bore geometry of the instrument body _below_ the headjoint, add bore points to the bore point table for the points you want the taper to change.  Give a name to at least the bore point at the top of the body, a name that contains "Body".  Use the lower bore diameter optimizers to vary the diameter of all bore points _below_ the bore point with "Body" in its name.
