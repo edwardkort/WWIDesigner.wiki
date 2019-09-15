@@ -18,11 +18,9 @@ for optimizing instrument designs.
 
 ## Mouthpiece Geometry
 
-For single-reed and double-reed mouthpieces, the interior bore profile tapers down to almost nothing at the tip of the reed, so there is some uncertainty how much of this taper to specify in WIDesigner.  For double reeds, we advise you use the top two bore points in the instrument geometry to describe the _staple_, and omit the profile of the reed itself from the description of the bore.
+For single-reed and double-reed mouthpieces, the interior bore profile tapers down to almost nothing at the tip of the reed, so there is some uncertainty how much of this taper to specify in WIDesigner.  For double reeds, we advise you use the upper bore points in the instrument geometry to describe the _staple_, and omit the profile of the reed itself from the description of the bore.
 We are still working out guidelines for single-reed mouthpieces.
 WIDesigner requires that mouthpiece position be set to the position of the uppermost point in the list of bore points.
-WIDesigner assumes that the top two bore points describe the mouthpiece, and does not alter them when optimizing
-reed instrument bore profiles.
 
 ## Measuring Frequencies
 
