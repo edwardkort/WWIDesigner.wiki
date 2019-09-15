@@ -40,9 +40,9 @@ The bottom two rows in the table summarize the deviation columns, giving the ave
 
 When we have measured fmax and fmin values, the tuning table tells us how well the whistle model or flute model are predicting these numbers.
 
-For the sample PVC whistle, we see that most of the fmax deviations are small, with the exception of the high C#.  This indicates that the Window Height in the instrument file is set appropriately, and except for that high C#, the whistle model can accurately predict fmax.
+For the sample PVC whistle, we see that most of the fmax deviations are small, with the exception of the high A and D.  This indicates that the Window Height in the instrument file is set appropriately, and except for those two notes, the whistle model can accurately predict fmax.
 
-In the upper octave, the fmin deviations are reasonably close.  For this octave, the Beta parameter in the instrument file is set appropriately, the whistle model is doing a reasonable job of predicting fmin: somewhat flat at high F# and G, but otherwise pretty close.  For the 5 lowest notes, however, the predictions are consistently flat.  We do not consider this a serious concern for two reasons: (1) fmin is not as well defined in the first octave, and (2) these notes are generally played closer to fmax than fmin, so fmin has less influence on the nominal playing frequency than fmax.
+In the upper octave, the fmin deviations are generally flat at the bottom and top of the range, and sharp for the lower B, C and C#.  While the average error is low, we could consider reducing beta to improve the prediction in the upper octave since fmin is not as well defined in the first octave, and second-octave notes are generally played closer to fmax than fmin, so fmin has less influence on the nominal playing frequency than fmax.
 
 The tuning table also gives us a quantitative indication of how well the whistle plays in tune, and which notes might be troublesome.
 
