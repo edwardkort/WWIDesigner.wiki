@@ -23,9 +23,10 @@ For each note, the flute model works with four different frequencies.  This sect
 
 **Minimum frequency**, in the second register and higher, is the frequency of the _lowest_ steady pitch that you can play, before it drops down into a lower register.  In the lowest register, "minimum frequency" is not well defined: generally speaking, it would be the lowest steady pitch that sounds like a musical note rather than wind noise.  This number goes in the "Min Freq" column, or &lt;frequencyMin&gt; tag, of your tuning file.
 
-**Target frequency** or **expected frequency** is the frequency you want the note to play at, such as A4 = 440 Hz.  This number goes in the "Frequency" column, or &lt;frequency&gt; tag, of your tuning file.
+**Target frequency** or **expected frequency** is the frequency you want the note to play at, such as A4 = 440 Hz.  This number goes in the "Frequency" column, or &lt;frequency&gt; tag, of your tuning file, and in the "Target" column of [[the tuning table|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]].
 
 **Nominal playing frequency** is the frequency that the flute produces for the note under normal playing conditions.  This is the frequency that [Flutini](http://www.novasession.org/Flutini/) aims to capture.  To predict the nominal playing frequency, the flute model assumes that you will steadily increase the air velocity as you go from the lowest note on the instrument to the highest.  The [[blowing level|WIDesigner-Options#blowing-level]] parameter in the [[WIDesigner Options|WIDesigner-Options]] provides some control over the start and end points of this steady increase.
+The nominal playing frequency appears in the "Predicted" column of [[the tuning table|Evaluating-Instruments-with-the-Tuning-Table-and-Tuning-Graph#the-tuning-table]].
 
 ## Calibrating the Flute Model
 
@@ -49,7 +50,7 @@ then adjust beta to refine the model's prediction of minimum frequency.
 You can use the procedure below to calibrate the flute model
 for a specific instrument, even while it is under construction.
 
-1. Measure frequencies for each note through the range of the instrument. Ideally, these would be minimum and maximum frequencies for each playable note. Even before drilling the holes, or cutting the tube to final length, you can measure frequencies for the harmonics of the bell note. More likely, because minimum and maximum frequencies are so dependent on your embouchure and mouth position, you will choose to measure nominal playing frequencies for each note, especially if the instrument has its full complement of notes. Save these measured frequencies in a tuning file: minimum and maximum frequencies in the "Min Freq" and "Max Freq" columns, or playing frequencies in the "Frequency" column. You don't need to enter target frequencies for the notes.
+1. Measure frequencies for each note through the range of the instrument. Even before drilling the holes, or cutting the tube to final length, you can measure frequencies for the harmonics of the bell note. Ideally, you would measure minimum and maximum frequencies for each playable note. More likely, because minimum and maximum frequencies are so dependent on your embouchure and mouth position, you will choose to measure nominal playing frequencies for each note, especially if the instrument has its full complement of notes. Save these measured frequencies in a tuning file: minimum and maximum frequencies in the "Min Freq" and "Max Freq" columns, or playing frequencies in the "Frequency" column. You don't need to enter target frequencies for the notes.
 
 1. Measure the current dimensions of the instrument, and save them in an
 instrument file.  Include an estimate for airstream length, airstream height, and beta.
