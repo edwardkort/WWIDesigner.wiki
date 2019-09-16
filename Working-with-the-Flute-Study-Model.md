@@ -1,6 +1,6 @@
 ## Introduction
 
-The Flute Study Model models the playing frequencies of transverse flutes with embouchure holes.  In keeping with the discussion at [Tuning Winds](/edwardkort/WWIDesigner/wiki/Tuning-Winds), it predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency.  At present, the flute model is still a prototype; we need more empirical data before we can be sure the model predicts the behaviour of real flutes.
+The Flute Study Model models the playing frequencies of transverse flutes with embouchure holes.  In keeping with the discussion at [Tuning Winds](/edwardkort/WWIDesigner/wiki/Tuning-Winds), it predicts a minimum and maximum playing frequency for each note along with a nominal playing frequency.
 
 This page covers two basic concepts:
 
