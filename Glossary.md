@@ -1,5 +1,3 @@
-Glossary
-
 ## Instrument Terms
 
 **Airstream Height** (Flutes) - The thickness of the stream of air from the player's lips.  This is almost impossible to measure; we suggest an estimate of 1.5 mm.
