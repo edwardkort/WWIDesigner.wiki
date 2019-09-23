@@ -8,7 +8,7 @@ Suggested first steps with WIDesigner:
 
 * Download the [latest release](https://github.com/edwardkort/WWIDesigner/releases/latest), and follow the instructions in the [installation video](http://youtu.be/nDlKJURdHfw).
 * Use the [[WIDesigner options dialog|WIDesigner-Options]] to pick a study model, and review other options.
-* Load [an instrument and a tuning](#data-files) from the sample files delivered with the release.  Adapt the instrument and tuning to suit your needs.  You can also define your own tuning using the [[tuning file wizard|Using-the-Tuning-File-Wizard]].
+* Load [an instrument and a tuning](#data-files) from the sample files delivered with the release.  Adapt the instrument and tuning to suit your needs.  
 * Use the [WIDesigner tools](#modelling-instrument-tuning) to evaluate how well your instrument design matches the desired tuning.
 * To see if you can improve the instrument design, decide what instrument dimensions you want to work with.  We suggest hole sizes and spacing as a good place to start.  The different study models have different optimizers; [select an optimizer](#optimizing-instruments) that works with your chosen instrument dimensions.  For the NAF Study Model, you also need to [[create a set of constraints|Optimization-Constraints#constraints-files-in-the-naf-study-model]] for your chosen optimizer.  Optimizers for other study models each come with a built-in set of default constraints.
 * Run the optimizer to produce a new instrument design.  Use the modelling tools to evaluate the tuning of the new design.
@@ -18,7 +18,7 @@ Suggested first steps with WIDesigner:
 See [[WIDesigner Video Tutorials|WIDesigner-Video-Tutorials]] for links to YouTube videos describing how to use the program,
 including [[general videos|WIDesigner-Video-Tutorials#general-videos-all-instrument-types]],
 and [[tutorials for the NAF study model|WIDesigner-Video-Tutorials#native-american-flute-tutorial-videos]].
-[[Using the Tuning File Wizard]] describes the wizard pages that facilitate the process of generating a WIDesigner tuning file for your instruments.
+[[Using the Tuning File Wizard]] describes the wizard pages that facilitate the process of generating a WIDesigner tuning file for your instruments.  The [[Glossary]] defines some of the terms that appear on WIDesigner displays.
 
 [[Working With the Whistle Study Model]] introduces the whistle study model, with links to tutorials on using it. 
 Similarly, [[Working With the Flute Study Model]] introduces the flute study model, with links to the tutorials,
@@ -34,7 +34,7 @@ See the [[Bibliography]] for published work describing the acoustic models in WI
 ## Data Files
 WIDesigner stores three types of data in XML files.  Users can display and edit each type of file either using the WIDesigner GUI panels, or directly as XML.  Users can open one or more files of each type.  WIDesigner displays the open files of each type in the left-hand **Study** panel.  Users select specific files to work with from the Study panel.
 
-**Instrument files** record the description and geometry of an instrument, including the number of holes and their size and positions, and any changes in bore taper.  Positions are all measured from the same origin at the mouthpiece end of the instrument toward the open end of the bore.  While you may use whatever origin you find convenient, for fipple flutes we generally use the position of the sound blade or splitting edge at the bottom of the window or "true sound hole".  For fipple flutes, this is the reference point for defining the mouthpiece position, so all of the examples have Mouthpiece Position set to 0.0.  For transverse flutes, the reference point for Mouthpiece Position is the centre of the embouchure hole.  For reeds, WIDesigner requires that the mouthpiece position equals the position of the uppermost bore point.
+**Instrument files** record the description and geometry of an instrument, including the number of holes and their size and positions, and any changes in bore taper.  Positions are all measured from the same origin at the mouthpiece end of the instrument toward the open end of the bore.  While you may use whatever origin you find convenient, for fipple flutes we generally use the position of the sound blade or splitting edge at the bottom of the window or "true sound hole".  For fipple flutes, this is the reference point for defining the mouthpiece position, so all of the examples have Mouthpiece Position set to 0.0.  For transverse flutes, the reference point for Mouthpiece Position is the centre of the embouchure hole.  For reeds, WIDesigner requires that the mouthpiece position equals the position of the uppermost bore point. See the [[glossary|Glossary#instrument-terms]] for definitions of the instrument dimensions that WIDesigner records.
 
 **Tuning files** record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle and flute study models, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
 
