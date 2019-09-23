@@ -27,12 +27,13 @@ Enter the concept of a **Constraint**. A Constraint is associated with a single 
 
 Constraint instances are grouped into categories, and multiple categories may be grouped under one objective function. A grouping of Constraint instances is called **Constraints**.
 
-With this bottom-up approach, Constraints are "owned" by an objective function: the Constraint instances are defined within the objective function class and are not interchangeable between objective functions (although they may be shared by different MergedObjectiveFunction-derived classes). In practice, an objective function uses an instrument instance in making Constraints, to:
+With this bottom-up approach, Constraints are "owned" by a specific entry in the **Optimizer** list, known as the objective function. (The Constraint instances are defined within the objective function class and are not interchangeable between objective functions, although they may be shared by different MergedObjectiveFunction-derived classes.) In practice, an optimizer uses a specific instrument instance for creating Constraints, to:
 * Determine and set the number of tone holes
 * Extract tone-hole names as part of the Constraint description
 * Set the unit of measure for each Constraint
 
-The study model (currently either whistle or NAF) also plays a role, defining the bounds for default and blank Constraints construction, which are expected to be different in each study (typically representing different instruments).
+The study model also plays a role, defining the bounds for creating default and blank Constraints, which are expected to be different in each study.
+
 ### Organizing Constraints
 A categorical hierarchy grouping Constraints instances would then be:
 number of tone holes => objective function name => study model name. As implemented under the NafStudyModel, the UI attempts to help the user in creating and selecting the appropriate Constraints for the instrument and optimizer (really the objective function) being used for a given optimization. The next paragraphs describe these UI features.
