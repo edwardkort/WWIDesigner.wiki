@@ -10,7 +10,7 @@ or [here to select your preferred download](https://www.java.com/en/download/man
 
 WIDesigner offers several advantages over other tuning calculators:
 - It models notes over the full range of an instrument, including arbitrary cross-fingerings, and notes in higher registers.
-- It supports tapered bores, including multiple tapered sections.
+- It supports tapered bores, including multiple tapered sections.  For transverse flutes, it models the headspace above the embouchure hole, and the effect of the stopper position.
 - It uses multivariate optimization, varying multiple instrument dimensions to get accurate tuning across the full range of notes.
 - It supports a broad range of wind instruments: fipple flutes, transverse flutes, and single-reed and double-reed instruments.
 
