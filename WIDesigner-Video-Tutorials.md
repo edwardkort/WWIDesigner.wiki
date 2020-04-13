@@ -21,3 +21,4 @@ Below are the links to YouTube videos describing various aspects of using WIDesi
 * [11. WIDesigner Hole-Spacing Groups - NAF](http://youtu.be/PqkLj2vmivc)
 * [12. WIDesigner Designing with Direction Holes - NAF](http://youtu.be/0mn5jKF_I3k)
 * [13. WIDesigner Designing with Bore Tapers - NAF](http://youtu.be/gz6bvaf28aM)
+* [17. WIDesigner Interactive Q&A One - NAF](http://youtu.be/t2zrVvqtXwc)
