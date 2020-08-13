@@ -44,7 +44,7 @@ To open a tuning file, use _File-->Open_ or the Open icon on the toolbar, then s
 
 **[[Constraint files|Optimization-Constraints]]** record upper and lower bounds to be placed on each geometry dimension when optimizing an instrument design.
 
-To open a constraint file for an optimizer, select the optimizer in the Study tree, and use _File-->Open constraints..._.  You can create a new constraints tab for the selected optimizer using either _File-->Create default constraints_ or _File-->Create blank constraints_.  _Create default constraints_ supplies default values for all of the constraints on the tab; _Create blank constraints_ supplies neutral values such as zero and one for all the constraints.  After modifying constraint values to suit your needs, use _File-->Save-as constraints..._ to save a new constraints file in the appropriate directory.
+To open a constraint file for an optimizer, select the optimizer in the Study panel, and use _File-->Open constraints..._.  You can create a new constraints tab for the selected optimizer using either _File-->Create default constraints_ or _File-->Create blank constraints_.  _Create default constraints_ supplies default values for all of the constraints on the tab; _Create blank constraints_ supplies neutral values such as zero and one for all the constraints.  After modifying constraint values to suit your needs, use _File-->Save-as constraints..._ to save a new constraints file in the appropriate directory.
 
 ### Calibration Factors
 In our experience, the physical mouthpiece dimensions captured in an instrument file don't entirely explain the instrument tuning.  To improve the tuning predictions from the WIDesigner model, each study model includes one or two **calibration factors** in the instrument definition.  The wiki pages for different study models suggest an appropriate starting value for each factor.  You may find these starting values perfectly adequate for your needs.  However, if you want to improve the calibration of the WIDesigner model from these starting values, each study model has a calibration process to adjust the calibration factors.  In general:
@@ -55,7 +55,7 @@ In our experience, the physical mouthpiece dimensions captured in an instrument 
 Before an instrument is built, you can run this calibration on any instrument with a similar mouthpiece, to get suggested calibration values.  While an instrument is under construction, you can start calibrating the model as soon as the instrument can produce a few notes, or even one note plus a few overtones.
 
 ## Modelling Instrument Tuning
-Once the user selects an instrument and tuning, WIDesigner offers several tools on the Tool menu to model instrument behaviour, and evaluate how well the chosen instrument plays according to the chosen tuning.   In general, each tool displays results in a new pop-up window, but does not shift focus to that window. 
+Once the user selects an instrument and tuning in the Study panel, WIDesigner offers several tools on the Tool menu to model instrument behaviour, and evaluate how well the chosen instrument plays according to the chosen tuning.   In general, each tool displays results in a new pop-up window, but does not shift focus to that window. 
 
 *Tool-->Calculate tuning* displays an instrument tuning table in a new window, comparing predicted and target tuning.  The NAF study model displays playing frequencies only.
 For the whistle and flute study models,
