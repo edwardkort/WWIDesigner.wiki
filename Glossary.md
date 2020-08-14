@@ -57,3 +57,7 @@
 **Frequency** - The number of cycles the sound wave makes in one second, measured in cycles per second, or Hertz.  For example, in the western concert pitch standard, the note A4, just above middle C on the piano, has a frequency of 440 Hertz.  Frequency doubles every octave going up, and divides in half every octave going down.
 
 **Impedance** - A measure of the response of a resonator (like an instrument bore) to sound at a specific frequency, denoted with the letter Z.  WIDesigner makes extensive impedance calculations to predict playing frequencies.  See [https://newt.phys.unsw.edu.au/jw/z.html](https://newt.phys.unsw.edu.au/jw/z.html) for a detailed explanation.  (For convenience with reed instruments, WIDesigner calculates the _reciprocal_ of impedance, called **admittance**.)  Impedance has two parts: reactance, denoted as X, and resistance, denoted as R.  WIDesigner often displays the ratio X/R--although X and R can each get very large, the ratio is more tractable for display. 
+
+## Software Terms
+
+**XML** - Short for eXtended Markup Language, a form of structured text useful for recording data structures.  XML files are easily read and written by computer programs; they are also human-readable and -writable with the help of a text editor.  WIDesigner uses XML files to record data about instruments, about tunings, and about optimizer constraints.
