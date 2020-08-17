@@ -7,7 +7,7 @@ WIDesigner supports four "Study Models," for four different classes of instrumen
 At the top of the WIDesigner window is a menu bar of pull-down menus--File, Edit, Tool, Window, and Help--and a toolbar of buttons that give direct access to some specific menu actions.  Below these, the window has three parts:
 
 * The Study panel lists the instruments, tunings, and optimizers/constraints that you have available to you.  New entries appear in these lists as you open or create instruments, tunings, and constraints. The Study panel is where you select what instrument, tuning, etc., you want to work with for a given action.  Be sure the title at the top of this panel names the instrument class you want to work with; if it doesn't use _Edit->Options..._ to select the right [[study model|WIDesigner-Options#study-model]].  
-* The Console panel is a running log of messages from WIDesigner.  Pay particular attention to the messages logged after you run an optimization, to see how much the optimization improved the instruments tuning, if at all.
+* The Console panel is a running log of messages from WIDesigner.  Pay particular attention to [[the messages logged after you run an optimization|WIDesigner-Optimizers#the-console-log]], to see how much the optimization improved the instruments tuning, if at all.
 * The rest of the window displays the files that you have open, as a set of tabbed panels.
 
 Initially, the Study panel is on the left side of the window, and the Console is on the bottom.  Although you can move all of these panels around the window, and even to other parts of you computer display, we advise against trying this when you are starting out, as it may be difficult to get the panels back where you want them.
@@ -84,7 +84,7 @@ as a function of frequency for the notes in the tuning.  This tool is most usefu
 For each study model, WIDesigner offers a set of instrument optimizers, displayed on the Study panel.
 Each optimizer varies specific aspects of the instrument geometry, to produce an instrument that plays as close as possible to the selected tuning.  Typical optimizers vary hole sizes, hole positions, bore profile, or some combination of these.  [[Optimizers in the NAF Study Model]], [[Optimizers in the Whistle and Flute Study Models]] and [[Optimizers in the Reed Study Model]] describe the optimizer choices in more detail.
 
-Select an optimizer in the Study tree, and use *Tool-->Optimize instrument* to run the specified optimization. WIDesigner creates a new instrument in the main window and adds it to the Study tree. The Console panel displays the outcome of the optimization.
+Select an optimizer in the Study tree, and use *Tool-->Optimize instrument* to run the specified optimization. WIDesigner creates a new instrument in the main window and adds it to the Study tree. The Console panel displays [[the outcome of the optimization|WIDesigner-Optimizers#the-console-log]].
 
 Select the new instrument (called Untitled*n*) in the Study tree and click *Tool-->Calculate tuning* or *Tool-->Graph tuning* to evaluate the optimized instrument.
 
