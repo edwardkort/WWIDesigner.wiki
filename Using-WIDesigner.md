@@ -3,6 +3,15 @@ WIDesigner is a Java application to assist the design of woodwind instruments.  
 
 WIDesigner supports four "Study Models," for four different classes of instruments. The **NAF Study Model** predicts a nominal playing frequency for each note, and offers [[geometry optimizers|Optimizers-in-the-NAF-Study-Model]] suited for the design of Native American Flutes.  The **Whistle Study Model** and **Flute Study Model** predict a minimum and maximum playing frequency for each note along with a nominal playing frequency, and offer [[geometry optimizers|Optimizers-in-the-Whistle-and-Flute-Study-Models]] for hole geometry and bore geometry. The **Reed Study Model** predicts a nominal playing frequency for each note, and also offers [[geometry optimizers|Optimizers-in-the-Reed-Study-Model]] for hole and bore geometry.  The reed study model serves primarily single and double reed instruments, but can also be used on a limited range of lip reed instruments.
 
+### The WIDesigner Window
+At the top of the WIDesigner window is a menu bar of pull-down menus--File, Edit, Tool, Window, and Help--and a toolbar of buttons that give direct access to actions on some of the menus.  Below these, the window has three parts:
+
+* The Study panel lists the instruments, tunings, and optimizers/constraints that you have available to you.  New entries appear in these lists as you open or create instruments, tunings, and constraints. The Study panel is where you select what instrument, tuning, etc., you want to work with for a given action.  Be sure the title at the top of this panel names the instrument class you want to work with.
+* The Console is a running log of messages from WIDesigner.  Pay particular attention to the messages logged after you run an optimization, to see how much the optimization improved the instruments tuning, if at all.
+* The rest of the window displays the files that you have open, as a set of tabbed screens.
+
+Initially, the Study panel is on the left side of the window, and the Console is on the bottom.  Although you can move all of these panels around the window, and even to other parts of you computer display, we advise against trying this when you are starting out, as it may be difficult to get them back where you want them.
+
 ### Starting Out
 Suggested first steps with WIDesigner:
 
