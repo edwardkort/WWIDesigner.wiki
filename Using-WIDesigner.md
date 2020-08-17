@@ -6,8 +6,8 @@ WIDesigner supports four "Study Models," for four different classes of instrumen
 ### Starting Out
 Suggested first steps with WIDesigner:
 
-* Download the [latest release](https://github.com/edwardkort/WWIDesigner/releases/latest), and follow the instructions in the [installation video](http://youtu.be/nDlKJURdHfw).
-* Use the [[WIDesigner options dialog|WIDesigner-Options]] to pick a study model, and review other options.
+* Download the [latest release](https://github.com/edwardkort/WWIDesigner/releases/latest), read about the [[WIDesigner Release Package and Sample Files]], and follow the instructions in the [installation video](http://youtu.be/nDlKJURdHfw).
+* Use the [[WIDesigner options dialog|WIDesigner-Options]] to pick the study model for the class of instrument you are working with (NAF, Whistle, Flute, or Reed), and to review the other options.
 * Open [an instrument file and a tuning file](#data-files) from the sample files delivered with the release.  Use the GUI to alter the instrument and the tuning to suit your needs, and use _File-->Save As..._ to save the new instrument file and the new tuning file.  
 * Use the [WIDesigner tools](#modelling-instrument-tuning) to evaluate how well your instrument design matches the desired tuning.
 * To see if you can improve the instrument design, decide what instrument dimensions you want to work with.  We suggest hole sizes and spacing as a good place to start.  The different study models have different optimizers; [select an optimizer](#optimizing-instruments) that works with your chosen instrument dimensions.  For the NAF Study Model, you also need to [[create a set of constraints|Optimization-Constraints#constraints-files-in-the-naf-study-model]] for your chosen optimizer.  Optimizers for other study models each come with a built-in set of default constraints.
