@@ -17,6 +17,7 @@ WIDesigner offers several advantages over other tuning calculators:
 You can download the WIDesigner zip file from the
 [latest release page](/edwardkort/WWIDesigner/releases/latest), and watch
 [WIDesigner Installation](http://youtu.be/nDlKJURdHfw) for an explanation of how to install it.
+[[WIDesigner Release Package and Sample Files]] describes what is in the release package.
 
 ### About the WIDesigner Project
 See [User Stories](https://github.com/edwardkort/WWIDesigner/wiki/User-Stories) for the evolving list of features we hope to implement.
