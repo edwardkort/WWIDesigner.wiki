@@ -47,9 +47,15 @@ WIDesigner stores three types of data in XML files.  Users can display and edit 
 
 To open an instrument file, use _File-->Open_ or the Open icon on the toolbar, then select the file using the pop-up dialog.  You can also use drag-and-drop to drag the file from a file manager or Windows Explorer and drop it on the WIDesigner GUI.  At this time, WIDesigner doesn't have a process to create an instrument file from scratch.
 
-**Tuning files** record the tuning of notes in the scale of an instrument for specific note fingerings.  In general, the playing frequencies in a tuning file represent the targets of a properly tuned scale.  For the whistle and flute study models, the tuning file can also store measured minimum and maximum playing frequencies of a specific instrument. 
+**Tuning files** record the tuning of notes in the scale of an instrument for specific note fingerings.  Tuning files come in three varieties:
 
-To open a tuning file, use _File-->Open_ or the Open icon on the toolbar, then select the file using the pop-up dialog.  You can also use drag-and-drop to drag the file from a file manager or Windows Explorer and drop it on the WIDesigner GUI.  To create a new tuning file from basic parts, use _File-->New Tuning..._ to launch the [[Tuning File Wizard|Using-the-Tuning-File-Wizard]].  
+* Most often, the Frequency column in a tuning file gives the target playing frequencies of a properly tuned scale.  Use these tuning files for evaluating instrument performance, and optimizing instrument designs.
+
+* The Frequency column can instead give measured frequencies that you have recorded for a specific instrument.  Use these tuning files only with the applicable instrument calibrator for calibrating the instrument model.
+
+* For the whistle and flute study models, the tuning file can have target frequencies in the Frequency column, and measured minimum and maximum playing frequencies for a specific instrument in the Min Freq and Max Freq columns.  You can use these tuning files for both calibration and optimization, because the calibrator will use Min Freq and Max Freq, while the optimizers use the target frequency. 
+
+To open a tuning file, use _File-->Open_ or the Open icon on the toolbar, then select the file using the pop-up dialog.  You can also use drag-and-drop to drag the file from a file manager or Windows Explorer and drop it on the WIDesigner GUI.  To create a new tuning file from basic parts, use _File-->New Tuning..._ to launch the [[Tuning File Wizard|Using-the-Tuning-File-Wizard]].  In the name or description field, be sure to specify whether the file contains target frequencies (for optimization), measured frequencies (for calibration), or target frequencies plus measured min/max frequencies.
 
 **[[Constraint files|Optimization-Constraints]]** record upper and lower bounds to be placed on each geometry dimension when optimizing an instrument design.
 
