@@ -56,7 +56,7 @@ For the sample PVC whistle, The _Graph tuning_ tool produces the table below.
 
 ### About the Tuning Graph
 
-The x-axis of the tuning graph is frequency; the y-axis is reactance, or the imaginary part of the impedance, as calculated by the whistle model or flute model.  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured blue.  This colouring works well with a typical whistle or keyless flute range, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds (tonic) and As (dominant) of a D whistle or flute.  This line colouring scheme may not work as well for other forms of tuning. 
+The x-dimension of the tuning graph is frequency; the y-dimension is reactance, or the imaginary part of the impedance, as calculated by the whistle model or flute model.  (To be precise, the y-dimension is the ratio of reactance to resistance, X/R.)  The graph has one solid line for each note in the tuning file.  To help you keep track of which note is which, every fourth line is coloured blue.  This colouring works well with a typical whistle or keyless flute range, two diatonic octaves plus a flattened seventh (C-natural): the blue lines represent the Ds (tonic) and As (dominant) of a D whistle or flute.  This line colouring scheme may not work as well for other forms of tuning. 
 
 The diamond dots at the top and bottom of each line represent fmax and fmin, as predicted by the model.  (The graph does not show the measured fmax or fmin.)  The predicted fmax is always at a reactance of zero.
 
