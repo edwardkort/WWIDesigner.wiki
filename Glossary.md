@@ -7,6 +7,7 @@
 **Alpha** (Reeds) - A parameter used in calibrating reed instruments, measured in milliseconds.  This is one of the parameters the reed calibrator adjusts to match predicted tuning to measured tuning.
 
 **Beta Factor** (Whistles, Flutes, Reeds) - A unitless (dimensionless) parameter used in modelling the instrument's loop gain, the "jet spatial amplification coefficient" in the work of Patricio de la Cuadra, and Roman Auvray ([[Bibliography]]).  For most instruments, 0.4 is a useful starting point for beta; this is one of the parameters that the calibrators adjust to match predicted tuning to measured tuning.
+For whistles and flutes, the point where the loop gain drops below 1 determines the predicted minimum frequency for a note.  Through its effect on loop gain, the beta factor affects the predicted _minimum_ frequencies, and not the predicted _maximum_ frequencies.
 
 **Bore Point** - Any location along the interior of the instrument bore where the inside bore diameter has been measured or where the taper of the bore might change.  WIDesigner assumes a uniform taper between bore points; the inside bore diameter changes in a straight line from one bore point to the next.
 
