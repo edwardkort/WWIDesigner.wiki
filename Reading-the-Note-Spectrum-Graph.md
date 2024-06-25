@@ -26,7 +26,7 @@ The note spectrum graph displays two quantities as a function of frequency:
 
 When the tuning file gives actual playing frequencies, the graph also marks these frequencies with grey diamonds.  Harmonics of the note are marked with small grey triangles.
 
-The NAF study model predicts the instrument will play at frequencies where the reactance is zero.  The whistle study model predicts the instrument will play at a range of frequencies where the reactance is less than or equal to zero, and the loop gain is greater than 1.  These are necessary conditions, but they aren't always sufficient.
+In general, resonant frequencies - frequencies at which the instrument will play a note - occur where the reactance is zero.  These will be places where the Impedance Ratio graph goes through zero with a positive slope.  For the NAF and reed study models, these are the playing frequencies of the note.  The whistle study model predicts the instrument will play at a range of frequencies where the reactance is less than or equal to zero, and the loop gain is greater than 1.  These are necessary conditions, but they aren't always sufficient.
 
 ### What the Graph Tells Us
 
